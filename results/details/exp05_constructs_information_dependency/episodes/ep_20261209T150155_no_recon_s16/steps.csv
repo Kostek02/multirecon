@@ -1,0 +1,2 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+information_dependency_v2,no_recon,ep_20261209T150155_no_recon_s16,16,1,stop,,,0.0,0.0,0.0,0.25,0.0,30,0,0,0,False,,,

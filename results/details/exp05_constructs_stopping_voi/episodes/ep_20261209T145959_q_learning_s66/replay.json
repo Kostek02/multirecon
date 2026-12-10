@@ -1,0 +1,108 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/stopping_voi__q_learning__obs_v2.json",
+    "checkpoint_sha256": "ae80db65af213e54f9f16c4d138bee30fa18b862d7a1f9fee634bda73afe4367",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T145959_q_learning_s66",
+  "run_context": "experiment",
+  "scenario_id": "stopping_voi",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": "jump01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "subnet_discovery"
+      },
+      "scan_xml": "scans/step_0004.xml",
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0005.xml",
+      "step": 5
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0006.xml",
+      "step": 6
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0007.xml",
+      "step": 7
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0008.xml",
+      "step": 8
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0009.xml",
+      "step": 9
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0010.xml",
+      "step": 10
+    }
+  ]
+}

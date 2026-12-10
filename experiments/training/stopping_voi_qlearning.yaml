@@ -1,0 +1,15 @@
+# Q-Learning training — stopping_voi construct lab (frozen for benchmark_v1)
+training:
+  id: stopping_voi_qlearning
+  scenario_id: stopping_voi
+  backend_mode: offline_fixture
+  episodes: 500
+  seed: 1
+  checkpoint_out: tests/fixtures/checkpoints/stopping_voi_qlearning.json
+  hyperparameters:
+    alpha: 0.1
+    gamma: 0.95
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 400
+    eval_every: 25

@@ -1,0 +1,81 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/information_dependency_v2_dqn.json",
+    "checkpoint_sha256": "31768ce5853d52a347899e7530b4604b024037580a3ed80a4a025e0cfb46abc8",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T150242_dqn_s37",
+  "run_context": "experiment",
+  "scenario_id": "information_dependency_v2",
+  "scenario_sha256": "37b05e2729d8bf85496cbfc2cddd0ee587cfb08de281dfcef4990c62631df25d",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0002.xml",
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "ops",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": "bastion01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "secure",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0005.xml",
+      "step": 5
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "ops",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0006.xml",
+      "step": 6
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 7
+    }
+  ]
+}

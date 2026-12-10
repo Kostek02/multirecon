@@ -1,0 +1,110 @@
+# Confirmatory preregistration protocol — MultiRecon v1.0.1
+# FROZEN LEGACY — superseded by confirmatory_v2_0_0.yaml (2026-06-27).
+# Retained for v1.0.0 tag reproducibility only; do not use for new campaigns.
+# Amended 2026-06-26: scoped sim-to-real claims after live replication RCA.
+
+protocol:
+  id: confirmatory_v1_0_1
+  version: "1.0.1"
+  supersedes: confirmatory_v1_0_0
+  instrumentation_schema: "1.2"
+  rca_schema: "1.3"
+  registered_at: "2026-06-26"
+  amended_at: "2026-06-27"
+  amendment_reason: |
+    Repository reset: experiment paths migrated to experiments/campaigns/ and
+    experiments/protocols/. Campaign IDs use _v1 suffix. Results are local-only.
+
+  frozen_artefacts:
+    scenarios:
+      tiny_office:
+        path: scenarios/tiny_office/scenario.yaml
+        sha256: 823dbb898eddd8657db47a2d749551f30a6ce0fe028a6e3fe7e53737ab7332aa
+        benchmark_version: "1.1.0"
+        tier: validation
+      small_office:
+        path: scenarios/small_office/scenario.yaml
+        sha256: d591c7490c8a7a760e30071656df70a5ffdeda8705bc8ca1e089b5170cddac13
+        benchmark_version: "1.0.0"
+        tier: training
+    checkpoint:
+      path: tests/fixtures/checkpoints/small_office_qlearning.json
+      sha256: b101adc8a463726b5a632b91c9354dc5aab7691790d40ec09e4395aac2e5dfdf
+    training_config:
+      path: experiments/training/small_office_qlearning.yaml
+      sha256: 8444cfe17a29fe9add41bc936d418f5b79c8299e72a670d68cee6ef22595a449
+      hyperparameters:
+        alpha: 0.1
+        gamma: 0.95
+        epsilon_start: 1.0
+        epsilon_end: 0.05
+        epsilon_decay_episodes: 400
+        episodes: 500
+        seed: 42
+
+  seed_policy:
+    deterministic_strategies: 1
+    q_learning_seeds: [1]
+
+  campaigns:
+    offline:
+      - experiment: experiments/campaigns/confirmatory/tiny_office_matrix_v1.yaml
+        campaign_phase: confirmatory
+      - experiment: experiments/campaigns/confirmatory/small_office_matrix_v1.yaml
+        campaign_phase: confirmatory
+
+  live_replication:
+    mandatory: true
+    experiment: experiments/campaigns/confirmatory/small_office_live_replication_v1.yaml
+    scenario_id: small_office
+    strategies: [heuristic, q_learning]
+    acceptance:
+      critical_coverage_delta_max: 0.05
+      step_count_delta_max: 2
+    scoped_claims:
+      heuristic:
+        claim: critical_discovery_maintained_live
+        evidence: critical_coverage_mean >= 0.95 on live backend
+        caveat: efficiency and service_coverage may degrade vs offline
+      q_learning:
+        claim: transfer_not_demonstrated
+        evidence: report live vs offline delta honestly; negative result valid
+        caveat: fixture-trained tabular policy; do not retrain without amendment
+    rca_artefact: results/small_office_live_replication_v1/transfer_rca.md
+
+  hypotheses:
+    H1:
+      claim: Metrics reflect recon value independent of exploitation
+      primary_tier: tiny_office
+      primary_endpoint: critical_coverage
+    H2:
+      claim: Recon strategies outperform no-recon on coverage
+      primary_tier: tiny_office
+      primary_endpoint: critical_coverage
+    H3:
+      claim: Q-Learning achieves lower step count than heuristic at equal critical coverage
+      primary_tier: small_office
+      primary_endpoint: step_count
+      gate: |
+        Efficiency comparisons are backend- and version-sensitive.
+        Null or reversed results are valid confirmatory evidence.
+    H4:
+      claim: Q-Learning approaches human oracle efficiency
+      primary_tier: small_office
+      primary_endpoint: facts_per_action
+      caveat: human is validator-derived oracle — not population study
+    H5:
+      claim: Strategies differ in stopping quality after critical discovery
+      primary_tier: small_office
+      primary_endpoints: [steps_after_critical, service_coverage]
+
+  excluded_tiers:
+    - enterprise
+
+  analysis_plan:
+    alpha: 0.05
+    tests: [kruskal_wallis, mann_whitney_bh]
+    identical_distribution_policy: flag_not_fail
+    confirmatory_framing: |
+      n=1 per strategy: inferential tests are structural placeholders.
+      Primary confirmatory evidence is descriptive single-run replication under frozen SHA.

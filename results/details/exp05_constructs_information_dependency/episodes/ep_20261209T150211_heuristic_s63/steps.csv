@@ -1,0 +1,12 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,1,host_discovery,dmz,,0.0,0.0,0.1875,0.25,29.0,29,3,0,0,False,R4,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,2,service_scan,dmz,,0.0,0.25,0.25,0.5,42.0,26,1,4,1,False,R3,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,3,host_discovery,corp,,0.0,0.25,0.4375,0.5,29.0,25,3,0,0,False,R4,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,4,service_scan,corp,,0.0,0.375,0.4375,0.5,7.0,22,0,2,0,False,R3,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,5,service_scan,corp,,0.0,0.5,0.5,0.75,32.0,19,1,2,1,False,R3,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,6,host_discovery,ops,,0.0,0.5,0.625,0.75,19.0,18,2,0,0,False,R4,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,7,service_scan,ops,,0.0,0.75,0.75,0.75,37.0,15,2,4,0,False,R3,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,8,pivot,,bastion01,0.0,0.75,0.75,1.0,33.0,13,0,0,1,False,R2,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,9,host_discovery,secure,,0.0,0.75,0.9375,1.0,29.0,12,3,0,0,False,R4,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,10,service_scan,secure,,0.0,0.9375,0.9375,1.0,12.0,9,0,3,0,False,R3,,
+information_dependency_v2,heuristic,ep_20261209T150211_heuristic_s63,63,11,stop,,,0.0,0.9375,0.9375,1.0,0.0,9,0,0,0,False,R1,,

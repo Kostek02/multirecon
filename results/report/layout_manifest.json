@@ -1,0 +1,34 @@
+{
+  "freeze": [
+    "exp01_reconnaissance_foundations",
+    "exp05_constructs_budget_pressure",
+    "exp05_constructs_false_positives",
+    "exp05_constructs_sparse_observation",
+    "exp05_constructs_stopping_voi",
+    "exp05_constructs_information_dependency",
+    "exp04_deep_encoder_iv_obs_v1",
+    "exp04_deep_encoder_iv_obs_v2",
+    "exp08_sim_baseline_tiny_office",
+    "exp08_sim_baseline_small_office",
+    "exp08_sim_to_real_tiny_office",
+    "exp08_sim_to_real_small_office",
+    "exp07_enterprise_scale"
+  ],
+  "status": {
+    "exp01_reconnaissance_foundations": "complete",
+    "exp05_constructs_budget_pressure": "complete",
+    "exp05_constructs_false_positives": "complete",
+    "exp05_constructs_sparse_observation": "complete",
+    "exp05_constructs_stopping_voi": "complete",
+    "exp05_constructs_information_dependency": "complete",
+    "exp04_deep_encoder_iv_obs_v1": "complete",
+    "exp04_deep_encoder_iv_obs_v2": "complete",
+    "exp08_sim_baseline_tiny_office": "complete",
+    "exp08_sim_baseline_small_office": "complete",
+    "exp08_sim_to_real_tiny_office": "complete",
+    "exp08_sim_to_real_small_office": "complete",
+    "exp07_enterprise_scale": "complete"
+  },
+  "report": "results/report",
+  "details": "results/details"
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.5.21" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-mire21.docker_mrf_deep_sink" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.5.22" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-mire22.docker_mrf_deep_sink" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.5.23" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-mire23.docker_mrf_deep_sink" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.5.24" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-mire24.docker_mrf_deep_sink" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.5.25" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-mire25.docker_mrf_deep_sink" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.5.26" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-mire26.docker_mrf_deep_sink" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="6 hosts up" exit="success"/><hosts up="6" down="0" total="6"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,10 @@
+<?xml version="1.0"?><nmaprun><host><status state="up"/>
+<address addr="10.20.2.21" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="nginx"/></port></ports></host><host><status state="up"/>
+<address addr="10.20.2.22" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="nginx"/></port></ports></host><host><status state="up"/>
+<address addr="10.20.2.30" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="21"><state state="open"/>
+<service name="ftp" product="vsftpd"/></port></ports></host></nmaprun>

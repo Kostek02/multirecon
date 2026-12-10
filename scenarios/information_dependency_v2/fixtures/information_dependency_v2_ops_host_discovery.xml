@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Wed Dec  9 14:23:52 2026 as: /usr/bin/nmap -oX - -sn 10.30.3.31-34 -->
+<nmaprun scanner="nmap" args="/usr/bin/nmap -oX - -sn 10.30.3.31-34" start="1796826232" startstr="Wed Dec  9 14:23:52 2026" version="7.98" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.30.3.31" addrtype="ipv4"/>
+<address addr="02:42:0A:1E:03:1F" addrtype="mac"/>
+<hostnames>
+<hostname name="mrf-id2-bastion01.docker_mrf_id2_ops" type="PTR"/>
+</hostnames>
+<times srtt="17" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.30.3.32" addrtype="ipv4"/>
+<address addr="02:42:0A:1E:03:20" addrtype="mac"/>
+<hostnames>
+<hostname name="mrf-id2-ci01.docker_mrf_id2_ops" type="PTR"/>
+</hostnames>
+<times srtt="104" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.30.3.33" addrtype="ipv4"/>
+<address addr="02:42:0A:1E:03:21" addrtype="mac"/>
+<hostnames>
+<hostname name="mrf-id2-mon01.docker_mrf_id2_ops" type="PTR"/>
+</hostnames>
+<times srtt="27" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.30.3.34" addrtype="ipv4"/>
+<address addr="02:42:0A:1E:03:22" addrtype="mac"/>
+<hostnames>
+<hostname name="mrf-id2-build01.docker_mrf_id2_ops" type="PTR"/>
+</hostnames>
+<times srtt="13" rttvar="5000" to="100000"/>
+</host>
+<runstats><finished time="1796826232" timestr="Wed Dec  9 14:23:52 2026" summary="Nmap done at Wed Dec  9 14:23:52 2026; 4 IP addresses (4 hosts up) scanned in 0.06 seconds" elapsed="0.06" exit="success"/><hosts up="4" down="0" total="4"/>
+</runstats>
+</nmaprun>

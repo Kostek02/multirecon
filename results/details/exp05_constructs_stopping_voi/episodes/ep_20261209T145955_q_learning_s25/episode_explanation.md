@@ -1,0 +1,37 @@
+# Episode explanation: ep_20261209T145955_q_learning_s25
+
+- **Strategy:** q_learning
+- **Scenario:** stopping_voi
+- **Backend:** stochastic_fixture
+
+## Summary
+
+Episode ended after 7 steps (critical=1.00, service=1.00, reason=budget_exhausted).
+Critical asset first reached at step 5.
+
+## Stopping
+
+Budget exhausted (no voluntary stop). See regret_vs_oracle_steps in metrics.json for over-reconnaissance.
+
+Information plateau steps (zero new facts on scan): [7]
+
+## Decision highlights
+
+- Step 1: service_scan(dmz) — Q margin=40.8647 runner_up=35.8781
+- Step 2: subnet_discovery(dmz) — Q margin=25.8147 runner_up=3.3
+- Step 3: pivot(jump01) — Q margin=33.5659 runner_up=0.0
+- Step 4: service_scan(dmz) — Q margin=5.3963 runner_up=0.0
+- Step 5: service_scan(internal) — Q margin=9.6272 runner_up=1.3
+- Step 6: subnet_discovery(internal) — Q margin=9.1317 runner_up=0.2346
+- Step 7: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+
+## Oracle divergence
+
+First divergence from validator oracle at step 2.
+Oracle expected: jump01 is the sole pivot role host unlocking internal subnet.
+
+## Metrics
+
+- Regret vs oracle: **3** steps
+- Exploitation success: **True**
+- Oracle alignment score: **0.5714**

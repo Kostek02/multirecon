@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-06-27T23:40:43.744927Z",
+  "hyperparameters": {
+    "batch_size": 32,
+    "buffer_size": 2000,
+    "epsilon_decay_episodes": 160,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95,
+    "hidden_dim": 64,
+    "learning_rate": 0.001,
+    "min_buffer_size": 64,
+    "target_sync_every": 50,
+    "tensorboard": false,
+    "train_steps_per_episode": 2
+  },
+  "network": {
+    "action_feat_dim": 30,
+    "hidden_dim": 64,
+    "obs_dim": 134
+  },
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "private",
+    "git_commit": "93bb211",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6",
+    "seed": 42,
+    "training_config_path": "experiments/training/lec/deep_chain_v1__dqn__obs_v2.yaml",
+    "training_config_sha256": "f14e8dcb7a42eae7aa709095c4a937cc1878f6276dfb42854d3f98997b641fb8"
+  },
+  "scenario_id": "deep_chain_v1",
+  "schema_version": "2.0",
+  "strategy": "dqn",
+  "training_episodes": 200,
+  "weights_file": "deep_chain_v1__dqn__obs_v2.pt",
+  "weights_sha256": "bb09ad6a72c87f9069c2e2229f3850feb77a78057a1534d5bb7023b5df06a115"
+}

@@ -1,0 +1,38 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "1.0.0",
+  "duration_ms": 56,
+  "episode_id": "ep_20261209T145939_no_recon_s30",
+  "experiment_id": "exp05_constructs_stopping_voi",
+  "finished_at": "2026-12-09T14:59:39.768926Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "stopping_voi",
+  "scenario_path": "scenarios/stopping_voi/scenario.yaml",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969",
+  "schema_version": "2.0",
+  "seed": 30,
+  "started_at": "2026-12-09T14:59:39.711939Z",
+  "status": "finished",
+  "strategy": "no_recon"
+}

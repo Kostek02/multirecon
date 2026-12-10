@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-06-27T23:47:17.376575Z",
+  "hyperparameters": {
+    "batch_size": 32,
+    "buffer_size": 2000,
+    "epsilon_decay_episodes": 160,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95,
+    "hidden_dim": 64,
+    "learning_rate": 0.001,
+    "min_buffer_size": 64,
+    "target_sync_every": 50,
+    "tensorboard": false,
+    "train_steps_per_episode": 2
+  },
+  "network": {
+    "action_feat_dim": 16,
+    "hidden_dim": 64,
+    "obs_dim": 58
+  },
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "private",
+    "git_commit": "93bb211",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6",
+    "seed": 42,
+    "training_config_path": "experiments/training/lec/small_office__dqn__obs_v2.yaml",
+    "training_config_sha256": "6bbbc0c383233f9ddb2c1cf7d05a066b335e09461bd0b9cd52f218da2b54c6fc"
+  },
+  "scenario_id": "small_office",
+  "schema_version": "2.0",
+  "strategy": "dqn",
+  "training_episodes": 200,
+  "weights_file": "small_office__dqn__obs_v2.pt",
+  "weights_sha256": "57529b1b7e927e71a8201c04822acd957f702a76e8736f563fb8efe1f950393e"
+}

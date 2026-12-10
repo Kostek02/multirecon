@@ -1,0 +1,56 @@
+{
+  "annotations": {},
+  "backend_mode": "offline_fixture",
+  "episode_id": "ep_20260627T154350_heuristic_s42",
+  "run_context": "episode",
+  "scenario_id": "tiny_office",
+  "scenario_sha256": "823dbb898eddd8657db47a2d749551f30a6ce0fe028a6e3fe7e53737ab7332aa",
+  "schema_version": "1.3",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": "jump01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0004.xml",
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 5
+    }
+  ]
+}

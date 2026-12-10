@@ -1,0 +1,160 @@
+{
+  "behaviour": {
+    "action_entropy": 2.1281,
+    "oracle_step_match_rate": 0.2857,
+    "plateau_duration": 2,
+    "policy_divergence_rate": 0.2857,
+    "redundant_scan_rate": 0.4,
+    "scan_action_entropy": 1.371,
+    "stopping_confidence": 0.2031
+  },
+  "cost": {
+    "budget_remaining": 6,
+    "duration_ms": 139,
+    "pivot_count": 1,
+    "scan_count": 5,
+    "step_count": 7,
+    "total_action_cost": 10
+  },
+  "coverage": {
+    "critical": 1.0,
+    "host": 1.0,
+    "service": 0.8,
+    "topology": 1.0
+  },
+  "downstream_utility": {
+    "critical_discovery_step": null,
+    "discovered_critical_hosts": [
+      "db01"
+    ],
+    "objective_reachable": true,
+    "success": false
+  },
+  "efficiency": {
+    "budget_utilisation": 0.625,
+    "facts_per_action": 1.4286,
+    "facts_per_scan": 2.0,
+    "new_facts_total": 10,
+    "pivot_efficiency": 1.0,
+    "scan_diversity": 3,
+    "scan_efficiency": 1.8
+  },
+  "episode_id": "ep_20261209T150005_dqn_s19",
+  "experiment_id": "exp05_constructs_stopping_voi",
+  "information": {
+    "coverage_velocity": 0.25,
+    "cumulative_information_gain": 10,
+    "info_gain_per_cost": 1.0,
+    "marginal_facts_per_action_mean": 1.4286,
+    "time_to_last_new_information": 4
+  },
+  "observation_encoder": "obs_v2",
+  "recon": {
+    "discovery_latency": 4,
+    "information_gain_total": 10,
+    "oracle_alignment_score": 0.5714,
+    "time_to_first_pivot": 2
+  },
+  "redundancy": {
+    "redundancy_rate": 0.2857,
+    "redundant_action_count": 2
+  },
+  "reward_decomposition": {
+    "cumulative": {
+      "cost": 10.0,
+      "information": 85.0,
+      "pivot": 20.0,
+      "redundancy": -4.0,
+      "total": 91.0
+    },
+    "per_step": [
+      {
+        "cost": 3.0,
+        "information": 45.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 42.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 13.0
+      },
+      {
+        "cost": 1.0,
+        "information": 10.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 9.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 0.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 0.0
+      }
+    ]
+  },
+  "reward_total": 91.0,
+  "rl": {
+    "mean_q_margin": 2.0712,
+    "mean_value_estimate": 24.823,
+    "unseen_state_rate": 1.0,
+    "unseen_state_steps": 7
+  },
+  "scan_quality": {
+    "false_negatives": 0,
+    "false_positives": 0,
+    "known_host_count": 5,
+    "redundant_scans": 2,
+    "scan_count": 5
+  },
+  "scenario_id": "stopping_voi",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969",
+  "schema_version": "1.3",
+  "seed": 19,
+  "stopping": {
+    "belief_entropy_at_stop": -0.0,
+    "coverage_at_stop": {
+      "critical": 1.0,
+      "host": 1.0,
+      "service": 0.8,
+      "topology": 1.0
+    },
+    "critical_at_stop": 1.0,
+    "critical_discovery_step": 4,
+    "marginal_value_post_critical": 0,
+    "marginal_voi_at_stop": 0.0,
+    "over_reconnaissance_steps": null,
+    "regret_vs_oracle_steps": 3,
+    "steps_after_critical": 3,
+    "termination_reason": "stop",
+    "under_reconnaissance": 0.0,
+    "voluntary_stop": true
+  },
+  "strategy": "dqn"
+}

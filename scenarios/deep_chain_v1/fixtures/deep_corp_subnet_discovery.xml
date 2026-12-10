@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.2.21" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-ws01.docker_mrf_deep_corp" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.2.22" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-ws02.docker_mrf_deep_corp" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.2.23" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-ws03.docker_mrf_deep_corp" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.2.24" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-ws04.docker_mrf_deep_corp" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.41.2.30" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-bridge01.docker_mrf_deep_corp" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="5 hosts up" exit="success"/><hosts up="5" down="0" total="5"/>
+</runstats>
+</nmaprun>

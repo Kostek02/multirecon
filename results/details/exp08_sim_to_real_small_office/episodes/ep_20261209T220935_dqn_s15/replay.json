@@ -1,0 +1,72 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/small_office_dqn_obs_v3.json",
+    "checkpoint_sha256": "6357eaf4319f6ba437a9faa09bc184e2f23bb813bee1fbf54f59e155143c11f6",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v3",
+    "rca_observations": true
+  },
+  "backend_mode": "live",
+  "episode_id": "ep_20261209T220935_dqn_s15",
+  "run_context": "experiment",
+  "scenario_id": "small_office",
+  "scenario_sha256": "b5e94535f3bec1fb6e680e3a2143449093766d9de6a8c2f99e56d8e4ca1e9164",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": "jump01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "user_lan",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": "files01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "server_lan",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0005.xml",
+      "step": 5
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 6
+    }
+  ]
+}

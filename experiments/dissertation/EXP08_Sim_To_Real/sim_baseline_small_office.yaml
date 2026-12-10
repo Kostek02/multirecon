@@ -1,0 +1,45 @@
+# EXP08 — Sim baseline (small_office) — offline eval before live Docker
+campaign_schema: "1.0"
+
+_seeds_100: &seeds_100 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+
+research:
+  experiment: EXP08
+  question: "Offline sim baseline for offline sim vs live Docker parity (H8)"
+  hypotheses: [H8]
+
+campaign:
+  id: exp08_sim_baseline_small_office
+  scenario_id: small_office
+  observation_encoder: obs_v3
+  phase: confirmatory
+  backends: [offline_fixture]
+  benchmark:
+    validate: true
+    tier: training
+  analysis:
+    explainability: full
+    min_n_for_inferential: 100
+  outputs:
+    root: results
+    narratives: true
+    figures: true
+    reports: true
+    export_formats: [csv, md]
+    promote_episodes: true
+  training:
+    policy: never
+  strategies:
+    - strategy: heuristic
+      seeds: *seeds_100
+    - strategy: q_learning
+      checkpoint: tests/fixtures/checkpoints/small_office_qlearning_obs_v3.json
+      observation_encoder: obs_v3
+      seeds: *seeds_100
+    - strategy: dqn
+      checkpoint: tests/fixtures/checkpoints/small_office_dqn_obs_v3.json
+      observation_encoder: obs_v3
+      seeds: *seeds_100
+  parity:
+    check: false
+    baseline_campaign: exp08_sim_baseline_small_office

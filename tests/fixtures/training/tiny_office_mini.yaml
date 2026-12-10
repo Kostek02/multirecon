@@ -1,0 +1,14 @@
+# Mini training config for CI
+training:
+  id: tiny_office_qlearning_mini
+  scenario_id: tiny_office
+  backend_mode: offline_fixture
+  episodes: 50
+  seed: 42
+  checkpoint_out: checkpoints/tiny_office_qlearning_mini.json
+  hyperparameters:
+    alpha: 0.1
+    gamma: 0.95
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 40

@@ -1,0 +1,98 @@
+# Episode narrative: ep_20261209T150526_q_learning_s85
+
+- **Strategy:** q_learning
+- **Scenario:** deep_chain_v1
+- **Seed:** 85
+- **Backend:** stochastic_fixture
+
+## Step trace
+
+| Step | Action | Facts | Critical | Rule / policy | Notes |
+| ---- | ------ | ----- | -------- | ------------- | ----- |
+| 1 | service_scan(dmz) | 8 | 0.00 | Q margin=83.2845 | — |
+| 2 | service_scan(dmz) | 2 | 0.00 | Q margin=127.5429 | — |
+| 3 | pivot(apex01) | 1 | 0.00 | Q margin=90.0449 | — |
+| 4 | service_scan(sink) | 12 | 0.00 | Q margin=111.8594 | — |
+| 5 | pivot(jump01) | 1 | 0.00 | Q margin=98.5225 | — |
+| 6 | subnet_discovery(corp) | 4 | 0.00 | Q margin=67.742 | — |
+| 7 | host_discovery(corp) | 1 | 0.00 | Q margin=28.9324 | — |
+| 8 | pivot(bridge01) | 1 | 0.00 | Q margin=67.8364 | — |
+| 9 | host_discovery(ops) | 2 | 0.00 | Q margin=43.8861 | — |
+| 10 | service_scan(ops) | 3 | 0.00 | Q margin=23.1869 | — |
+| 11 | pivot(relay01) | 1 | 0.00 | Q margin=26.8026 | — |
+| 12 | host_discovery(dc) | 1 | 1.00 | Q margin=5.9064 | — |
+| 13 | stop | 0 | 1.00 | Q margin=0.3 | — |
+
+## ASCII summary
+
+```
+Episode: ep_20261209T150526_q_learning_s85  strategy=q_learning  seed=85  backend=stochastic_fixture
+Scenario: deep_chain_v1  sha256=3d3a0b096da8…
+
+Step  Action                     ΔKnow  Hosts    Svc   Crit   Reward  Budget
+----------------------------------------------------------------------------------
+   1  service_scan(dmz)         +4h,+4s   0.20   0.20   0.00     57.0      23
+      valid_actions=4
+      step_outcome: Δcrit=0.00 facts=8
+      q_learning: Q=230.9285 margin=83.2845
+      scan_duration_ms=0
+   2  service_scan(dmz)         +1h,+1s   0.25   0.25   0.00     12.0      20
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=2
+      q_learning: Q=182.4395 margin=127.5429
+      scan_duration_ms=0
+   3  pivot(apex01)              +1net   0.25   0.25   0.00     33.0      18
+      valid_actions=6
+      step_outcome: Δcrit=0.00 facts=1
+      q_learning: Q=183.92 margin=90.0449
+   4  service_scan(sink)        +6h,+6s   0.55   0.55   0.00     87.0      15
+      valid_actions=8
+      step_outcome: Δcrit=0.00 facts=12
+      q_learning: Q=163.5557 margin=111.8594
+      scan_duration_ms=0
+   5  pivot(jump01)              +1net   0.55   0.55   0.00     33.0      13
+      valid_actions=8
+      step_outcome: Δcrit=0.00 facts=1
+      q_learning: Q=117.4838 margin=98.5225
+   6  subnet_discovery(corp)       +4h   0.75   0.55   0.00     38.0      11
+      valid_actions=10
+      step_outcome: Δcrit=0.00 facts=4
+      q_learning: Q=91.8433 margin=67.742
+      scan_duration_ms=0
+   7  host_discovery(corp)         +1h   0.80   0.55   0.00      9.0      10
+      valid_actions=10
+      step_outcome: Δcrit=0.00 facts=1
+      q_learning: Q=34.5675 margin=28.9324
+      scan_duration_ms=0
+   8  pivot(bridge01)            +1net   0.80   0.55   0.00     33.0       8
+      valid_actions=11
+      step_outcome: Δcrit=0.00 facts=1
+      q_learning: Q=77.6258 margin=67.8364
+   9  host_discovery(ops)          +2h   0.90   0.55   0.00     19.0       7
+      valid_actions=13
+      step_outcome: Δcrit=0.00 facts=2
+      q_learning: Q=52.4551 margin=43.8861
+      scan_duration_ms=0
+  10  service_scan(ops)         +1h,+2s   0.95   0.65   0.00     17.0       4
+      valid_actions=13
+      step_outcome: Δcrit=0.00 facts=3
+      q_learning: Q=26.282 margin=23.1869
+      scan_duration_ms=0
+  11  pivot(relay01)             +1net   0.95   0.65   0.00     33.0       2
+      valid_actions=14
+      step_outcome: Δcrit=0.00 facts=1
+      q_learning: Q=26.8026 margin=26.8026
+  12  host_discovery(dc)           +1h   1.00   0.65   1.00      9.0       1 *crit*
+      valid_actions=11
+      step_outcome: Δcrit=1.00 facts=1
+      q_learning: Q=6.05 margin=5.9064
+      scan_duration_ms=0
+  13  stop                           —   1.00   0.65   1.00      0.0       1
+      valid_actions=6
+      step_outcome: Δcrit=0.00 facts=0
+      stopping: crit=1.00 steps_after_critical=1
+      q_learning: Q=0.0 margin=0.3
+
+Finished: 13 steps, critical=1.00, service=0.65, reason=stop
+Critical discovered at step 12
+```

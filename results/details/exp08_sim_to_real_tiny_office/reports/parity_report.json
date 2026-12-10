@@ -1,0 +1,24 @@
+[
+  {
+    "scenario_id": "tiny_office",
+    "subnet": "dmz",
+    "action_type": "service_scan",
+    "offline_fixture_hash": "cca5c93c890c55d8",
+    "offline_fixture_steps": 5,
+    "live_hash": "378ea592ced5de92",
+    "live_steps": 6,
+    "hashes_match": false,
+    "scan_range": "10.10.1.11-13"
+  },
+  {
+    "scenario_id": "tiny_office",
+    "subnet": "internal",
+    "action_type": "service_scan",
+    "offline_fixture_hash": "cca5c93c890c55d8",
+    "offline_fixture_steps": 5,
+    "live_hash": "6eef7a4d5efb92b4",
+    "live_steps": 6,
+    "hashes_match": false,
+    "scan_range": "10.10.2.0/24"
+  }
+]

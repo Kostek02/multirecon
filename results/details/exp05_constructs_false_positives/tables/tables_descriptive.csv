@@ -1,0 +1,6 @@
+strategy,run_count,critical_coverage_mean,critical_coverage_ci_low,critical_coverage_ci_high,host_coverage_mean,service_coverage_mean,facts_per_action_mean,step_count_mean,steps_after_critical_mean,exploitation_success_rate
+dqn,100,0.95,0.9,0.99,0.968,0.754,1.2126,9.0,4.0421,0.23
+heuristic,100,1.0,1.0,1.0,0.988,0.528,0.8129,11.81,5.42,0.02
+human,1,1.0,1.0,1.0,0.8,0.8,2.25,4.0,1.0,1.0
+no_recon,100,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+q_learning,100,0.84,0.76,0.91,0.842,0.534,0.7888,11.15,6.1667,0.02

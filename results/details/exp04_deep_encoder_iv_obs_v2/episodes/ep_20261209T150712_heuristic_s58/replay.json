@@ -1,0 +1,160 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T150712_heuristic_s58",
+  "run_context": "experiment",
+  "scenario_id": "deep_chain_v1",
+  "scenario_sha256": "3d3a0b096da808a932e10b4a70e062d407cc1798e597677f272fe3f58ee1c27e",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": "apex01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": "jump01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0005.xml",
+      "step": 5
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0006.xml",
+      "step": 6
+    },
+    {
+      "action": {
+        "target_host": "bridge01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 7
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0008.xml",
+      "step": 8
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "ops",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0009.xml",
+      "step": 9
+    },
+    {
+      "action": {
+        "target_host": "relay01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 10
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dc",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0011.xml",
+      "step": 11
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "sink",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0012.xml",
+      "step": 12
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0013.xml",
+      "step": 13
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0014.xml",
+      "step": 14
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0015.xml",
+      "step": 15
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "corp",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0016.xml",
+      "step": 16
+    }
+  ]
+}

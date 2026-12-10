@@ -1,0 +1,76 @@
+{
+  "backend_mode": "stochastic_fixture",
+  "discovered_host_ids": [
+    "apex01",
+    "app01",
+    "bridge01",
+    "cache01",
+    "ftp01",
+    "jump01",
+    "mail01",
+    "relay01",
+    "ws01",
+    "ws02",
+    "ws03",
+    "ws04"
+  ],
+  "episode_id": "ep_20261209T150538_dqn_s76",
+  "final_coverage": {
+    "critical": 0.0,
+    "host": 0.6,
+    "service": 0.6,
+    "topology": 1.0
+  },
+  "first_oracle_divergence": null,
+  "frontier_size_per_step": [
+    4,
+    6,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    16,
+    16
+  ],
+  "phantom_hosts_filtered_total": 1,
+  "q_margin_per_step": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "redundant_action_count": 2,
+  "scan_xml_hashes": [
+    "step_0001.xml:c3c9249ed230672f",
+    "step_0004.xml:0957a0b366819177",
+    "step_0006.xml:fd5d39e1d32d160b",
+    "step_0008.xml:fd5d39e1d32d160b",
+    "step_0009.xml:fd5d39e1d32d160b",
+    "step_0010.xml:fd5d39e1d32d160b"
+  ],
+  "scenario_id": "deep_chain_v1",
+  "state_key_sequence": [
+    "(1, 1, 1, 0, 4, 4, 1)",
+    "(1, 1, 1, 0, 4, 4, 2)",
+    "(1, 1, 1, 0, 4, 4, 3)",
+    "(1, 1, 1, 0, 9, 9, 3)",
+    "(1, 1, 1, 0, 9, 9, 4)",
+    "(1, 1, 1, 0, 11, 11, 4)",
+    "(1, 1, 1, 0, 11, 11, 5)",
+    "(1, 1, 1, 0, 12, 12, 5)",
+    "(1, 1, 1, 0, 12, 12, 5)",
+    "(1, 1, 1, 0, 12, 12, 5)"
+  ],
+  "step_count": 10,
+  "strategy": "dqn",
+  "unique_state_keys": 8,
+  "unseen_state_steps": 10
+}

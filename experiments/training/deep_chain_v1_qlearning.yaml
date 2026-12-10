@@ -1,0 +1,15 @@
+# Q-Learning training — deep_chain_v1 (hard multi-pivot chain)
+training:
+  id: deep_chain_v1_qlearning
+  scenario_id: deep_chain_v1
+  backend_mode: offline_fixture
+  episodes: 2500
+  seed: 1
+  checkpoint_out: tests/fixtures/checkpoints/deep_chain_v1_qlearning.json
+  hyperparameters:
+    alpha: 0.1
+    gamma: 0.95
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 2000
+    eval_every: 75

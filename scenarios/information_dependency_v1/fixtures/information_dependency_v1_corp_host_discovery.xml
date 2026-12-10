@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up"/><address addr="10.20.2.21" addrtype="ipv4"/></host>
+<host><status state="up"/><address addr="10.20.2.22" addrtype="ipv4"/></host>
+<runstats><finished exit="success"/><hosts up="2" down="0" total="2"/></runstats>
+</nmaprun>

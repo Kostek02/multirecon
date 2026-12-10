@@ -1,0 +1,98 @@
+# Decision timeline — ep_20261209T150225_q_learning_s50
+
+Strategy: **q_learning** | Scenario: **information_dependency_v2** | Seed: 50
+
+## Step 1
+- **Action:** `service_scan` dmz
+- **Reward:** 72.0
+- **Critical coverage:** 0.0
+
+## Step 2
+- **Action:** `service_scan` corp
+- **Reward:** 72.0
+- **Critical coverage:** 0.0
+
+## Step 3
+- **Action:** `subnet_discovery` ops
+- **Reward:** 28.0
+- **Critical coverage:** 0.0
+
+## Step 4
+- **Action:** `host_discovery` ops
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 5
+- **Action:** `service_scan` dmz
+- **Reward:** -5.0
+- **Critical coverage:** 0.0
+
+## Step 6
+- **Action:** `host_discovery` ops
+- **Reward:** 9.0
+- **Critical coverage:** 0.0
+
+## Step 7
+- **Action:** `service_scan` dmz
+- **Reward:** -5.0
+- **Critical coverage:** 0.0
+
+## Step 8
+- **Action:** `service_scan` ops
+- **Reward:** 7.0
+- **Critical coverage:** 0.0
+
+## Step 9
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 10
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 11
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 12
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 13
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 14
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 15
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 16
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 17
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 18
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 19
+- **Action:** `host_discovery` corp
+- **Reward:** -3.0
+- **Critical coverage:** 0.0

@@ -1,0 +1,9 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,1,service_scan,dmz,,0.0,0.6,0.6,0.5,42.0,13,3,3,0,False,,40.8647,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,2,pivot,,jump01,0.0,0.6,0.6,1.0,33.0,11,0,0,1,False,,36.5591,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,3,service_scan,internal,,0.0,0.6,0.6,1.0,-5.0,8,0,0,0,True,,14.136,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,4,service_scan,internal,,1.0,0.8,0.8,1.0,12.0,5,1,1,0,False,,16.1333,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,5,subnet_discovery,internal,,1.0,1.0,1.0,1.0,13.0,3,1,1,0,False,,12.3098,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,6,host_discovery,dmz,,1.0,1.0,1.0,1.0,-3.0,2,0,0,0,True,,0.0,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,7,host_discovery,dmz,,1.0,1.0,1.0,1.0,-3.0,1,0,0,0,True,,0.0,
+stopping_voi,q_learning,ep_20261209T145954_q_learning_s15,15,8,host_discovery,dmz,,1.0,1.0,1.0,1.0,-3.0,0,0,0,0,True,,0.0,

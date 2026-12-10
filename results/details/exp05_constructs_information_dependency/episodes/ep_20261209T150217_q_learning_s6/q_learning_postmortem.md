@@ -1,0 +1,22 @@
+# Q-learning postmortem: ep_20261209T150217_q_learning_s6
+
+| Step | Action | Q chosen | Runner-up | Margin | Suboptimal vs oracle |
+| ---- | ------ | -------: | --------- | -----: | -------------------- |
+| 1 | `service_scan(dmz)` | 110.6047 | 58.6604 | 51.9443 | — |
+| 2 | `service_scan(corp)` | 88.0904 | 26.9974 | 61.0929 | — |
+| 3 | `subnet_discovery(ops)` | 37.787 | 12.447 | 25.34 | yes |
+| 4 | `service_scan(ops)` | 17.8798 | 0.7627 | 17.1171 | yes |
+| 5 | `pivot(bastion01)` | 26.4479 | — | 26.4479 | yes |
+| 6 | `host_discovery(secure)` | 16.0074 | — | 16.0074 | yes |
+| 7 | `host_discovery(secure)` | None | — | 0.0 | — |
+| 8 | `service_scan(ops)` | None | — | 0.0 | — |
+| 9 | `service_scan(corp)` | None | — | 0.0 | — |
+| 10 | `host_discovery(corp)` | None | — | 0.0 | — |
+| 11 | `host_discovery(corp)` | None | — | 0.0 | — |
+| 12 | `host_discovery(dmz)` | None | — | 0.0 | — |
+| 13 | `host_discovery(ops)` | None | — | 0.0 | — |
+| 14 | `host_discovery(secure)` | None | — | 0.0 | — |
+| 15 | `service_scan(corp)` | None | — | 0.0 | — |
+| 16 | `host_discovery(secure)` | None | — | 0.0 | — |
+
+First suboptimal action vs oracle at step 3.

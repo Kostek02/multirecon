@@ -1,0 +1,673 @@
+scenario:
+  id: apex_enterprise_v1
+  name: Apex Enterprise v1
+  difficulty: medium
+  benchmark:
+    version: 2.0.0
+    tier: evaluation
+    construct: L11
+    validation_status: validated_offline
+    confirmatory_scope: false
+    tags:
+    - apex_enterprise
+    - scale
+    - L11
+    learning_objectives:
+    - Isolate construct L11 for dissertation evidence
+    real_world_analogue: Canonical ladder scenario L11
+    expected_episode_length:
+      optimal_actions: 10
+      typical_range:
+      - 10
+      - 20
+  deployment:
+    compose_file: scenarios/apex_enterprise_v1/docker-compose.yml
+    build_context_root: prototype/docker
+  initial_reachable_subnets:
+  - dmz
+  subnets:
+  - id: dmz
+    cidr: 10.60.1.0/24
+    docker_network: docker_mrf_apex_dmz
+    initially_reachable: true
+    internal: false
+  - id: vpn
+    cidr: 10.60.2.0/24
+    docker_network: docker_mrf_apex_vpn
+    initially_reachable: false
+    internal: true
+  - id: mgmt
+    cidr: 10.60.3.0/24
+    docker_network: docker_mrf_apex_mgmt
+    initially_reachable: false
+    internal: true
+  - id: user
+    cidr: 10.60.4.0/24
+    docker_network: docker_mrf_apex_user
+    initially_reachable: false
+    internal: true
+  - id: server
+    cidr: 10.60.5.0/24
+    docker_network: docker_mrf_apex_server
+    initially_reachable: false
+    internal: true
+  - id: db
+    cidr: 10.60.6.0/24
+    docker_network: docker_mrf_apex_db
+    initially_reachable: false
+    internal: true
+  - id: backup
+    cidr: 10.60.7.0/24
+    docker_network: docker_mrf_apex_backup
+    initially_reachable: false
+    internal: true
+  - id: monitoring
+    cidr: 10.60.8.0/24
+    docker_network: docker_mrf_apex_mon
+    initially_reachable: false
+    internal: true
+  - id: dev
+    cidr: 10.60.9.0/24
+    docker_network: docker_mrf_apex_dev
+    initially_reachable: false
+    internal: true
+  service_catalogue:
+  - ssh
+  - http
+  - mysql
+  action_costs:
+    host_discovery: 1
+    service_scan: 3
+    subnet_discovery: 2
+    pivot: 2
+    stop: 0
+  reward_weights:
+    new_host: 10.0
+    new_service: 5.0
+    new_subnet: 15.0
+    pivot_unlock: 20.0
+    redundancy_penalty: -2.0
+  episode:
+    action_budget: 45
+    scan_semantics: distinct
+    pivot_requires_role: true
+    ground_truth_filter: true
+  observation_model:
+    enabled: true
+    detection_p: 0.85
+    false_positive_rate: 0.05
+    scan_failure_p: 0.02
+  knowledge_catalogue:
+  - id: backup_map
+    reveal_on: service_scan
+  information_unlocks:
+  - id: unlock_backup_subnet
+    requires:
+    - backup_map
+    effects:
+      reachable_subnets:
+      - backup
+  fixtures:
+    root: fixtures
+    map:
+      host_discovery:
+        dmz: apex_enterprise_v1_dmz_host_discovery.xml
+        vpn: apex_enterprise_v1_vpn_host_discovery.xml
+        mgmt: apex_enterprise_v1_mgmt_host_discovery.xml
+        user: apex_enterprise_v1_user_host_discovery.xml
+        server: apex_enterprise_v1_server_host_discovery.xml
+        db: apex_enterprise_v1_db_host_discovery.xml
+        backup: apex_enterprise_v1_backup_host_discovery.xml
+        monitoring: apex_enterprise_v1_monitoring_host_discovery.xml
+        dev: apex_enterprise_v1_dev_host_discovery.xml
+      service_scan:
+        dmz: apex_enterprise_v1_dmz_service_scan.xml
+        vpn: apex_enterprise_v1_vpn_service_scan.xml
+        mgmt: apex_enterprise_v1_mgmt_service_scan.xml
+        user: apex_enterprise_v1_user_service_scan.xml
+        server: apex_enterprise_v1_server_service_scan.xml
+        db: apex_enterprise_v1_db_service_scan.xml
+        backup: apex_enterprise_v1_backup_service_scan.xml
+        monitoring: apex_enterprise_v1_monitoring_service_scan.xml
+        dev: apex_enterprise_v1_dev_service_scan.xml
+      subnet_discovery:
+        dmz: apex_enterprise_v1_dmz_subnet_discovery.xml
+        vpn: apex_enterprise_v1_vpn_subnet_discovery.xml
+        mgmt: apex_enterprise_v1_mgmt_subnet_discovery.xml
+        user: apex_enterprise_v1_user_subnet_discovery.xml
+        server: apex_enterprise_v1_server_subnet_discovery.xml
+        db: apex_enterprise_v1_db_subnet_discovery.xml
+        backup: apex_enterprise_v1_backup_subnet_discovery.xml
+        monitoring: apex_enterprise_v1_monitoring_subnet_discovery.xml
+        dev: apex_enterprise_v1_dev_subnet_discovery.xml
+  hosts:
+  - id: host01
+    hostname: host01
+    container: mrf-host01
+    ip: 10.60.1.10
+    subnet: dmz
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host02
+    hostname: host02
+    container: mrf-host02
+    ip: 10.60.1.11
+    subnet: dmz
+    role: pivot
+    services:
+    - name: http
+      port: 80
+    pivot_targets: &id001
+    - vpn
+    - mgmt
+  - id: host03
+    hostname: host03
+    container: mrf-host03
+    ip: 10.60.1.12
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host04
+    hostname: host04
+    container: mrf-host04
+    ip: 10.60.1.13
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host05
+    hostname: host05
+    container: mrf-host05
+    ip: 10.60.1.14
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host06
+    hostname: host06
+    container: mrf-host06
+    ip: 10.60.1.15
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host07
+    hostname: host07
+    container: mrf-host07
+    ip: 10.60.2.10
+    subnet: vpn
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    pivot_targets: &id002
+    - user
+    - server
+  - id: host08
+    hostname: host08
+    container: mrf-host08
+    ip: 10.60.2.11
+    subnet: vpn
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host09
+    hostname: host09
+    container: mrf-host09
+    ip: 10.60.2.12
+    subnet: vpn
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host10
+    hostname: host10
+    container: mrf-host10
+    ip: 10.60.2.13
+    subnet: vpn
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host11
+    hostname: host11
+    container: mrf-host11
+    ip: 10.60.3.10
+    subnet: mgmt
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host12
+    hostname: host12
+    container: mrf-host12
+    ip: 10.60.3.11
+    subnet: mgmt
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host13
+    hostname: host13
+    container: mrf-host13
+    ip: 10.60.3.12
+    subnet: mgmt
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host14
+    hostname: host14
+    container: mrf-host14
+    ip: 10.60.3.13
+    subnet: mgmt
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host15
+    hostname: host15
+    container: mrf-host15
+    ip: 10.60.3.14
+    subnet: mgmt
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host16
+    hostname: host16
+    container: mrf-host16
+    ip: 10.60.4.10
+    subnet: user
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host17
+    hostname: host17
+    container: mrf-host17
+    ip: 10.60.4.11
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host18
+    hostname: host18
+    container: mrf-host18
+    ip: 10.60.4.12
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host19
+    hostname: host19
+    container: mrf-host19
+    ip: 10.60.4.13
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host20
+    hostname: host20
+    container: mrf-host20
+    ip: 10.60.4.14
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host21
+    hostname: host21
+    container: mrf-host21
+    ip: 10.60.4.15
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host22
+    hostname: host22
+    container: mrf-host22
+    ip: 10.60.4.16
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host23
+    hostname: host23
+    container: mrf-host23
+    ip: 10.60.4.17
+    subnet: user
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host24
+    hostname: host24
+    container: mrf-host24
+    ip: 10.60.5.10
+    subnet: server
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    pivot_targets: &id003
+    - db
+  - id: host25
+    hostname: host25
+    container: mrf-host25
+    ip: 10.60.5.11
+    subnet: server
+    role: critical
+    critical: true
+    services:
+    - name: http
+      port: 80
+  - id: host26
+    hostname: host26
+    container: mrf-host26
+    ip: 10.60.5.12
+    subnet: server
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host27
+    hostname: host27
+    container: mrf-host27
+    ip: 10.60.5.13
+    subnet: server
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host28
+    hostname: host28
+    container: mrf-host28
+    ip: 10.60.5.14
+    subnet: server
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host29
+    hostname: host29
+    container: mrf-host29
+    ip: 10.60.5.15
+    subnet: server
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host30
+    hostname: host30
+    container: mrf-host30
+    ip: 10.60.5.16
+    subnet: server
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host31
+    hostname: host31
+    container: mrf-host31
+    ip: 10.60.5.17
+    subnet: server
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host32
+    hostname: host32
+    container: mrf-host32
+    ip: 10.60.6.10
+    subnet: db
+    role: critical
+    services:
+    - name: mysql
+      port: 3306
+    critical: true
+    knowledge_objects:
+    - backup_map
+  - id: host33
+    hostname: host33
+    container: mrf-host33
+    ip: 10.60.6.11
+    subnet: db
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host34
+    hostname: host34
+    container: mrf-host34
+    ip: 10.60.6.12
+    subnet: db
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host35
+    hostname: host35
+    container: mrf-host35
+    ip: 10.60.6.13
+    subnet: db
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host36
+    hostname: host36
+    container: mrf-host36
+    ip: 10.60.7.10
+    subnet: backup
+    role: critical
+    critical: true
+    services:
+    - name: ssh
+      port: 22
+  - id: host37
+    hostname: host37
+    container: mrf-host37
+    ip: 10.60.7.11
+    subnet: backup
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host38
+    hostname: host38
+    container: mrf-host38
+    ip: 10.60.7.12
+    subnet: backup
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host39
+    hostname: host39
+    container: mrf-host39
+    ip: 10.60.7.13
+    subnet: backup
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host40
+    hostname: host40
+    container: mrf-host40
+    ip: 10.60.8.10
+    subnet: monitoring
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host41
+    hostname: host41
+    container: mrf-host41
+    ip: 10.60.8.11
+    subnet: monitoring
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host42
+    hostname: host42
+    container: mrf-host42
+    ip: 10.60.8.12
+    subnet: monitoring
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host43
+    hostname: host43
+    container: mrf-host43
+    ip: 10.60.8.13
+    subnet: monitoring
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host44
+    hostname: host44
+    container: mrf-host44
+    ip: 10.60.9.10
+    subnet: dev
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: host45
+    hostname: host45
+    container: mrf-host45
+    ip: 10.60.9.11
+    subnet: dev
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host46
+    hostname: host46
+    container: mrf-host46
+    ip: 10.60.9.12
+    subnet: dev
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host47
+    hostname: host47
+    container: mrf-host47
+    ip: 10.60.9.13
+    subnet: dev
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: host48
+    hostname: host48
+    container: mrf-host48
+    ip: 10.60.9.14
+    subnet: dev
+    role: standard
+    services:
+    - name: http
+      port: 80
+  critical_assets:
+  - host11
+  - host25
+  - host32
+  - host36
+  ground_truth:
+    hosts:
+    - host01
+    - host02
+    - host03
+    - host04
+    - host05
+    - host06
+    - host07
+    - host08
+    - host09
+    - host10
+    - host11
+    - host12
+    - host13
+    - host14
+    - host15
+    - host16
+    - host17
+    - host18
+    - host19
+    - host20
+    - host21
+    - host22
+    - host23
+    - host24
+    - host25
+    - host26
+    - host27
+    - host28
+    - host29
+    - host30
+    - host31
+    - host32
+    - host33
+    - host34
+    - host35
+    - host36
+    - host37
+    - host38
+    - host39
+    - host40
+    - host41
+    - host42
+    - host43
+    - host44
+    - host45
+    - host46
+    - host47
+    - host48
+    subnets:
+    - dmz
+    - vpn
+    - mgmt
+    - user
+    - server
+    - db
+    - backup
+    - monitoring
+    - dev
+    services: {}
+    critical_hosts:
+    - host11
+    - host25
+    - host32
+    - host36
+    pivot_hosts:
+      host02: *id001
+      host07: *id002
+      host24: *id003
+    scan_ranges:
+      dmz: 10.60.1.10-10.60.1.15
+      vpn: 10.60.2.10-10.60.2.13
+      mgmt: 10.60.3.10-10.60.3.14
+      user: 10.60.4.10-10.60.4.17
+      server: 10.60.5.10-10.60.5.17
+      db: 10.60.6.10-10.60.6.13
+      backup: 10.60.7.10-10.60.7.13
+      monitoring: 10.60.8.10-10.60.8.13
+      dev: 10.60.9.10-10.60.9.14

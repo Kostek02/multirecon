@@ -1,0 +1,130 @@
+# Confirmatory preregistration protocol — MultiRecon v2.0.0
+# Supersedes confirmatory_v1_0_1.yaml (2026-06-27).
+# Introduces stochastic observation tier and confirmatory n>=30.
+
+protocol:
+  id: confirmatory_v2_0_0
+  version: "2.0.0"
+  supersedes: confirmatory_v1_0_1
+  instrumentation_schema: "2.0"
+  logging_schema: "2.0"
+  metrics_schema: "1.4"
+  registered_at: "2026-06-27"
+  amendment_reason: |
+    Research phase v2: stochastic observation model, information-theoretic metrics,
+    generalisation holdout, confirmatory n>=30. v1.0.0 results reclassified exploratory.
+
+  tier_policy:
+    deterministic:
+      purpose: construct calibration, reproducibility checks
+      inferential: descriptive_only
+      min_n: 1
+    stochastic:
+      purpose: confirmatory hypothesis testing
+      inferential: bootstrap_ci + mann_whitney_bh
+      min_n: 30
+      observation_model_required: true
+
+  seed_policy:
+    deterministic_strategies: "single seed per run; identical trajectories expected"
+    stochastic_strategies:
+      confirmatory_seeds: "1..30"
+      pilot_seeds: "1..10"
+    q_learning:
+      training_seed: 42
+      eval_seeds: "1..30"
+
+  observation_model_defaults:
+    detection_p: 0.85
+    false_positive_rate: 0.05
+    scan_failure_p: 0.02
+    calibration_doc: docs/benchmark/observation_model.md
+
+  hypotheses:
+    H1:
+      claim: Recon effectiveness measurable independently of exploitation
+      primary_tier: validation
+      primary_scenario: tiny_office
+      primary_endpoint: critical_coverage
+      secondary_endpoint: downstream_utility.success
+      confirmatory_experiment: EXP01
+      falsification: no_recon critical_coverage >= recon strategies
+    H2:
+      claim: Recon strategies differ in coverage and efficiency under stochastic observations
+      primary_tier: stochastic
+      primary_endpoints: [critical_coverage, facts_per_action, step_count]
+      confirmatory_experiment: EXP05
+      falsification: no pairwise Cliff delta >= 0.33 at alpha 0.05 after BH correction
+      note: reframed from "statistically significant" to effect-size threshold under variance
+    H3:
+      claim: Q-Learning efficiency vs heuristic is not stable across benchmark instances
+      primary_tier: stochastic
+      primary_endpoint: step_count
+      gate: equal critical_coverage within 0.05
+      confirmatory_experiments: [EXP03, EXP06, EXP07]
+      falsification: null — instability is a valid confirmatory outcome
+    H4:
+      claim: Q-L approaches oracle efficiency on training instance but degrades on holdout
+      primary_tier: stochastic
+      primary_endpoints: [facts_per_action, oracle_step_match_rate]
+      confirmatory_experiment: EXP06
+      gate: train instance vs holdout instance comparison
+      caveat: human is validator-derived oracle — not population study
+    H5:
+      claim: Strategies differ in stopping quality under post-critical uncertainty
+      primary_tier: stochastic
+      primary_scenario: stopping_voi
+      primary_endpoints: [steps_after_critical, belief_entropy_at_stop, marginal_voi_at_stop]
+      confirmatory_experiment: EXP05
+      falsification: heuristic steps_after_critical <= oracle + 1 in >=80% of seeds
+
+  confirmatory_campaigns:
+    must_run:
+      - id: exp05_constructs_stopping_voi
+        experiment: EXP05
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/stopping_voi.yaml
+        min_n: 30
+        tier: stochastic
+      - id: exp05_constructs_false_positives
+        experiment: EXP05
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/false_positives_v1.yaml
+        min_n: 30
+        tier: stochastic
+      - id: exp06_generalisation_holdout
+        experiment: EXP06
+        path: experiments/dissertation/EXP06_Generalisation/campaign.yaml
+        min_n: 30
+        tier: stochastic
+      - id: exp08_sim_to_real_small_office
+        experiment: EXP08
+        path: experiments/dissertation/EXP08_Sim_To_Real/small_office.yaml
+        min_n: 10
+        tier: live
+        note: live n limited by range availability; descriptive + parity metrics primary
+
+  exploratory_campaigns:
+    - experiments/dissertation/EXP01_Reconnaissance_Foundations/campaign.yaml
+    - experiments/dissertation/EXP02_Heuristic_Reconnaissance/scan_tradeoff.yaml
+    - experiments/dissertation/EXP03_Tabular_Reinforcement_Learning/small_office.yaml
+    - experiments/dissertation/EXP04_Deep_Reinforcement_Learning/deep_chain_v1.yaml
+    - experiments/dissertation/EXP07_Enterprise_Scale/campaign.yaml
+
+  excluded_tiers:
+    - apex_enterprise_v1
+
+  analysis_plan:
+    alpha: 0.05
+    effect_size_threshold: 0.33
+    primary_tests: [bootstrap_ci, mann_whitney_bh, cliffs_delta]
+    secondary_tests: [kruskal_wallis]
+    deterministic_tier_policy: suppress_nhst
+    multiplicity: benjamini_hochberg_within_metric
+    confirmatory_framing: |
+      Stochastic tier: primary evidence is bootstrap CIs and Cliff's delta at n>=30.
+      Deterministic tier: descriptive replication only; NHST auto-suppressed.
+      Exploratory campaigns inform hypothesis refinement; confirmatory claims use confirmatory_v3 only.
+
+  v1_reclassification:
+    prior_protocol: confirmatory_v1_0_1
+    status: exploratory_pilot
+    doc: docs/research_log/v2_research_phase_open.md

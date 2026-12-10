@@ -1,0 +1,4 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+information_dependency_v2,q_learning,ep_20261209T150228_q_learning_s68,68,1,service_scan,dmz,,0.0,0.125,0.125,0.25,27.0,27,2,2,0,False,,51.9443,
+information_dependency_v2,q_learning,ep_20261209T150228_q_learning_s68,68,2,host_discovery,dmz,,0.0,0.125,0.25,0.25,19.0,26,2,0,0,False,,8.4384,
+information_dependency_v2,q_learning,ep_20261209T150228_q_learning_s68,68,3,stop,,,0.0,0.125,0.25,0.25,0.0,26,0,0,0,False,,0.3,

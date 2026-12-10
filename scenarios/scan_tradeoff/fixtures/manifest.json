@@ -1,0 +1,27 @@
+{
+  "captures": [
+    {
+      "file": "scan_tradeoff_dmz_host_discovery.xml",
+      "host_count": 2,
+      "sha256": "31cb8e9138420e651f524625c662c5012e9cd31f1f8b91941a59d20abc5f10fa"
+    },
+    {
+      "file": "scan_tradeoff_dmz_scan.xml",
+      "host_count": 3,
+      "sha256": "c9407b8df92f561470869496255418595bdffa7113a81dd434b439178df10efc"
+    },
+    {
+      "file": "scan_tradeoff_internal_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    },
+    {
+      "file": "scan_tradeoff_internal_scan.xml",
+      "host_count": 0,
+      "sha256": "6ac055c47fd9d95e67e5a4af621a801546697c29330af192c2c5790f57f7363a"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "scan_tradeoff",
+  "scenario_sha256": "a78e79e85801ffa96c3cd42b59627369f614e40cd3b424e65abce323688057b7"
+}

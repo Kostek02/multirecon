@@ -1,0 +1,137 @@
+# Confirmatory preregistration protocol — MultiRecon V2 instrument
+# Supersedes confirmatory_v2_0_0.yaml for V2 VoI-driven evaluation.
+
+protocol:
+  id: confirmatory_v3_0_0
+  version: "3.0.0"
+  supersedes: confirmatory_v2_0_0
+  instrumentation_schema: "2.0"
+  logging_schema: "3.0"
+  metrics_schema: "2.0"
+  registered_at: "2026-06-29"
+  amendment_reason: |
+    V2 instrument: agent-side belief, VoI engine, reward_v2, obs_v3.
+    Primary inferential endpoints moved to efficiency and information gain
+    at matched coverage; critical_coverage is gate/descriptive only.
+
+  tier_policy:
+    deterministic:
+      purpose: construct calibration
+      inferential: descriptive_only
+      min_n: 1
+    stochastic:
+      purpose: confirmatory hypothesis testing
+      inferential: bootstrap_iqm + mann_whitney_bh + performance_profiles
+      min_n: 100
+      observation_model_required: true
+
+  matched_coverage_gate:
+    enabled: true
+    threshold: 0.95
+    applies_to: [regret_vs_oracle_steps, step_count, total_info_gain, info_gain_per_cost]
+
+  endpoint_hierarchy:
+    primary:
+      - regret_vs_oracle_steps
+      - total_info_gain
+      - steps_after_sufficiency
+    secondary:
+      - info_gain_per_cost
+      - marginal_voi_at_stop
+      - belief_entropy_at_stop
+      - unlock_latency
+      - knowledge_objects_revealed
+      - information_unlocks_fired
+    gate_descriptive:
+      - critical_coverage
+      - mission_sufficiency_rate
+
+  robust_estimators: [iqm, median, mean]
+  performance_profile_thresholds: [0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0]
+
+  hypotheses:
+    H1:
+      claim: Informed recon achieves higher mission sufficiency than no-recon
+      primary_endpoint: mission_sufficiency_rate
+      gate: critical_coverage
+      confirmatory_experiment: EXP01_v2
+    H2:
+      claim: Strategies differ in regret and info gain at matched coverage
+      primary_endpoints: [regret_vs_oracle_steps, total_info_gain]
+      matched_coverage_gate: 0.95
+      confirmatory_experiment: EXP05_v2
+    H3:
+      claim: Tabular RL unstable vs heuristics and deep RL under stochastic obs
+      primary_endpoint: critical_coverage_std
+      confirmatory_experiment: EXP03_v2
+    H4:
+      claim: Observation encoding dominates learning algorithm
+      primary_experiment: EXP04_v2
+      design: "2x2 learner x obs_v1/obs_v2 ablation"
+    H5:
+      claim: Decision paradigms differ in post-sufficiency stopping behaviour
+      # Measurement lock: primary = steps_after_critical.
+      # R1 catalogue doctrine rarely voluntary-stops, so steps_after_sufficiency≈0
+      # even when post-critical over-scan is large. Secondary = marginal_voi_at_stop /
+      # steps_after_sufficiency (descriptive).
+      primary_endpoints: [steps_after_critical, marginal_voi_at_stop]
+      secondary_endpoints: [steps_after_sufficiency, voluntary_stop_rate]
+      primary_scenario: stopping_voi
+      confirmatory_experiment: EXP05
+      note: "Doctrine over-scan = post-critical catalogue tail, not voluntary stop after sufficiency."
+    H7:
+      claim: IDRF unlock sequencing differs across paradigms at matched sufficiency
+      primary_endpoints: [regret_vs_oracle_steps, unlock_latency]
+      gate: mission_sufficiency_rate
+      primary_scenario: information_dependency_v2
+      confirmatory_experiment: EXP05_constructs_idrf
+    H8:
+      claim: Offline-trained RL deploys on live docker-compose of same topology
+      primary_endpoints: [critical_coverage_delta, regret_vs_oracle_steps_delta, step_count_delta]
+      design: paired offline sim baseline vs live eval by seed
+      confirmatory_experiment: EXP08
+    H6:
+      status: future_work
+      claim: Zero-shot cross-topology transfer — out of dissertation scope
+
+  confirmatory_campaigns:
+    must_run:
+      - id: exp01_reconnaissance_foundations
+        path: experiments/dissertation/EXP01_Reconnaissance_Foundations/campaign.yaml
+        min_n: 100
+      - id: exp05_constructs_information_dependency
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/information_dependency_v2.yaml
+        min_n: 100
+      - id: exp05_constructs_budget_pressure
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/budget_pressure_v1.yaml
+        min_n: 100
+      - id: exp05_constructs_stopping_voi
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/stopping_voi.yaml
+        min_n: 100
+      - id: exp05_constructs_sparse_observation
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/sparse_observation_v1.yaml
+        min_n: 100
+      - id: exp05_constructs_false_positives
+        path: experiments/dissertation/EXP05_Reconnaissance_Constructs/false_positives_v1.yaml
+        min_n: 100
+      - id: exp04_deep_encoder_iv_obs_v1
+        path: experiments/dissertation/EXP04_Deep_Reinforcement_Learning/deep_chain_v1_obs_v1.yaml
+        min_n: 100
+      - id: exp04_deep_encoder_iv_obs_v2
+        path: experiments/dissertation/EXP04_Deep_Reinforcement_Learning/deep_chain_v1_obs_v2.yaml
+        min_n: 100
+      - id: exp08_sim_baseline_tiny_office
+        path: experiments/dissertation/EXP08_Sim_To_Real/sim_baseline_tiny_office.yaml
+        min_n: 100
+      - id: exp08_sim_baseline_small_office
+        path: experiments/dissertation/EXP08_Sim_To_Real/sim_baseline_small_office.yaml
+        min_n: 100
+      - id: exp08_sim_to_real_tiny_office
+        path: experiments/dissertation/EXP08_Sim_To_Real/tiny_office.yaml
+        min_n: 30
+      - id: exp08_sim_to_real_small_office
+        path: experiments/dissertation/EXP08_Sim_To_Real/small_office.yaml
+        min_n: 30
+      - id: exp07_enterprise_scale
+        path: experiments/dissertation/EXP07_Enterprise_Scale/campaign.yaml
+        min_n: 100

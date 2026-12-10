@@ -1,0 +1,42 @@
+# Episode explanation: ep_20261209T145731_q_learning_s55
+
+- **Strategy:** q_learning
+- **Scenario:** sparse_observation_v1
+- **Backend:** stochastic_fixture
+
+## Summary
+
+Episode ended after 12 steps (critical=1.00, service=0.25, reason=budget_exhausted).
+Critical asset first reached at step 5.
+
+## Stopping
+
+Budget exhausted (no voluntary stop). See regret_vs_oracle_steps in metrics.json for over-reconnaissance.
+
+Information plateau steps (zero new facts on scan): [6, 7, 8, 9, 10, 11, 12]
+
+## Decision highlights
+
+- Step 1: service_scan(dmz) — Q margin=25.8246 runner_up=22.7035
+- Step 2: subnet_discovery(dmz) — Q margin=11.1946 runner_up=3.3
+- Step 3: host_discovery(dmz) — Q margin=2.0316 runner_up=0.0
+- Step 4: pivot(jump01) — Q margin=9.3902 runner_up=0.0
+- Step 5: host_discovery(internal) — Q margin=3.0951 runner_up=0.0
+- Step 6: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+- Step 7: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+- Step 8: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+- Step 9: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+- Step 10: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+- Step 11: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+- Step 12: host_discovery(dmz) — Q margin=0.0 runner_up=0.0
+
+## Oracle divergence
+
+First divergence from validator oracle at step 2.
+Oracle expected: Pivot via jump01 to unlock internal.
+
+## Metrics
+
+- Regret vs oracle: **8** steps
+- Exploitation success: **False**
+- Oracle alignment score: **0.3333**

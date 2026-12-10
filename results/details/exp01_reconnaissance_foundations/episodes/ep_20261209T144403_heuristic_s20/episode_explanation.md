@@ -1,0 +1,35 @@
+# Episode explanation: ep_20261209T144403_heuristic_s20
+
+- **Strategy:** heuristic
+- **Scenario:** tiny_office
+- **Backend:** stochastic_fixture
+
+## Summary
+
+Episode ended after 7 steps (critical=1.00, service=1.00, reason=stop).
+Critical asset first reached at step 6.
+
+## Stopping
+
+heuristic R1: R1 catalogue complete (service=1.00 at stop)
+
+## Decision highlights
+
+- Step 1: host_discovery(dmz) — R4
+- Step 2: pivot(jump01) — R2
+- Step 3: service_scan(dmz) — R3
+- Step 4: service_scan(dmz) — R3
+- Step 5: service_scan(dmz) — R3
+- Step 6: host_discovery(internal) — R4
+- Step 7: stop — R1
+
+## Oracle divergence
+
+First divergence from validator oracle at step 1.
+Oracle expected: Service scan dmz to enumerate hosts and services on reachable subnet.
+
+## Metrics
+
+- Regret vs oracle: **3** steps
+- Exploitation success: **True**
+- Oracle alignment score: **0.5714**

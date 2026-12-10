@@ -1,0 +1,35 @@
+[
+  {
+    "scenario_id": "small_office",
+    "subnet": "dmz",
+    "action_type": "service_scan",
+    "offline_fixture_hash": "0a4a9136855d8397",
+    "offline_fixture_steps": 24,
+    "live_hash": "cdefb56c2c62eaf0",
+    "live_steps": 9,
+    "hashes_match": false,
+    "scan_range": "10.20.1.11-14"
+  },
+  {
+    "scenario_id": "small_office",
+    "subnet": "user_lan",
+    "action_type": "service_scan",
+    "offline_fixture_hash": "0a4a9136855d8397",
+    "offline_fixture_steps": 24,
+    "live_hash": "965351018a65bd93",
+    "live_steps": 9,
+    "hashes_match": false,
+    "scan_range": "10.20.2.21-30"
+  },
+  {
+    "scenario_id": "small_office",
+    "subnet": "server_lan",
+    "action_type": "service_scan",
+    "offline_fixture_hash": "0a4a9136855d8397",
+    "offline_fixture_steps": 24,
+    "live_hash": "2db4178c37bd6548",
+    "live_steps": 9,
+    "hashes_match": false,
+    "scan_range": "10.20.3.40"
+  }
+]

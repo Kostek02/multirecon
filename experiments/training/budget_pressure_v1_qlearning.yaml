@@ -1,0 +1,13 @@
+training:
+  id: budget_pressure_v1_qlearning_001
+  scenario_id: budget_pressure_v1
+  backend_mode: offline_fixture
+  episodes: 500
+  seed: 42
+  checkpoint_out: tests/fixtures/checkpoints/budget_pressure_v1_qlearning.json
+  hyperparameters:
+    alpha: 0.1
+    gamma: 0.95
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 400

@@ -1,0 +1,102 @@
+# Small Office — Docker cyber range (pairs with scenarios/small_office/scenario.yaml)
+
+services:
+  web01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-small-web01
+    hostname: web01
+    networks:
+      mrf_small_dmz:
+        ipv4_address: 10.20.1.11
+
+  jump01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-small-jump01
+    hostname: jump01
+    networks:
+      mrf_small_dmz:
+        ipv4_address: 10.20.1.12
+      mrf_small_user:
+        ipv4_address: 10.20.2.12
+
+  ftp01:
+    build:
+      context: ../../prototype/docker/ftp-target
+    container_name: mrf-small-ftp01
+    hostname: ftp01
+    networks:
+      mrf_small_dmz:
+        ipv4_address: 10.20.1.13
+
+  printer01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-small-printer01
+    hostname: printer01
+    networks:
+      mrf_small_dmz:
+        ipv4_address: 10.20.1.14
+
+  ws01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-small-ws01
+    hostname: ws01
+    networks:
+      mrf_small_user:
+        ipv4_address: 10.20.2.21
+
+  ws02:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-small-ws02
+    hostname: ws02
+    networks:
+      mrf_small_user:
+        ipv4_address: 10.20.2.22
+
+  files01:
+    build:
+      context: ../../prototype/docker/ftp-target
+    container_name: mrf-small-files01
+    hostname: files01
+    networks:
+      mrf_small_user:
+        ipv4_address: 10.20.2.30
+      mrf_small_server:
+        ipv4_address: 10.20.3.30
+
+  db01:
+    build:
+      context: ../../prototype/docker/mysql-target
+    container_name: mrf-small-db01
+    hostname: db01
+    networks:
+      mrf_small_server:
+        ipv4_address: 10.20.3.40
+
+networks:
+  mrf_small_dmz:
+    name: docker_mrf_small_dmz
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.20.1.0/24
+
+  mrf_small_user:
+    name: docker_mrf_small_user
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.20.2.0/24
+
+  mrf_small_server:
+    name: docker_mrf_small_server
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.20.3.0/24

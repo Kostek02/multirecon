@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.2.20" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-db01.docker_mrf_internal" type="PTR"/></hostnames>
+<ports><port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/>
+<service name="mysql" method="probed" conf="10"/></port></ports>
+</host>
+<runstats><finished summary="1 hosts" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

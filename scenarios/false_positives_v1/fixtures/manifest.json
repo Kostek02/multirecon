@@ -1,0 +1,52 @@
+{
+  "captures": [
+    {
+      "file": "false_positives_v1_dmz_host_discovery.xml",
+      "host_count": 3,
+      "sha256": "bb29b3b13fbc1293ae97abfa5e959ebf3f9939ecc03072720b86fa1f7b97aaf3"
+    },
+    {
+      "file": "false_positives_v1_dmz_service_scan.xml",
+      "host_count": 3,
+      "sha256": "1185e057c20b40dd6caf5833b722f0d07637f1137493086e97045b23fc936e80"
+    },
+    {
+      "file": "false_positives_v1_dmz_subnet_discovery.xml",
+      "host_count": 3,
+      "sha256": "bb29b3b13fbc1293ae97abfa5e959ebf3f9939ecc03072720b86fa1f7b97aaf3"
+    },
+    {
+      "file": "false_positives_v1_honeypot_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "06143e5489ba1e202fbc48d30f577d215d120dc99a3188c5fcb03b641b235c19"
+    },
+    {
+      "file": "false_positives_v1_honeypot_service_scan.xml",
+      "host_count": 1,
+      "sha256": "0498b2ef4f506badf023e80ff87c6d681d51f0fa32d93173e8db50770ae884f7"
+    },
+    {
+      "file": "false_positives_v1_honeypot_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "06143e5489ba1e202fbc48d30f577d215d120dc99a3188c5fcb03b641b235c19"
+    },
+    {
+      "file": "false_positives_v1_internal_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    },
+    {
+      "file": "false_positives_v1_internal_service_scan.xml",
+      "host_count": 1,
+      "sha256": "a1654b81b64e9bfb14be49c82350fdc8e2f75f2fd567132c3cc34ea131812af9"
+    },
+    {
+      "file": "false_positives_v1_internal_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "false_positives_v1",
+  "scenario_sha256": "ccf8ec823e767b0915526d7cc96311e33c4f03caea03b41f697136f9565a5eb1"
+}

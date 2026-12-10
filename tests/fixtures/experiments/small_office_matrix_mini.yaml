@@ -1,0 +1,13 @@
+# Mini matrix for gate regression tests
+experiment:
+  id: small_office_matrix_mini
+  scenario_id: small_office
+  backend_mode: offline_fixture
+  runs:
+    - strategy: no_recon
+      seeds: [1]
+    - strategy: heuristic
+      seeds: [1, 2]
+    - strategy: q_learning
+      checkpoint: tests/fixtures/checkpoints/small_office_qlearning.json
+      seeds: [1]

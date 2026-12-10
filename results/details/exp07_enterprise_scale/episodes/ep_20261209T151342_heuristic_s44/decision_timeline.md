@@ -1,0 +1,93 @@
+# Decision timeline — ep_20261209T151342_heuristic_s44
+
+Strategy: **heuristic** | Scenario: **apex_enterprise_v1** | Seed: 44
+
+## Step 1
+- **Action:** `host_discovery` dmz
+- **Reward:** 49.0
+- **Critical coverage:** 0.0
+- **Rationale:** R4
+
+## Step 2
+- **Action:** `service_scan` dmz
+- **Reward:** 32.0
+- **Critical coverage:** 0.0
+- **Rationale:** R3
+
+## Step 3
+- **Action:** `pivot` host02
+- **Reward:** 68.0
+- **Critical coverage:** 0.0
+- **Rationale:** R2
+
+## Step 4
+- **Action:** `service_scan` dmz
+- **Reward:** 2.0
+- **Critical coverage:** 0.0
+- **Rationale:** R3
+
+## Step 5
+- **Action:** `host_discovery` mgmt
+- **Reward:** 39.0
+- **Critical coverage:** 0.25
+- **Rationale:** R4
+
+## Step 6
+- **Action:** `service_scan` mgmt
+- **Reward:** 32.0
+- **Critical coverage:** 0.25
+- **Rationale:** R3
+
+## Step 7
+- **Action:** `host_discovery` vpn
+- **Reward:** 39.0
+- **Critical coverage:** 0.25
+- **Rationale:** R4
+
+## Step 8
+- **Action:** `pivot` host07
+- **Reward:** 68.0
+- **Critical coverage:** 0.25
+- **Rationale:** R2
+
+## Step 9
+- **Action:** `service_scan` vpn
+- **Reward:** 17.0
+- **Critical coverage:** 0.25
+- **Rationale:** R3
+
+## Step 10
+- **Action:** `host_discovery` server
+- **Reward:** 79.0
+- **Critical coverage:** 0.5
+- **Rationale:** R4
+
+## Step 11
+- **Action:** `pivot` host24
+- **Reward:** 33.0
+- **Critical coverage:** 0.5
+- **Rationale:** R2
+
+## Step 12
+- **Action:** `service_scan` server
+- **Reward:** 37.0
+- **Critical coverage:** 0.5
+- **Rationale:** R3
+
+## Step 13
+- **Action:** `host_discovery` db
+- **Reward:** 39.0
+- **Critical coverage:** 0.75
+- **Rationale:** R4
+
+## Step 14
+- **Action:** `service_scan` db
+- **Reward:** 32.0
+- **Critical coverage:** 0.75
+- **Rationale:** R3
+
+## Step 15
+- **Action:** `stop` 
+- **Reward:** 0.0
+- **Critical coverage:** 0.75
+- **Rationale:** R1

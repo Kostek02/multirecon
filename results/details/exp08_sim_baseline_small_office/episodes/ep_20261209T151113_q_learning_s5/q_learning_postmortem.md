@@ -1,0 +1,24 @@
+# Q-learning postmortem: ep_20261209T151113_q_learning_s5
+
+| Step | Action | Q chosen | Runner-up | Margin | Suboptimal vs oracle |
+| ---- | ------ | -------: | --------- | -----: | -------------------- |
+| 1 | `service_scan(dmz)` | 123.5116 | 54.239 | 69.2725 | — |
+| 2 | `service_scan(dmz)` | 60.76 | 3.3 | 57.46 | yes |
+| 3 | `pivot(jump01)` | 82.6545 | 1.8908 | 80.7637 | yes |
+| 4 | `service_scan(user_lan)` | 57.8002 | 3.32 | 54.4802 | yes |
+| 5 | `pivot(files01)` | 38.9186 | — | 38.9186 | yes |
+| 6 | `service_scan(server_lan)` | 8.1934 | — | 8.1934 | yes |
+| 7 | `subnet_discovery(server_lan)` | 2.9269 | — | 2.9269 | — |
+| 8 | `service_scan(server_lan)` | 0.819 | — | 0.819 | — |
+| 9 | `service_scan(user_lan)` | None | — | 0.0 | — |
+| 10 | `host_discovery(server_lan)` | None | — | 0.0 | — |
+| 11 | `service_scan(server_lan)` | None | — | 0.0 | — |
+| 12 | `host_discovery(user_lan)` | None | — | 0.0 | — |
+| 13 | `service_scan(server_lan)` | None | — | 0.0 | — |
+| 14 | `host_discovery(server_lan)` | None | — | 0.0 | — |
+| 15 | `service_scan(dmz)` | None | — | 0.0 | — |
+| 16 | `host_discovery(dmz)` | None | — | 0.0 | — |
+| 17 | `host_discovery(server_lan)` | None | — | 0.0 | — |
+| 18 | `stop` | None | — | 0.0 | — |
+
+First suboptimal action vs oracle at step 2.

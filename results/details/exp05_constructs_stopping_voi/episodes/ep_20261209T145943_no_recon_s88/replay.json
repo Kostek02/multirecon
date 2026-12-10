@@ -1,0 +1,25 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T145943_no_recon_s88",
+  "run_context": "experiment",
+  "scenario_id": "stopping_voi",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 1
+    }
+  ]
+}

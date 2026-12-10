@@ -1,0 +1,238 @@
+{
+  "behaviour": {
+    "action_entropy": 1.2896,
+    "oracle_step_match_rate": 0.4118,
+    "plateau_duration": 7,
+    "policy_divergence_rate": 0.1765,
+    "redundant_scan_rate": 0.5,
+    "scan_action_entropy": 0.7496,
+    "stopping_confidence": null
+  },
+  "cost": {
+    "budget_remaining": 0,
+    "duration_ms": 99,
+    "pivot_count": 3,
+    "scan_count": 14,
+    "step_count": 17,
+    "total_action_cost": 45
+  },
+  "coverage": {
+    "critical": 0.75,
+    "host": 0.6875,
+    "service": 1.0,
+    "topology": 0.7778
+  },
+  "downstream_utility": {
+    "critical_discovery_step": 3,
+    "discovered_critical_hosts": [
+      "host11",
+      "host25",
+      "host32"
+    ],
+    "objective_reachable": true,
+    "success": true
+  },
+  "efficiency": {
+    "budget_utilisation": 1.0,
+    "facts_per_action": 4.2353,
+    "facts_per_scan": 5.1429,
+    "new_facts_total": 72,
+    "pivot_efficiency": 1.6667,
+    "scan_diversity": 8,
+    "scan_efficiency": 4.7857
+  },
+  "episode_id": "ep_20261209T151430_dqn_s64",
+  "experiment_id": "exp07_enterprise_scale",
+  "idrf": {
+    "information_unlocks_fired": 1,
+    "knowledge_objects_revealed": 1,
+    "unlock_efficiency": 0.0588,
+    "unlock_latency": 9
+  },
+  "information": {
+    "coverage_velocity": null,
+    "cumulative_information_gain": 72,
+    "info_gain_per_cost": 1.6,
+    "marginal_facts_per_action_mean": 4.2353,
+    "time_to_last_new_information": 11
+  },
+  "observation_encoder": "obs_v2",
+  "recon": {
+    "discovery_latency": null,
+    "information_gain_total": 72,
+    "oracle_alignment_score": 0.5882,
+    "time_to_first_pivot": 2
+  },
+  "redundancy": {
+    "redundancy_rate": 0.4118,
+    "redundant_action_count": 7
+  },
+  "reward_decomposition": {
+    "cumulative": {
+      "cost": 45.0,
+      "information": 585.0,
+      "pivot": 100.0,
+      "redundancy": -14.0,
+      "total": 626.0
+    },
+    "per_step": [
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 2.0,
+        "information": 30.0,
+        "pivot": 40.0,
+        "redundancy": 0.0,
+        "total": 68.0
+      },
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 2.0,
+        "information": 30.0,
+        "pivot": 40.0,
+        "redundancy": 0.0,
+        "total": 68.0
+      },
+      {
+        "cost": 3.0,
+        "information": 120.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 117.0
+      },
+      {
+        "cost": 3.0,
+        "information": 120.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 117.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 3.0,
+        "information": 75.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 72.0
+      },
+      {
+        "cost": 3.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -5.0
+      },
+      {
+        "cost": 3.0,
+        "information": 15.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 12.0
+      },
+      {
+        "cost": 2.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -4.0
+      },
+      {
+        "cost": 2.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -4.0
+      },
+      {
+        "cost": 3.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -5.0
+      },
+      {
+        "cost": 3.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -5.0
+      },
+      {
+        "cost": 3.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -5.0
+      },
+      {
+        "cost": 2.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -4.0
+      }
+    ]
+  },
+  "reward_total": 626.0,
+  "rl": {
+    "mean_q_margin": 5.1495,
+    "mean_value_estimate": 188.0624,
+    "unseen_state_rate": 1.0,
+    "unseen_state_steps": 17
+  },
+  "scan_quality": {
+    "false_negatives": 0,
+    "false_positives": 0,
+    "known_host_count": 48,
+    "redundant_scans": 7,
+    "scan_count": 14
+  },
+  "scenario_id": "apex_enterprise_v1",
+  "scenario_sha256": "8408e4620260dfe8ed593546c6b73b393b32adc9e4bac57e8d983f7b5b3f92e1",
+  "schema_version": "1.3",
+  "seed": 64,
+  "stopping": {
+    "belief_entropy_at_stop": null,
+    "coverage_at_stop": {
+      "critical": 0.75,
+      "host": 0.6875,
+      "service": 1.0,
+      "topology": 0.7778
+    },
+    "critical_at_stop": 0.75,
+    "critical_discovery_step": null,
+    "marginal_value_post_critical": 0,
+    "marginal_voi_at_stop": null,
+    "over_reconnaissance_steps": null,
+    "regret_vs_oracle_steps": 7,
+    "steps_after_critical": null,
+    "termination_reason": "budget_exhausted",
+    "under_reconnaissance": 0.25,
+    "voluntary_stop": false
+  },
+  "strategy": "dqn"
+}

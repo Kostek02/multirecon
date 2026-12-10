@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install package
+        run: pip install -e ".[dev,plots,rl]"
+      - name: Verify console module
+        run: python -m mrf.console.cli --verify
+      - name: Run tests
+        run: pytest -m "not docker and not slow and not live"
+      - name: Offline fixture parity regression
+        run: pytest tests/test_fixture_parity_offline.py -q
+      - name: Verify full (offline)
+        run: python -m mrf.console.cli --verify-full
+      - name: Research confidence gate
+        run: pytest tests/research_confidence/ -m research_confidence -q

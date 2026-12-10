@@ -1,0 +1,11 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,1,host_discovery,dmz,,0.0,0.0,0.4,0.3333,19.0,15,2,0,0,False,R4,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,2,pivot,,decoy01,0.0,0.0,0.4,0.6667,33.0,13,0,0,1,False,R2,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,3,service_scan,dmz,,0.0,0.4,0.4,0.6667,37.0,10,0,2,0,False,R3,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,4,host_discovery,honeypot,,0.0,0.4,0.6,0.6667,24.0,9,1,0,0,False,R4,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,5,service_scan,honeypot,,0.0,0.6,0.6,0.6667,17.0,6,0,1,0,False,R3,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,6,host_discovery,dmz,,0.0,0.6,0.8,0.6667,24.0,5,1,0,0,False,R7,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,7,pivot,,jump01,0.0,0.6,0.8,1.0,33.0,3,0,0,1,False,R2,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,8,host_discovery,internal,,1.0,0.6,1.0,1.0,24.0,2,1,0,0,False,R4,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,9,host_discovery,dmz,,1.0,0.6,1.0,1.0,-3.0,1,0,0,0,True,R6,,
+false_positives_v1,heuristic,ep_20261209T145455_heuristic_s89,89,10,host_discovery,dmz,,1.0,0.6,1.0,1.0,-3.0,0,0,0,0,True,R6,,

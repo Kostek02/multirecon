@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.6.10" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host32.docker_mrf_apex_db" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.6.11" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host33.docker_mrf_apex_db" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.6.12" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host34.docker_mrf_apex_db" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.6.13" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host35.docker_mrf_apex_db" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="4 hosts up" exit="success"/><hosts up="4" down="0" total="4"/>
+</runstats>
+</nmaprun>

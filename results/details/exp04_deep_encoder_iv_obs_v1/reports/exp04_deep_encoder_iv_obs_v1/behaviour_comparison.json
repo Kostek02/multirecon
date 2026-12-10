@@ -1,0 +1,5988 @@
+{
+  "experiment_id": "exp04_deep_encoder_iv_obs_v1",
+  "mean_trajectory_distance": {
+    "dqn": 0.3479,
+    "heuristic": 0.3859,
+    "q_learning": 0.541
+  },
+  "strategies": {
+    "dqn": [
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s1",
+        "fingerprint": "28f059b8f8c96ba3",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s2",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s3",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s4",
+        "fingerprint": "65702818d3783227",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s5",
+        "fingerprint": "5436c09591b85cb4",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s6",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150529_dqn_s7",
+        "fingerprint": "f97c06c035320900",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s10",
+        "fingerprint": "a34d0d54ad0fc7df",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s11",
+        "fingerprint": "bffb5333ee1c2b8a",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s12",
+        "fingerprint": "65702818d3783227",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s13",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s14",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s15",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s16",
+        "fingerprint": "65702818d3783227",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s8",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150530_dqn_s9",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s17",
+        "fingerprint": "bffb5333ee1c2b8a",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s18",
+        "fingerprint": "65702818d3783227",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s19",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s20",
+        "fingerprint": "8173a93e48b8c7aa",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s21",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s22",
+        "fingerprint": "a9d707d4ad74e347",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s23",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s24",
+        "fingerprint": "4bca9ebdd2a7049e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150531_dqn_s25",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s26",
+        "fingerprint": "a34d0d54ad0fc7df",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s27",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s28",
+        "fingerprint": "65702818d3783227",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s29",
+        "fingerprint": "ef0100bdb0d80999",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s30",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s31",
+        "fingerprint": "6ddfbbee3f02637e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s32",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s33",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150532_dqn_s34",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s35",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s36",
+        "fingerprint": "6ddfbbee3f02637e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s37",
+        "fingerprint": "28f059b8f8c96ba3",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s38",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s39",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s40",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150533_dqn_s41",
+        "fingerprint": "4bca9ebdd2a7049e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s42",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s43",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s44",
+        "fingerprint": "2f70028086faeeb9",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s45",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s46",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s47",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s48",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150534_dqn_s49",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s50",
+        "fingerprint": "091886349b273a9e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s51",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s52",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s53",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s54",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s55",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s56",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s57",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150535_dqn_s58",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s59",
+        "fingerprint": "f6143a4d6ddad190",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s60",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s61",
+        "fingerprint": "2c1ed4c9dc72d025",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s62",
+        "fingerprint": "c383bf34910d293d",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s63",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s64",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s65",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150536_dqn_s66",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s67",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s68",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s69",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s70",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s71",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s72",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s73",
+        "fingerprint": "ee0746e06895cff4",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150537_dqn_s74",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s75",
+        "fingerprint": "42a0ab05f94f9d87",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s76",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s77",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s78",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s79",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s80",
+        "fingerprint": "8173a93e48b8c7aa",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s81",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150538_dqn_s82",
+        "fingerprint": "8816b7db8c5eccbf",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s83",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s84",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s85",
+        "fingerprint": "3e37a9b137907361",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s86",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s87",
+        "fingerprint": "65702818d3783227",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s88",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s89",
+        "fingerprint": "bffb5333ee1c2b8a",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150539_dqn_s90",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s91",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s92",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s93",
+        "fingerprint": "c3ea249317e7d1f4",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s94",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "subnet_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s95",
+        "fingerprint": "9841d9c605e7dcab",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s96",
+        "fingerprint": "b193838dcbf9b17f",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s97",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150540_dqn_s98",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150541_dqn_s100",
+        "fingerprint": "2c1ed4c9dc72d025",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "service_scan:ops:None",
+          "service_scan:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150541_dqn_s99",
+        "fingerprint": "744908109ac7db8e",
+        "length": 10
+      }
+    ],
+    "heuristic": [
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150454_heuristic_s1",
+        "fingerprint": "73f6f496b72c61b8",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150506_heuristic_s2",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s10",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s11",
+        "fingerprint": "fc0dc2e5f5d7304e",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s3",
+        "fingerprint": "56099a7bf029757d",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s4",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s5",
+        "fingerprint": "799a28a96a28a4ba",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s6",
+        "fingerprint": "73f6f496b72c61b8",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s7",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s8",
+        "fingerprint": "8439f52034f2cca6",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150507_heuristic_s9",
+        "fingerprint": "0caf3e237e354d0d",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s12",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s13",
+        "fingerprint": "8439f52034f2cca6",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s14",
+        "fingerprint": "bdd08f74a1d04675",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s15",
+        "fingerprint": "a053ffec739d4661",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s16",
+        "fingerprint": "8c457fb83fbe3bbd",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s17",
+        "fingerprint": "3edd934296e01edc",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s18",
+        "fingerprint": "73f6f496b72c61b8",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s19",
+        "fingerprint": "8c457fb83fbe3bbd",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s20",
+        "fingerprint": "69319fd675b871af",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150508_heuristic_s21",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s22",
+        "fingerprint": "41446b94482fdb0f",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s23",
+        "fingerprint": "fc0dc2e5f5d7304e",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s24",
+        "fingerprint": "4ee37ddadc755b7f",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s25",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s26",
+        "fingerprint": "56099a7bf029757d",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s27",
+        "fingerprint": "ad8f2b26d558146a",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s28",
+        "fingerprint": "2b34de70c06511ab",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s29",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150509_heuristic_s30",
+        "fingerprint": "56099a7bf029757d",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s31",
+        "fingerprint": "099da78b4f05336c",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s32",
+        "fingerprint": "d34a1165a54add72",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s33",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s34",
+        "fingerprint": "c933732d37e9489b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s35",
+        "fingerprint": "69319fd675b871af",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s36",
+        "fingerprint": "8ad216bd77842471",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s37",
+        "fingerprint": "73f6f496b72c61b8",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s38",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150510_heuristic_s39",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s40",
+        "fingerprint": "2cad7e22c6e3103a",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s41",
+        "fingerprint": "66676be0816df658",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s42",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s43",
+        "fingerprint": "f3cf8e3680494cba",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s44",
+        "fingerprint": "d7f94b95e45c3fab",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s45",
+        "fingerprint": "acec26fece436cf3",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s46",
+        "fingerprint": "0caf3e237e354d0d",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s47",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150511_heuristic_s48",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s49",
+        "fingerprint": "39cf4440418f5a5c",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s50",
+        "fingerprint": "73f6f496b72c61b8",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "service_scan:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s51",
+        "fingerprint": "bdb04be69adf73a6",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s52",
+        "fingerprint": "ed783ae5c77e6298",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s53",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s54",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s55",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s56",
+        "fingerprint": "f271b3f63ec13888",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s57",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150512_heuristic_s58",
+        "fingerprint": "9d31e18c1a28ece4",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s59",
+        "fingerprint": "f583a23321c43d41",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s60",
+        "fingerprint": "b8e522914516b2cc",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s61",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s62",
+        "fingerprint": "94200b152df28bfa",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s63",
+        "fingerprint": "5064f32e7a49c394",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s64",
+        "fingerprint": "791cdd4bbdd55dc9",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s65",
+        "fingerprint": "f3cf8e3680494cba",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "service_scan:sink:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150513_heuristic_s66",
+        "fingerprint": "50787018171e5a53",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s67",
+        "fingerprint": "788ec52bf30846b4",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "host_discovery:sink:None",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s68",
+        "fingerprint": "17cf03621eb5967b",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s69",
+        "fingerprint": "8c457fb83fbe3bbd",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s70",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s71",
+        "fingerprint": "66676be0816df658",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s72",
+        "fingerprint": "6f9f24c191c91150",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s73",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s74",
+        "fingerprint": "fa08ec0c58f84787",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s75",
+        "fingerprint": "b410e73d2060152d",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150514_heuristic_s76",
+        "fingerprint": "f5f9f55f04d39dbb",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s77",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s78",
+        "fingerprint": "04f6b0c6ec461a82",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s79",
+        "fingerprint": "b410e73d2060152d",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s80",
+        "fingerprint": "41446b94482fdb0f",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s81",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s82",
+        "fingerprint": "a21a6c8417e1a3d5",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s83",
+        "fingerprint": "cd675a8f03c0a24c",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s84",
+        "fingerprint": "2b34de70c06511ab",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s85",
+        "fingerprint": "66676be0816df658",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150515_heuristic_s86",
+        "fingerprint": "69ddcadefa4f0910",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s87",
+        "fingerprint": "8c457fb83fbe3bbd",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s88",
+        "fingerprint": "e4e0be756aad873e",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s89",
+        "fingerprint": "7328bfea9e37eb73",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s90",
+        "fingerprint": "c1ab41eaeba4bf93",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s91",
+        "fingerprint": "2b5a49d75a8ef576",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s92",
+        "fingerprint": "9727d0074067904b",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s93",
+        "fingerprint": "e94a4051a5148551",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s94",
+        "fingerprint": "51ad2717f43cb7bf",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150516_heuristic_s95",
+        "fingerprint": "3edd934296e01edc",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150517_heuristic_s100",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150517_heuristic_s96",
+        "fingerprint": "9964d481d4ca47f2",
+        "length": 18
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150517_heuristic_s97",
+        "fingerprint": "f3cf8e3680494cba",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150517_heuristic_s98",
+        "fingerprint": "9c28f9d8fc6414d2",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:apex01",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "service_scan:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:sink:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150517_heuristic_s99",
+        "fingerprint": "7074bdc2caef5a87",
+        "length": 16
+      }
+    ],
+    "q_learning": [
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:dc:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150517_q_learning_s1",
+        "fingerprint": "a919ba9ec3c49665",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150517_q_learning_s2",
+        "fingerprint": "87e7969ebb924c0a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150517_q_learning_s3",
+        "fingerprint": "a7ffc390e27d08e1",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:dc:None",
+          "subnet_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150517_q_learning_s4",
+        "fingerprint": "5373a9955ef2567a",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s10",
+        "fingerprint": "fee8b2e15da7c916",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s11",
+        "fingerprint": "0f2cdb29017d2fc9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s12",
+        "fingerprint": "cebe408250c156c7",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s13",
+        "fingerprint": "6f62f1784d5c3589",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s5",
+        "fingerprint": "8990393991bc786c",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s6",
+        "fingerprint": "ae39219f9956f782",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:dc:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s7",
+        "fingerprint": "a919ba9ec3c49665",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s8",
+        "fingerprint": "ba92635e7007dfaa",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150518_q_learning_s9",
+        "fingerprint": "4c876d1b3bd5a9bf",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s14",
+        "fingerprint": "308c31d974ed94e0",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s15",
+        "fingerprint": "4a49856845494cc1",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s16",
+        "fingerprint": "c9cc9889a93af63b",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s17",
+        "fingerprint": "4a49856845494cc1",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s18",
+        "fingerprint": "ae39219f9956f782",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s19",
+        "fingerprint": "6e0cdcd2b76d7f20",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s20",
+        "fingerprint": "1853b702a6b6cbdc",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s21",
+        "fingerprint": "9d618165e721b5cb",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150519_q_learning_s22",
+        "fingerprint": "0c844e49eca7ed7d",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s23",
+        "fingerprint": "a18eebac4f9c693a",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s24",
+        "fingerprint": "fc3d8bd87137eff9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s25",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s26",
+        "fingerprint": "b15a71767225b810",
+        "length": 16
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s27",
+        "fingerprint": "b96f5c8603967580",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s28",
+        "fingerprint": "8d33fa124067fcd8",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s29",
+        "fingerprint": "6cad9ed9b596e435",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s30",
+        "fingerprint": "82cf506a51b6bec6",
+        "length": 4
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150520_q_learning_s31",
+        "fingerprint": "c45d055737329197",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s32",
+        "fingerprint": "235497f48a0ffc18",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s33",
+        "fingerprint": "a18eebac4f9c693a",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s34",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s35",
+        "fingerprint": "9a620f06d24c4f89",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s36",
+        "fingerprint": "ff029cf1bef91f95",
+        "length": 24
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s37",
+        "fingerprint": "db2627172e28e5a6",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s38",
+        "fingerprint": "77d420731a1c91d2",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s39",
+        "fingerprint": "c9bad96c18f2caa2",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150521_q_learning_s40",
+        "fingerprint": "3b3e5dd5cf532f2d",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s41",
+        "fingerprint": "c45d055737329197",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s42",
+        "fingerprint": "8a726d73a85dd2c5",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s43",
+        "fingerprint": "453b113ee7f9473e",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s44",
+        "fingerprint": "6a2485981c470646",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s45",
+        "fingerprint": "03e771fc3763ba4f",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s46",
+        "fingerprint": "4a49856845494cc1",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s47",
+        "fingerprint": "bac0da98b5ee0ea4",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s48",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150522_q_learning_s49",
+        "fingerprint": "77d420731a1c91d2",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s50",
+        "fingerprint": "3f535bce3e0018a2",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s51",
+        "fingerprint": "94aa4e55b9888baf",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s52",
+        "fingerprint": "66eb3e3aa72f8462",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s53",
+        "fingerprint": "1e735503e68cee22",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s54",
+        "fingerprint": "9a620f06d24c4f89",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s55",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s56",
+        "fingerprint": "7256ba0980b48d8f",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s57",
+        "fingerprint": "6e0cdcd2b76d7f20",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150523_q_learning_s58",
+        "fingerprint": "a18eebac4f9c693a",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s59",
+        "fingerprint": "355098d11f9cdbf7",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s60",
+        "fingerprint": "bb47e1a809cd6232",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:dc:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s61",
+        "fingerprint": "d940f1adc67e45f8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s62",
+        "fingerprint": "417470f370697d43",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s63",
+        "fingerprint": "4a49856845494cc1",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s64",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s65",
+        "fingerprint": "88ef30396f66b2d5",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s66",
+        "fingerprint": "773c0c49626c949a",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150524_q_learning_s67",
+        "fingerprint": "5097d08670de46e4",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s68",
+        "fingerprint": "e96add3e2f8edee9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s69",
+        "fingerprint": "6e0cdcd2b76d7f20",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s70",
+        "fingerprint": "3d8412daae38e0f7",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s71",
+        "fingerprint": "6d5b8b9c6f6dad9d",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s72",
+        "fingerprint": "2908fb59f82b2601",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None",
+          "host_discovery:sink:None"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s73",
+        "fingerprint": "88b87a9c87ef5f11",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s74",
+        "fingerprint": "deaa37929d437b33",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s75",
+        "fingerprint": "29847d30a175d433",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s76",
+        "fingerprint": "7a7f19fdbf1db79c",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "service_scan:corp:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150525_q_learning_s77",
+        "fingerprint": "b34316b567d54c0b",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s78",
+        "fingerprint": "9a620f06d24c4f89",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:dc:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s79",
+        "fingerprint": "d940f1adc67e45f8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s80",
+        "fingerprint": "3fc5356e5df86492",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s81",
+        "fingerprint": "6cad9ed9b596e435",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s82",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s83",
+        "fingerprint": "e5bd49abb1eac600",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s84",
+        "fingerprint": "7d428033134823e4",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s85",
+        "fingerprint": "424e01351462471d",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None"
+        ],
+        "episode_id": "ep_20261209T150526_q_learning_s86",
+        "fingerprint": "9bbf421fb6b522ac",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s87",
+        "fingerprint": "ae39219f9956f782",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s88",
+        "fingerprint": "ff39be86d7a21e01",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s89",
+        "fingerprint": "579a30a2c401131a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "service_scan:corp:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s90",
+        "fingerprint": "8a726d73a85dd2c5",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "subnet_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s91",
+        "fingerprint": "b96f5c8603967580",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "service_scan:ops:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s92",
+        "fingerprint": "d2bc274bd572ff92",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "service_scan:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s93",
+        "fingerprint": "27fcaaffce06467d",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "subnet_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s94",
+        "fingerprint": "82fd5faedd4b6c6e",
+        "length": 15
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150527_q_learning_s95",
+        "fingerprint": "54e93ebc1bcbbeb8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None",
+          "host_discovery:corp:None"
+        ],
+        "episode_id": "ep_20261209T150528_q_learning_s100",
+        "fingerprint": "fee8b2e15da7c916",
+        "length": 17
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "host_discovery:corp:None",
+          "service_scan:corp:None",
+          "host_discovery:sink:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T150528_q_learning_s96",
+        "fingerprint": "989aab1f0c474b47",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "host_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "subnet_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150528_q_learning_s97",
+        "fingerprint": "f626ffa4c7b4a071",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "service_scan:dc:None",
+          "service_scan:corp:None"
+        ],
+        "episode_id": "ep_20261209T150528_q_learning_s98",
+        "fingerprint": "6cad9ed9b596e435",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:apex01",
+          "service_scan:sink:None",
+          "pivot:None:jump01",
+          "service_scan:sink:None",
+          "subnet_discovery:corp:None",
+          "pivot:None:bridge01",
+          "host_discovery:ops:None",
+          "service_scan:ops:None",
+          "host_discovery:ops:None",
+          "host_discovery:ops:None",
+          "pivot:None:relay01",
+          "host_discovery:dc:None"
+        ],
+        "episode_id": "ep_20261209T150528_q_learning_s99",
+        "fingerprint": "453b113ee7f9473e",
+        "length": 13
+      }
+    ]
+  }
+}

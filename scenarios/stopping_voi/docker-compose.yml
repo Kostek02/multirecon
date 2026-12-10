@@ -1,0 +1,64 @@
+# Stopping VoI — Tiny Office plus internal FTP backup host
+services:
+  web01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-web01
+    hostname: web01
+    networks:
+      mrf_dmz:
+        ipv4_address: 10.10.1.11
+
+  jump01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-jump01
+    hostname: jump01
+    networks:
+      mrf_dmz:
+        ipv4_address: 10.10.1.12
+      mrf_internal:
+        ipv4_address: 10.10.2.12
+
+  printer01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-printer01
+    hostname: printer01
+    networks:
+      mrf_dmz:
+        ipv4_address: 10.10.1.13
+
+  db01:
+    build:
+      context: ../../prototype/docker/mysql-target
+    container_name: mrf-db01
+    hostname: db01
+    networks:
+      mrf_internal:
+        ipv4_address: 10.10.2.20
+
+  backup01:
+    build:
+      context: ../../prototype/docker/ftp-target
+    container_name: mrf-backup01
+    hostname: backup01
+    networks:
+      mrf_internal:
+        ipv4_address: 10.10.2.21
+
+networks:
+  mrf_dmz:
+    name: docker_mrf_dmz
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.10.1.0/24
+
+  mrf_internal:
+    name: docker_mrf_internal
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.10.2.0/24

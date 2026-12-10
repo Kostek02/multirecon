@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-06-27T23:37:15.885456Z",
+  "hyperparameters": {
+    "batch_size": 32,
+    "buffer_size": 2000,
+    "epsilon_decay_episodes": 160,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95,
+    "hidden_dim": 64,
+    "learning_rate": 0.001,
+    "min_buffer_size": 64,
+    "target_sync_every": 50,
+    "tensorboard": false,
+    "train_steps_per_episode": 2
+  },
+  "network": {
+    "action_feat_dim": 62,
+    "hidden_dim": 64,
+    "obs_dim": 257
+  },
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "private",
+    "git_commit": "93bb211",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6",
+    "seed": 42,
+    "training_config_path": "experiments/training/lec/apex_enterprise_v1__dqn__obs_v2.yaml",
+    "training_config_sha256": "7ca72edab458535fb33301c9cbba0f15e0641a32668bdc0f292180fbd6d7399c"
+  },
+  "scenario_id": "apex_enterprise_v1",
+  "schema_version": "2.0",
+  "strategy": "dqn",
+  "training_episodes": 200,
+  "weights_file": "apex_enterprise_v1__dqn__obs_v2.pt",
+  "weights_sha256": "76d801147ec40c94f744f292a07662fa2a47966e010a928f03c41768abaef8c5"
+}

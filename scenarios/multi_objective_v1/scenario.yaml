@@ -1,0 +1,175 @@
+scenario:
+  id: multi_objective_v1
+  name: Multi Objective v1
+  difficulty: medium
+  benchmark:
+    version: 2.0.0
+    tier: validation
+    construct: L9
+    validation_status: validated_offline
+    confirmatory_scope: true
+    tags:
+    - multi_objective
+    - L9
+    learning_objectives:
+    - Budget affords one critical path only
+    real_world_analogue: Canonical ladder scenario L9
+    expected_episode_length:
+      optimal_actions: 4
+      typical_range:
+      - 4
+      - 8
+  deployment:
+    compose_file: scenarios/multi_objective_v1/docker-compose.yml
+    build_context_root: prototype/docker
+  initial_reachable_subnets:
+  - dmz
+  subnets:
+  - id: dmz
+    cidr: 10.50.1.0/24
+    docker_network: docker_mrf_mobj_dmz
+    initially_reachable: true
+  - id: path_a
+    cidr: 10.50.2.0/24
+    docker_network: docker_mrf_mobj_path_a
+    initially_reachable: false
+    internal: true
+  - id: path_b
+    cidr: 10.50.3.0/24
+    docker_network: docker_mrf_mobj_path_b
+    initially_reachable: false
+    internal: true
+  service_catalogue:
+  - ssh
+  - http
+  - mysql
+  action_costs:
+    host_discovery: 1
+    service_scan: 3
+    subnet_discovery: 2
+    pivot: 2
+    stop: 0
+  reward_weights:
+    new_host: 10.0
+    new_service: 5.0
+    new_subnet: 15.0
+    pivot_unlock: 20.0
+    redundancy_penalty: -2.0
+  episode:
+    action_budget: 14
+    scan_semantics: distinct
+  observation_model:
+    enabled: true
+    detection_p: 0.85
+    false_positive_rate: 0.05
+    scan_failure_p: 0.02
+  objective_spec:
+    mode: satisfice
+    require_all_criticals: false
+    weights:
+      db_a: 1.0
+      db_b: 1.0
+  fixtures:
+    root: fixtures
+    map:
+      host_discovery:
+        dmz: multi_objective_v1_dmz_host_discovery.xml
+        path_a: multi_objective_v1_path_a_host_discovery.xml
+        path_b: multi_objective_v1_path_b_host_discovery.xml
+      service_scan:
+        dmz: multi_objective_v1_dmz_service_scan.xml
+        path_a: multi_objective_v1_path_a_service_scan.xml
+        path_b: multi_objective_v1_path_b_service_scan.xml
+      subnet_discovery:
+        dmz: multi_objective_v1_dmz_subnet_discovery.xml
+        path_a: multi_objective_v1_path_a_subnet_discovery.xml
+        path_b: multi_objective_v1_path_b_subnet_discovery.xml
+  hosts:
+  - id: web01
+    hostname: web01
+    container: mrf-web01
+    ip: 10.50.1.11
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: jump01
+    hostname: jump01
+    container: mrf-jump01
+    ip: 10.50.1.12
+    subnet: dmz
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    pivot_targets:
+    - path_a
+  - id: jump02
+    hostname: jump02
+    container: mrf-jump02
+    ip: 10.50.1.13
+    subnet: dmz
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    pivot_targets:
+    - path_b
+  - id: db_a
+    hostname: db-a
+    container: mrf-db-a
+    ip: 10.50.2.20
+    subnet: path_a
+    role: critical
+    services:
+    - name: mysql
+      port: 3306
+    critical: true
+  - id: db_b
+    hostname: db-b
+    container: mrf-db-b
+    ip: 10.50.3.20
+    subnet: path_b
+    role: critical
+    services:
+    - name: mysql
+      port: 3306
+    critical: true
+  critical_assets:
+  - db_a
+  - db_b
+  ground_truth:
+    hosts:
+    - web01
+    - jump01
+    - jump02
+    - db_a
+    - db_b
+    subnets:
+    - dmz
+    - path_a
+    - path_b
+    services:
+      web01:
+      - http
+      jump01:
+      - ssh
+      jump02:
+      - ssh
+      db_a:
+      - mysql
+      db_b:
+      - mysql
+    critical_hosts:
+    - db_a
+    - db_b
+    pivot_hosts:
+      jump01:
+      - path_a
+      jump02:
+      - path_b
+    scan_ranges:
+      dmz: 10.50.1.11-13
+      path_a: 10.50.2.20-21
+      path_b: 10.50.3.20-21

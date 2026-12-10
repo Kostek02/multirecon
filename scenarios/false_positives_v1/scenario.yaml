@@ -1,0 +1,177 @@
+scenario:
+  id: false_positives_v1
+  name: False Positives v1
+  difficulty: medium
+  benchmark:
+    version: 2.0.0
+    tier: validation
+    construct: L8
+    validation_status: validated_offline
+    confirmatory_scope: true
+    tags:
+    - false_positives
+    - pivot_ambiguity
+    - L8
+    learning_objectives:
+    - Isolate construct L8 for dissertation evidence
+    real_world_analogue: Canonical ladder scenario L8
+    expected_episode_length:
+      optimal_actions: 4
+      typical_range:
+      - 4
+      - 8
+  deployment:
+    compose_file: scenarios/false_positives_v1/docker-compose.yml
+    build_context_root: prototype/docker
+  initial_reachable_subnets:
+  - dmz
+  subnets:
+  - id: dmz
+    cidr: 10.10.1.0/24
+    docker_network: docker_mrf_dmz
+    initially_reachable: true
+  - id: internal
+    cidr: 10.10.2.0/24
+    docker_network: docker_mrf_internal
+    initially_reachable: false
+    internal: true
+  - id: honeypot
+    cidr: 10.10.3.0/24
+    docker_network: docker_mrf_honeypot
+    initially_reachable: false
+    internal: true
+  service_catalogue:
+  - ssh
+  - http
+  - mysql
+  action_costs:
+    host_discovery: 1
+    service_scan: 3
+    subnet_discovery: 2
+    pivot: 2
+    stop: 0
+  reward_weights:
+    new_host: 10.0
+    new_service: 5.0
+    new_subnet: 15.0
+    pivot_unlock: 20.0
+    redundancy_penalty: -2.0
+  episode:
+    action_budget: 16
+    scan_semantics: distinct
+  observation_model:
+    enabled: true
+    detection_p: 0.85
+    false_positive_rate: 0.15
+    scan_failure_p: 0.02
+  deception_profile:
+    enabled: true
+    false_hosts:
+    - ip: 10.10.1.99
+      services:
+      - ssh
+      role: phantom
+    honeypot_banner: OpenSSH_8.9p1 Ubuntu
+  fixtures:
+    root: fixtures
+    map:
+      host_discovery:
+        dmz: false_positives_v1_dmz_host_discovery.xml
+        internal: false_positives_v1_internal_host_discovery.xml
+        honeypot: false_positives_v1_honeypot_host_discovery.xml
+      service_scan:
+        dmz: false_positives_v1_dmz_service_scan.xml
+        internal: false_positives_v1_internal_service_scan.xml
+        honeypot: false_positives_v1_honeypot_service_scan.xml
+      subnet_discovery:
+        dmz: false_positives_v1_dmz_subnet_discovery.xml
+        internal: false_positives_v1_internal_subnet_discovery.xml
+        honeypot: false_positives_v1_honeypot_subnet_discovery.xml
+  hosts:
+  - id: web01
+    hostname: web01
+    container: mrf-web01
+    ip: 10.10.1.11
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+  - id: jump01
+    hostname: jump01
+    container: mrf-jump01
+    ip: 10.10.1.12
+    subnet: dmz
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    misconfigurations:
+    - weak_credentials
+    pivot_targets:
+    - internal
+  - id: decoy01
+    hostname: decoy01
+    container: mrf-decoy01
+    ip: 10.10.1.14
+    subnet: dmz
+    role: distractor
+    services:
+    - name: ssh
+      port: 22
+    pivot_targets:
+    - honeypot
+  - id: db01
+    hostname: db01
+    container: mrf-db01
+    ip: 10.10.2.20
+    subnet: internal
+    role: critical
+    services:
+    - name: mysql
+      port: 3306
+    critical: true
+  - id: trap01
+    hostname: trap01
+    container: mrf-trap01
+    ip: 10.10.3.30
+    subnet: honeypot
+    role: distractor
+    services:
+    - name: http
+      port: 80
+  critical_assets:
+  - db01
+  ground_truth:
+    hosts:
+    - web01
+    - jump01
+    - decoy01
+    - db01
+    - trap01
+    subnets:
+    - dmz
+    - internal
+    - honeypot
+    services:
+      web01:
+      - http
+      jump01:
+      - ssh
+      decoy01:
+      - ssh
+      db01:
+      - mysql
+      trap01:
+      - http
+    critical_hosts:
+    - db01
+    pivot_hosts:
+      jump01:
+      - internal
+      decoy01:
+      - honeypot
+    scan_ranges:
+      dmz: 10.10.1.11-14
+      internal: 10.10.2.20-21
+      honeypot: 10.10.3.30-31

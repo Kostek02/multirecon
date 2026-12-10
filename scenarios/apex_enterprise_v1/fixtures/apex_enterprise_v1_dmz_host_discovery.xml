@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.1.10" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host01.docker_mrf_apex_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.1.11" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host02.docker_mrf_apex_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.1.12" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host03.docker_mrf_apex_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.1.13" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host04.docker_mrf_apex_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.1.14" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host05.docker_mrf_apex_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.60.1.15" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-host06.docker_mrf_apex_dmz" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="6 hosts up" exit="success"/><hosts up="6" down="0" total="6"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,32 @@
+{
+  "checkpoint_path": "tests/fixtures/checkpoints/tiny_office_qlearning.json",
+  "checkpoint_sha256": "172ab2e27a7f206659107e4a90a1e07d8d4a7ed6762bea12815e3c019640343d",
+  "entry_count": 42,
+  "episodes": 500,
+  "hyperparameters": {
+    "alpha": 0.1,
+    "epsilon_decay_episodes": 400,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95
+  },
+  "provenance": {
+    "git_branch": "private",
+    "git_commit": "2f84734",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "package_versions": {
+      "numpy": "2.3.5",
+      "pyyaml": "6.0.3",
+      "scipy": "1.16.3"
+    },
+    "platform": "darwin",
+    "python_version": "3.13.9"
+  },
+  "scenario_id": "tiny_office",
+  "schema_version": "1.0",
+  "seed": 42,
+  "state_count": 7,
+  "training_config_sha256": "39300e91ed6780713ad1746a837d18f97509f27c577e2a40823e2df130fb8712",
+  "training_id": "tiny_office_qlearning_001"
+}

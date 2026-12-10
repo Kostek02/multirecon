@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.21" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void21.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.22" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void22.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.23" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void23.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.24" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void24.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.25" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void25.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.26" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void26.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.27" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void27.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.2.28" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-void28.docker_mrf_alpha_pit" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="8 hosts up" exit="success"/><hosts up="8" down="0" total="8"/>
+</runstats>
+</nmaprun>

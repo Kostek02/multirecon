@@ -1,0 +1,43 @@
+# Decision timeline — ep_20261209T144410_q_learning_s5
+
+Strategy: **q_learning** | Scenario: **tiny_office** | Seed: 5
+
+## Step 1
+- **Action:** `service_scan` dmz
+- **Reward:** 27.0
+- **Critical coverage:** 0.0
+
+## Step 2
+- **Action:** `host_discovery` dmz
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 3
+- **Action:** `host_discovery` dmz
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 4
+- **Action:** `host_discovery` dmz
+- **Reward:** 14.0
+- **Critical coverage:** 0.0
+
+## Step 5
+- **Action:** `pivot` jump01
+- **Reward:** 33.0
+- **Critical coverage:** 0.0
+
+## Step 6
+- **Action:** `host_discovery` internal
+- **Reward:** -3.0
+- **Critical coverage:** 0.0
+
+## Step 7
+- **Action:** `host_discovery` internal
+- **Reward:** 14.0
+- **Critical coverage:** 1.0
+
+## Step 8
+- **Action:** `stop` 
+- **Reward:** 0.0
+- **Critical coverage:** 1.0

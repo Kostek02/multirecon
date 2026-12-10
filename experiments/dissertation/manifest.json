@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "programme": "dissertation",
+  "framework_version": "1.0.0",
+  "protocol": "experiments/protocols/confirmatory_v3_0_0.yaml",
+  "thesis_reframe": "2026-06-29 \u2014 per-topology RL optimisation; H6 holdout removed; H8 offline sim vs live Docker confirmatory",
+  "experiments": [
+    {
+      "id": "A",
+      "name": "Necessity",
+      "legacy": "EXP01",
+      "campaigns": [
+        "exp01_reconnaissance_foundations"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "RL Optimisation",
+      "legacy": "EXP05",
+      "campaigns": [
+        "exp05_constructs_stopping_voi",
+        "exp05_constructs_false_positives",
+        "exp05_constructs_budget_pressure",
+        "exp05_constructs_sparse_observation",
+        "exp05_constructs_information_dependency"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Representation",
+      "legacy": "EXP04",
+      "campaigns": [
+        "exp04_deep_encoder_iv_obs_v1",
+        "exp04_deep_encoder_iv_obs_v2"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Sim-to-real and Scale",
+      "legacy": "EXP07/EXP08",
+      "campaigns": [
+        "exp08_sim_baseline_tiny_office",
+        "exp08_sim_baseline_small_office",
+        "exp08_sim_to_real_tiny_office",
+        "exp08_sim_to_real_small_office",
+        "exp07_enterprise_scale"
+      ]
+    }
+  ],
+  "appendix_only": {
+    "description": "Not in confirmatory matrix \u2014 instrument characterisation or future work",
+    "campaigns": [
+      "exp02_heuristic_*",
+      "exp03_tabular_*",
+      "exp06_generalisation_holdout",
+      "exp06_v2_generalisation_holdout",
+      "exp05_constructs_multi_objective"
+    ]
+  }
+}

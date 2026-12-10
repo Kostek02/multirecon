@@ -1,0 +1,19 @@
+# Shared defaults for micro-scenario campaign matrices (copy into each matrix YAML)
+
+_micro_defaults: &micro_defaults
+  phase: exploratory
+  backends: [offline_fixture]
+  benchmark:
+    validate: true
+    tier: validation
+  analysis:
+    explainability: full
+  outputs:
+    root: results
+    narratives: true
+    figures: true
+    reports: true
+    export_formats: [csv, md, tex]
+    promote_episodes: true
+
+# Usage: merge under campaign: with scenario-specific id, scenario_id, strategies

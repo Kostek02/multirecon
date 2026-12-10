@@ -1,0 +1,9 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,1,service_scan,dmz,,0.0,0.6,0.6,0.3333,57.0,13,3,3,0,False,,0.8535,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,2,pivot,,decoy01,0.0,0.6,0.6,0.6667,33.0,11,0,0,1,False,,1.941,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,3,pivot,,jump01,0.0,0.6,0.6,1.0,33.0,9,0,0,1,False,,4.4796,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,4,host_discovery,internal,,1.0,0.6,0.8,1.0,24.0,8,1,0,0,False,,0.1786,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,5,host_discovery,honeypot,,1.0,0.6,0.8,1.0,14.0,7,0,0,0,True,,0.9182,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,6,host_discovery,honeypot,,1.0,0.6,1.0,1.0,9.0,6,1,0,0,False,,1.3113,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,7,service_scan,honeypot,,1.0,0.8,1.0,1.0,17.0,3,0,1,0,False,,0.1317,
+false_positives_v1,dqn,ep_20261209T145514_dqn_s77,77,8,service_scan,internal,,1.0,1.0,1.0,1.0,17.0,0,0,1,0,False,,0.2091,

@@ -1,0 +1,21 @@
+# Mini four-strategy matrix for CI — Gate G6
+experiment:
+  id: tiny_office_matrix_mini
+  scenario_id: tiny_office
+  backend_mode: offline_fixture
+  runs:
+    - strategy: no_recon
+      seeds: [1, 2]
+    - strategy: heuristic
+      seeds: [1, 2]
+    - strategy: human
+      scripted:
+        - seed: 1
+          actions:
+            - {type: service_scan, target_subnet: dmz}
+            - {type: pivot, target_host: jump01}
+            - {type: service_scan, target_subnet: internal}
+            - {type: stop}
+    - strategy: q_learning
+      checkpoint: tests/fixtures/checkpoints/tiny_office_qlearning.json
+      seeds: [1, 2]

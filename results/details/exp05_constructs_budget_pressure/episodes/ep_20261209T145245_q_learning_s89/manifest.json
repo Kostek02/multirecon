@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/budget_pressure_v1__q_learning__obs_v2.json",
+    "checkpoint_sha256": "007d952e5365272afffa9b986d52efb036784a1d81a9580f7122de7d38bc084c",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "2.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/lec/budget_pressure_v1__q_learning__obs_v2.json",
+  "checkpoint_sha256": "007d952e5365272afffa9b986d52efb036784a1d81a9580f7122de7d38bc084c",
+  "duration_ms": 63,
+  "episode_id": "ep_20261209T145245_q_learning_s89",
+  "experiment_id": "exp05_constructs_budget_pressure",
+  "finished_at": "2026-12-09T14:52:45.117004Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "budget_pressure_v1",
+  "scenario_path": "scenarios/budget_pressure_v1/scenario.yaml",
+  "scenario_sha256": "67f98e66b51a59221440c64b1ade3e236cca9c27e43faab4a134f1e9d7f8dd5d",
+  "schema_version": "2.0",
+  "seed": 89,
+  "started_at": "2026-12-09T14:52:45.053285Z",
+  "status": "finished",
+  "strategy": "q_learning"
+}

@@ -1,0 +1,58 @@
+# Episode narrative: ep_20261209T150939_dqn_s84
+
+- **Strategy:** dqn
+- **Scenario:** tiny_office
+- **Seed:** 84
+- **Backend:** stochastic_fixture
+
+## Step trace
+
+| Step | Action | Facts | Critical | Rule / policy | Notes |
+| ---- | ------ | ----- | -------- | ------------- | ----- |
+| 1 | host_discovery(dmz) | 1 | 0.00 | Q margin=0.3625 | — |
+| 2 | service_scan(dmz) | 4 | 0.00 | Q margin=1.356 | — |
+| 3 | pivot(jump01) | 1 | 0.00 | Q margin=3.2997 | — |
+| 4 | host_discovery(internal) | 0 | 0.00 | Q margin=0.0435 | redundant |
+| 5 | host_discovery(internal) | 2 | 1.00 | Q margin=0.0521 | — |
+| 6 | service_scan(dmz) | 1 | 1.00 | Q margin=2.2048 | — |
+| 7 | stop | 0 | 1.00 | Q margin=2.1864 | — |
+
+## ASCII summary
+
+```
+Episode: ep_20261209T150939_dqn_s84  strategy=dqn  seed=84  backend=stochastic_fixture
+Scenario: tiny_office  sha256=b5b3e653a035…
+
+Step  Action                     ΔKnow  Hosts    Svc   Crit   Reward  Budget
+----------------------------------------------------------------------------------
+   1  host_discovery(dmz)          +1h   0.25   0.00   0.00     24.0      49
+      valid_actions=4
+      step_outcome: Δcrit=0.00 facts=1
+      scan_duration_ms=0
+   2  service_scan(dmz)         +2h,+2s   0.75   0.50   0.00     27.0      46
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=4
+      scan_duration_ms=0
+   3  pivot(jump01)              +1net   0.75   0.50   0.00     33.0      44
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=1
+   4  host_discovery(internal)       —   0.75   0.50   0.00     -3.0      43
+      valid_actions=7
+      step_outcome: Δcrit=0.00 facts=0
+      scan_duration_ms=0
+   5  host_discovery(internal)  +1h,+1s   1.00   0.75   1.00     14.0      42 *crit*
+      valid_actions=7
+      step_outcome: Δcrit=1.00 facts=2
+      scan_duration_ms=0
+   6  service_scan(dmz)            +1s   1.00   1.00   1.00      2.0      39
+      valid_actions=7
+      step_outcome: Δcrit=0.00 facts=1
+      scan_duration_ms=0
+   7  stop                           —   1.00   1.00   1.00      0.0      39
+      valid_actions=7
+      step_outcome: Δcrit=0.00 facts=0
+      stopping: crit=1.00 steps_after_critical=2
+
+Finished: 7 steps, critical=1.00, service=1.00, reason=stop
+Critical discovered at step 5
+```

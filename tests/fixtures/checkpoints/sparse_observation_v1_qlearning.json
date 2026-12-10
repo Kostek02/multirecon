@@ -1,0 +1,464 @@
+{
+  "created_at": "2026-06-29T19:30:02.702052Z",
+  "hyperparameters": {
+    "alpha": 0.1,
+    "epsilon_decay_episodes": 400,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95
+  },
+  "observation_encoder": "obs_v1",
+  "provenance": {
+    "git_branch": "private",
+    "git_commit": "b140535",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.13.9",
+    "scenario_path": "scenarios/sparse_observation_v1/scenario.yaml",
+    "scenario_sha256": "cc3cd48d26b9ab87e2f6d7105c5f52aff6a6b688ad307c988f0c7fe81d71ae9c",
+    "seed": 42,
+    "training_config_path": "experiments/training/sparse_observation_v1_qlearning.yaml",
+    "training_config_sha256": "35653d3dba2044ae3b1b780173214ca2c8c95bce2c319ed2096a3db8bfea92ac"
+  },
+  "q_table": {
+    "(0, 0, 0, 0, 0, 1)": {
+      "('host_discovery', 'dmz', None)": 54.61029277423015,
+      "('service_scan', 'dmz', None)": 39.55746815314321,
+      "('stop', None, None)": 47.25820219710687,
+      "('subnet_discovery', 'dmz', None)": 61.58642998785576
+    },
+    "(0, 0, 0, 1, 0, 1)": {
+      "('host_discovery', 'dmz', None)": 28.00062835366161,
+      "('pivot', None, 'jump01')": 11.870769821391994,
+      "('service_scan', 'dmz', None)": 27.08924339295412,
+      "('stop', None, None)": 24.433207296054075,
+      "('subnet_discovery', 'dmz', None)": 54.57565657027558
+    },
+    "(0, 0, 0, 1, 0, 2)": {
+      "('host_discovery', 'dmz', None)": 4.291633905092314,
+      "('host_discovery', 'internal', None)": 2.126878317280288,
+      "('subnet_discovery', 'internal', None)": -0.1979465598583727
+    },
+    "(0, 0, 0, 2, 0, 1)": {
+      "('host_discovery', 'dmz', None)": 31.89761831157234,
+      "('pivot', None, 'jump01')": 28.774786349595463,
+      "('service_scan', 'dmz', None)": 25.11119819349221,
+      "('stop', None, None)": 34.98091655359952,
+      "('subnet_discovery', 'dmz', None)": 47.622188613819844
+    },
+    "(0, 0, 0, 2, 0, 2)": {
+      "('host_discovery', 'internal', None)": 0.8859277186981658,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": 10.86204276614679,
+      "('subnet_discovery', 'internal', None)": 0.919149459695529
+    },
+    "(0, 0, 0, 3, 0, 1)": {
+      "('host_discovery', 'dmz', None)": 29.820957294892015,
+      "('pivot', None, 'jump01')": 46.02530956785832,
+      "('service_scan', 'dmz', None)": 19.90211336575967,
+      "('stop', None, None)": 26.40880035372542,
+      "('subnet_discovery', 'dmz', None)": 24.386567772666584
+    },
+    "(0, 0, 0, 3, 0, 2)": {
+      "('host_discovery', 'dmz', None)": 4.714433491732829,
+      "('host_discovery', 'internal', None)": 2.38401160158734,
+      "('service_scan', 'dmz', None)": 6.33228918833387,
+      "('service_scan', 'internal', None)": 14.32561296569209,
+      "('stop', None, None)": 7.701127876555637,
+      "('subnet_discovery', 'dmz', None)": 4.15428417559613,
+      "('subnet_discovery', 'internal', None)": 4.815646964510442
+    },
+    "(0, 0, 0, 4, 0, 2)": {
+      "('host_discovery', 'dmz', None)": -0.9387245486273035,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 1.702998844240216,
+      "('stop', None, None)": 0.09251057411583316,
+      "('subnet_discovery', 'dmz', None)": -1.084,
+      "('subnet_discovery', 'internal', None)": -1.084
+    },
+    "(0, 0, 1, 3, 1, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'internal', None)": -0.5
+    },
+    "(0, 0, 1, 4, 1, 2)": {
+      "('host_discovery', 'dmz', None)": 1.5350076887296895,
+      "('host_discovery', 'internal', None)": 0.2886433478089788,
+      "('service_scan', 'dmz', None)": 5.0345518127914834,
+      "('service_scan', 'internal', None)": -1.9609606245753797,
+      "('stop', None, None)": 2.2853583778276345,
+      "('subnet_discovery', 'dmz', None)": 0.1631022557466857,
+      "('subnet_discovery', 'internal', None)": -0.6424613870979176
+    },
+    "(0, 1, 0, 1, 1, 1)": {
+      "('service_scan', 'dmz', None)": 26.796396001683398,
+      "('stop', None, None)": 1.6861671180455267,
+      "('subnet_discovery', 'dmz', None)": 2.1135
+    },
+    "(0, 1, 0, 2, 1, 1)": {
+      "('host_discovery', 'dmz', None)": 11.787923663643168,
+      "('pivot', None, 'jump01')": 3.3000000000000003,
+      "('stop', None, None)": 1.0332020258668635,
+      "('subnet_discovery', 'dmz', None)": 0.376704275433125
+    },
+    "(0, 1, 0, 2, 1, 2)": {
+      "('service_scan', 'dmz', None)": 3.2
+    },
+    "(0, 1, 0, 2, 2, 1)": {
+      "('host_discovery', 'dmz', None)": 10.670499394543555,
+      "('service_scan', 'dmz', None)": 3.555829089477982,
+      "('stop', None, None)": 1.0751130703982417,
+      "('subnet_discovery', 'dmz', None)": 1.3803923851329165
+    },
+    "(0, 1, 0, 3, 1, 1)": {
+      "('host_discovery', 'dmz', None)": 1.5333480000000002,
+      "('pivot', None, 'jump01')": 31.25163266721247,
+      "('service_scan', 'dmz', None)": 9.875735837839422,
+      "('stop', None, None)": 2.7547893275075266,
+      "('subnet_discovery', 'dmz', None)": 3.9181388135185675
+    },
+    "(0, 1, 0, 3, 1, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": 8.781508111964996,
+      "('service_scan', 'dmz', None)": 2.6661112546193197,
+      "('service_scan', 'internal', None)": 1.2000000000000002,
+      "('stop', None, None)": 0.07600000000000001,
+      "('subnet_discovery', 'internal', None)": 0.8
+    },
+    "(0, 1, 0, 3, 2, 1)": {
+      "('host_discovery', 'dmz', None)": 0.8301072327562682,
+      "('pivot', None, 'jump01')": 3.3000000000000003,
+      "('service_scan', 'dmz', None)": 14.533258918231509,
+      "('stop', None, None)": 1.0522631832525973,
+      "('subnet_discovery', 'dmz', None)": 0.28138552295177127
+    },
+    "(0, 1, 0, 3, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": -0.4
+    },
+    "(0, 1, 0, 4, 1, 1)": {
+      "('host_discovery', 'dmz', None)": -0.8883435358125,
+      "('pivot', None, 'jump01')": 27.17840080517537,
+      "('stop', None, None)": 0.1228825,
+      "('subnet_discovery', 'dmz', None)": 1.3046324204375004
+    },
+    "(0, 1, 0, 4, 1, 2)": {
+      "('host_discovery', 'dmz', None)": -0.5700000000000001,
+      "('host_discovery', 'internal', None)": 0.8270411546624998,
+      "('service_scan', 'dmz', None)": 9.513522682201673,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": -0.8906829087500001,
+      "('subnet_discovery', 'internal', None)": -0.76
+    },
+    "(0, 1, 0, 4, 2, 1)": {
+      "('host_discovery', 'dmz', None)": 1.4000000000000001,
+      "('stop', None, None)": 0.25270000000000004,
+      "('subnet_discovery', 'dmz', None)": -0.267
+    },
+    "(0, 1, 0, 4, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 2.3235,
+      "('subnet_discovery', 'internal', None)": -0.04359999999999997
+    },
+    "(0, 1, 0, 4, 3, 1)": {
+      "('pivot', None, 'jump01')": 6.3555
+    },
+    "(0, 1, 0, 4, 3, 2)": {
+      "('host_discovery', 'internal', None)": 2.5232650000000003,
+      "('service_scan', 'dmz', None)": -0.33755,
+      "('stop', None, None)": 0.16244999999999998
+    },
+    "(0, 1, 0, 5, 1, 2)": {
+      "('host_discovery', 'dmz', None)": -0.8130000000000001,
+      "('host_discovery', 'internal', None)": -0.5700000000000001,
+      "('service_scan', 'dmz', None)": 0.7000000000000001,
+      "('service_scan', 'internal', None)": -0.4936825,
+      "('stop', None, None)": 0.0665,
+      "('subnet_discovery', 'dmz', None)": -0.3335,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(0, 1, 0, 5, 2, 1)": {
+      "('host_discovery', 'dmz', None)": -0.5700000000000001,
+      "('service_scan', 'dmz', None)": 1.33
+    },
+    "(0, 1, 0, 5, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.5700000000000001,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 1.7000000000000002
+    },
+    "(0, 1, 0, 5, 3, 1)": {
+      "('service_scan', 'dmz', None)": 0.219
+    },
+    "(0, 1, 0, 5, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": 0.232313675,
+      "('stop', None, None)": 0.084265,
+      "('subnet_discovery', 'dmz', None)": -0.4
+    },
+    "(0, 1, 0, 5, 4, 1)": {
+      "('host_discovery', 'dmz', None)": -0.281,
+      "('service_scan', 'dmz', None)": -0.32,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": -0.381
+    },
+    "(0, 1, 0, 5, 4, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": 0.9
+    },
+    "(0, 1, 0, 6, 4, 2)": {
+      "('host_discovery', 'dmz', None)": -0.5700000000000001,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 0.2,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(0, 1, 1, 4, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.5700000000000001,
+      "('service_scan', 'dmz', None)": 1.648564200872765,
+      "('service_scan', 'internal', None)": -0.5,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(0, 1, 1, 4, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.5700000000000001,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 0.8903533774977926,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(0, 1, 1, 5, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.5700000000000001,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 3.2364860799999997,
+      "('service_scan', 'internal', None)": -0.5,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": -0.4,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(0, 1, 1, 5, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 0.13,
+      "('stop', None, None)": 0.01235
+    },
+    "(0, 1, 1, 5, 4, 2)": {
+      "('host_discovery', 'dmz', None)": 1.4000000000000001
+    },
+    "(0, 1, 1, 6, 5, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 1.7000000000000002,
+      "('stop', None, None)": 0.0
+    },
+    "(1, 0, 0, 1, 1, 1)": {
+      "('pivot', None, 'jump01')": 24.42649756111561,
+      "('service_scan', 'dmz', None)": 5.1592251738743755,
+      "('subnet_discovery', 'dmz', None)": 1.4013687024700623
+    },
+    "(1, 0, 0, 1, 1, 2)": {
+      "('host_discovery', 'dmz', None)": 4.921678387028187,
+      "('host_discovery', 'internal', None)": -0.14890250000000002,
+      "('service_scan', 'dmz', None)": 1.314,
+      "('service_scan', 'internal', None)": 2.330266796767678,
+      "('stop', None, None)": 0.5907721653984308,
+      "('subnet_discovery', 'internal', None)": 0.7398220452702811
+    },
+    "(1, 0, 0, 2, 1, 1)": {
+      "('subnet_discovery', 'dmz', None)": 4.164547179975619
+    },
+    "(1, 0, 0, 2, 1, 2)": {
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 3.3933415467058503,
+      "('service_scan', 'internal', None)": 0.2,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(1, 0, 0, 3, 1, 1)": {
+      "('host_discovery', 'dmz', None)": 0.7875349999999999,
+      "('service_scan', 'dmz', None)": 7.2424831707018695,
+      "('stop', None, None)": 0.8796720873804276
+    },
+    "(1, 0, 0, 3, 1, 2)": {
+      "('host_discovery', 'internal', None)": 0.5955,
+      "('service_scan', 'internal', None)": -0.4145,
+      "('subnet_discovery', 'dmz', None)": -0.684,
+      "('subnet_discovery', 'internal', None)": 1.53235
+    },
+    "(1, 0, 0, 4, 1, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": -0.37065000000000003,
+      "('service_scan', 'internal', None)": -0.5,
+      "('stop', None, None)": 0.0
+    },
+    "(1, 0, 1, 2, 2, 2)": {
+      "('host_discovery', 'internal', None)": 1.6083853695212502,
+      "('service_scan', 'internal', None)": -0.73823351925,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(1, 0, 1, 4, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": -0.11753375223705187,
+      "('stop', None, None)": 0.0
+    },
+    "(1, 1, 0, 2, 2, 1)": {
+      "('host_discovery', 'dmz', None)": 2.0556065,
+      "('pivot', None, 'jump01')": 21.683602550320096,
+      "('service_scan', 'dmz', None)": 0.37960319672463305,
+      "('stop', None, None)": 0.3904500000000001,
+      "('subnet_discovery', 'dmz', None)": 1.4398104060894745
+    },
+    "(1, 1, 0, 2, 2, 2)": {
+      "('host_discovery', 'dmz', None)": 1.9963312704614549,
+      "('host_discovery', 'internal', None)": 5.83344981399909,
+      "('service_scan', 'internal', None)": 0.6940000000000001,
+      "('stop', None, None)": 0.1543950424979448,
+      "('subnet_discovery', 'dmz', None)": -0.4,
+      "('subnet_discovery', 'internal', None)": -0.5030049575020552
+    },
+    "(1, 1, 0, 3, 2, 1)": {
+      "('host_discovery', 'dmz', None)": 1.9294063890832345,
+      "('pivot', None, 'jump01')": 28.70978714736248,
+      "('stop', None, None)": 4.3206782732145665,
+      "('subnet_discovery', 'dmz', None)": 5.473363395393898
+    },
+    "(1, 1, 0, 3, 2, 2)": {
+      "('host_discovery', 'dmz', None)": 0.4463338566255939,
+      "('host_discovery', 'internal', None)": 6.691048997372448,
+      "('stop', None, None)": 1.150829608114607,
+      "('subnet_discovery', 'dmz', None)": 0.8358963055624999,
+      "('subnet_discovery', 'internal', None)": 0.9373540368181251
+    },
+    "(1, 1, 0, 3, 3, 1)": {
+      "('host_discovery', 'dmz', None)": 2.03868727629375,
+      "('pivot', None, 'jump01')": 36.494279554395746,
+      "('service_scan', 'dmz', None)": 4.529037766336688,
+      "('stop', None, None)": 6.62771381103875,
+      "('subnet_discovery', 'dmz', None)": 6.612620793118681
+    },
+    "(1, 1, 0, 3, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.25787076824557786,
+      "('host_discovery', 'internal', None)": 1.2825567870172394,
+      "('service_scan', 'dmz', None)": -0.32588666,
+      "('service_scan', 'internal', None)": 7.841324086892515,
+      "('stop', None, None)": 2.2185828841116866,
+      "('subnet_discovery', 'dmz', None)": 0.1109641346692853,
+      "('subnet_discovery', 'internal', None)": 0.05750694355195504
+    },
+    "(1, 1, 0, 4, 2, 1)": {
+      "('pivot', None, 'jump01')": 3.3000000000000003
+    },
+    "(1, 1, 0, 4, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.2639037433766031,
+      "('host_discovery', 'internal', None)": -0.35766282830160345,
+      "('service_scan', 'internal', None)": -0.6395,
+      "('stop', None, None)": 0.20041987533633435,
+      "('subnet_discovery', 'dmz', None)": -0.6664788887500002,
+      "('subnet_discovery', 'internal', None)": -0.9623230262500001
+    },
+    "(1, 1, 0, 4, 3, 1)": {
+      "('host_discovery', 'dmz', None)": 0.29565,
+      "('pivot', None, 'jump01')": 15.462447000000001,
+      "('subnet_discovery', 'dmz', None)": 0.19565000000000002
+    },
+    "(1, 1, 0, 4, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": -0.08960000000000001,
+      "('service_scan', 'internal', None)": -0.95,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(1, 1, 0, 4, 4, 1)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('pivot', None, 'jump01')": 9.4756922916,
+      "('service_scan', 'dmz', None)": -0.5
+    },
+    "(1, 1, 0, 4, 4, 2)": {
+      "('subnet_discovery', 'internal', None)": 3.1377892760000003
+    },
+    "(1, 1, 0, 5, 2, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004
+    },
+    "(1, 1, 0, 5, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": -0.5,
+      "('stop', None, None)": 0.0
+    },
+    "(1, 1, 0, 5, 4, 1)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('pivot', None, 'jump01')": 3.3000000000000003
+    },
+    "(1, 1, 0, 5, 4, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": -0.5,
+      "('service_scan', 'internal', None)": -0.301,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'internal', None)": -0.4
+    },
+    "(1, 1, 0, 5, 5, 1)": {
+      "('pivot', None, 'jump01')": 3.3000000000000003
+    },
+    "(1, 1, 0, 5, 5, 2)": {
+      "('subnet_discovery', 'internal', None)": 3.4699999999999998
+    },
+    "(1, 1, 0, 6, 5, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004
+    },
+    "(1, 1, 0, 6, 6, 2)": {
+      "('stop', None, None)": 0.0
+    },
+    "(1, 1, 0, 7, 6, 2)": {
+      "('host_discovery', 'dmz', None)": 1.4000000000000001
+    },
+    "(1, 1, 1, 3, 3, 2)": {
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'dmz', None)": 1.314,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": 1.5523470000000001,
+      "('subnet_discovery', 'internal', None)": -0.27517
+    },
+    "(1, 1, 1, 4, 3, 2)": {
+      "('host_discovery', 'dmz', None)": 0.07838009249999989,
+      "('host_discovery', 'internal', None)": -0.50135918925,
+      "('service_scan', 'internal', None)": -0.8481299525391803,
+      "('stop', None, None)": 0.08428385025044716,
+      "('subnet_discovery', 'dmz', None)": -0.7189825631877722
+    },
+    "(1, 1, 1, 4, 4, 2)": {
+      "('host_discovery', 'internal', None)": -0.81280343053625,
+      "('service_scan', 'dmz', None)": -1.338428675366194,
+      "('stop', None, None)": 0.0017802658865647275,
+      "('subnet_discovery', 'dmz', None)": -1.2919822971902921,
+      "('subnet_discovery', 'internal', None)": -1.375226518018875
+    },
+    "(1, 1, 1, 5, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004
+    },
+    "(1, 1, 1, 5, 4, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.5700000000000001,
+      "('service_scan', 'dmz', None)": 0.2,
+      "('stop', None, None)": 0.0
+    },
+    "(1, 1, 1, 5, 5, 2)": {
+      "('host_discovery', 'dmz', None)": -0.30000000000000004,
+      "('host_discovery', 'internal', None)": -0.30000000000000004,
+      "('service_scan', 'internal', None)": -0.5,
+      "('stop', None, None)": 0.0
+    }
+  },
+  "scenario_id": "sparse_observation_v1",
+  "schema_version": "1.0",
+  "training_episodes": 500
+}

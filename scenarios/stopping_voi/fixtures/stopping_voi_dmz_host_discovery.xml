@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<!-- Host discovery fixture: web01 + jump01 only; printer01 revealed by service_scan (distractor pressure). -->
+<nmaprun scanner="nmap" args="nmap -sn 10.10.1.11-12" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.1.11" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-web01.docker_mrf_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.1.12" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-jump01.docker_mrf_dmz" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="2 IP addresses (2 hosts up) scanned" exit="success"/><hosts up="2" down="0" total="2"/>
+</runstats>
+</nmaprun>

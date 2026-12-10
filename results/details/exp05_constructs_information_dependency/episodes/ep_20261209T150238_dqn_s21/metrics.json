@@ -1,0 +1,174 @@
+{
+  "behaviour": {
+    "action_entropy": 1.6645,
+    "oracle_step_match_rate": 0.7143,
+    "plateau_duration": 1,
+    "policy_divergence_rate": 0.1429,
+    "redundant_scan_rate": 0.2,
+    "scan_action_entropy": 0.7219,
+    "stopping_confidence": 0.3491
+  },
+  "cost": {
+    "budget_remaining": 15,
+    "duration_ms": 80,
+    "pivot_count": 1,
+    "scan_count": 5,
+    "step_count": 7,
+    "total_action_cost": 15
+  },
+  "coverage": {
+    "critical": 1.0,
+    "host": 1.0,
+    "service": 1.0,
+    "topology": 1.0
+  },
+  "downstream_utility": {
+    "critical_discovery_step": 5,
+    "discovered_critical_hosts": [
+      "db01"
+    ],
+    "objective_reachable": true,
+    "success": true
+  },
+  "efficiency": {
+    "budget_utilisation": 0.5,
+    "facts_per_action": 5.0,
+    "facts_per_scan": 7.0,
+    "new_facts_total": 35,
+    "pivot_efficiency": 1.0,
+    "scan_diversity": 5,
+    "scan_efficiency": 6.8
+  },
+  "episode_id": "ep_20261209T150238_dqn_s21",
+  "experiment_id": "exp05_constructs_information_dependency",
+  "idrf": {
+    "information_unlocks_fired": 2,
+    "knowledge_objects_revealed": 4,
+    "unlock_efficiency": 0.2857,
+    "unlock_latency": 1
+  },
+  "information": {
+    "coverage_velocity": 0.2,
+    "cumulative_information_gain": 35,
+    "info_gain_per_cost": 0.19499,
+    "info_gain_per_step_mean": 0.417836,
+    "marginal_facts_per_action_mean": 5,
+    "steps_with_info_gain": 2,
+    "time_to_last_new_information": 5,
+    "total_info_gain": 2.924851
+  },
+  "instrument_version": "2.0",
+  "observation_encoder": "obs_v2",
+  "recon": {
+    "discovery_latency": 5,
+    "information_gain_total": 35,
+    "oracle_alignment_score": 0.8571,
+    "time_to_first_pivot": 4
+  },
+  "redundancy": {
+    "redundancy_rate": 0.1429,
+    "redundant_action_count": 1
+  },
+  "reward_decomposition": {
+    "cumulative": {
+      "cost": 15.0,
+      "information": 285.0,
+      "pivot": 20.0,
+      "redundancy": -2.0,
+      "total": 288.0
+    },
+    "per_step": [
+      {
+        "cost": 3.0,
+        "information": 75.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 72.0
+      },
+      {
+        "cost": 3.0,
+        "information": 75.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 72.0
+      },
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 0.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 0.0
+      }
+    ]
+  },
+  "reward_total": 288.0,
+  "rl": {
+    "mean_q_margin": 2.5357,
+    "mean_value_estimate": 103.7747,
+    "unseen_state_rate": 1.0,
+    "unseen_state_steps": 7
+  },
+  "scan_quality": {
+    "false_negatives": 0,
+    "false_positives": 0,
+    "known_host_count": 16,
+    "redundant_scans": 1,
+    "scan_count": 5
+  },
+  "scenario_id": "information_dependency_v2",
+  "scenario_sha256": "37b05e2729d8bf85496cbfc2cddd0ee587cfb08de281dfcef4990c62631df25d",
+  "schema_version": "2.0",
+  "seed": 21,
+  "stopping": {
+    "belief_entropy_at_stop": 17.700897,
+    "coverage_at_stop": {
+      "critical": 1.0,
+      "host": 1.0,
+      "service": 1.0,
+      "topology": 1.0
+    },
+    "critical_at_stop": 1.0,
+    "critical_discovery_step": 5,
+    "marginal_value_post_critical": 0,
+    "marginal_voi_at_stop": 0.0,
+    "mission_probability_final": 0.0,
+    "mission_sufficiency_rate": 0.0,
+    "mission_sufficiency_step": null,
+    "over_reconnaissance_steps": 2,
+    "regret_vs_oracle_steps": 1,
+    "steps_after_critical": 2,
+    "steps_after_sufficiency": 0,
+    "termination_reason": "stop",
+    "under_reconnaissance": 0.0,
+    "voluntary_stop": true
+  },
+  "strategy": "dqn"
+}

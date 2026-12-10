@@ -1,0 +1,270 @@
+{
+  "behaviour": {
+    "action_entropy": 0.5132,
+    "oracle_step_match_rate": 0.0435,
+    "plateau_duration": 20,
+    "policy_divergence_rate": 0.3043,
+    "redundant_scan_rate": 0.9091,
+    "scan_action_entropy": 0.2668,
+    "stopping_confidence": null
+  },
+  "cost": {
+    "budget_remaining": 0,
+    "duration_ms": 74,
+    "pivot_count": 1,
+    "scan_count": 22,
+    "step_count": 23,
+    "total_action_cost": 26
+  },
+  "coverage": {
+    "critical": 0.0,
+    "host": 0.25,
+    "service": 0.15,
+    "topology": 0.4
+  },
+  "downstream_utility": {
+    "critical_discovery_step": null,
+    "discovered_critical_hosts": [],
+    "objective_reachable": false,
+    "success": false
+  },
+  "efficiency": {
+    "budget_utilisation": 1.0,
+    "facts_per_action": 0.3913,
+    "facts_per_scan": 0.4091,
+    "new_facts_total": 9,
+    "pivot_efficiency": 1.0,
+    "scan_diversity": 2,
+    "scan_efficiency": 0.3636
+  },
+  "episode_id": "ep_20261209T150721_q_learning_s34",
+  "experiment_id": "exp04_deep_encoder_iv_obs_v2",
+  "information": {
+    "coverage_velocity": null,
+    "cumulative_information_gain": 9,
+    "info_gain_per_cost": 0.346154,
+    "marginal_facts_per_action_mean": 0.3913,
+    "time_to_last_new_information": 3
+  },
+  "observation_encoder": "obs_v2",
+  "recon": {
+    "discovery_latency": null,
+    "information_gain_total": 9,
+    "oracle_alignment_score": 0.3478,
+    "time_to_first_pivot": 3
+  },
+  "redundancy": {
+    "redundancy_rate": 0.8696,
+    "redundant_action_count": 20
+  },
+  "reward_decomposition": {
+    "cumulative": {
+      "cost": 26.0,
+      "information": 80.0,
+      "pivot": 20.0,
+      "redundancy": -40.0,
+      "total": 34.0
+    },
+    "per_step": [
+      {
+        "cost": 3.0,
+        "information": 45.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 42.0
+      },
+      {
+        "cost": 1.0,
+        "information": 20.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 19.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      }
+    ]
+  },
+  "reward_total": 34.0,
+  "rl": {
+    "mean_q_margin": 3.9257,
+    "mean_value_estimate": 6.0822,
+    "unseen_state_rate": 0.8696,
+    "unseen_state_steps": 20
+  },
+  "scan_quality": {
+    "false_negatives": 0,
+    "false_positives": 0,
+    "known_host_count": 20,
+    "redundant_scans": 20,
+    "scan_count": 22
+  },
+  "scenario_id": "deep_chain_v1",
+  "scenario_sha256": "3d3a0b096da808a932e10b4a70e062d407cc1798e597677f272fe3f58ee1c27e",
+  "schema_version": "1.3",
+  "seed": 34,
+  "stopping": {
+    "belief_entropy_at_stop": null,
+    "coverage_at_stop": {
+      "critical": 0.0,
+      "host": 0.25,
+      "service": 0.15,
+      "topology": 0.4
+    },
+    "critical_at_stop": 0.0,
+    "critical_discovery_step": null,
+    "marginal_value_post_critical": 0,
+    "marginal_voi_at_stop": null,
+    "over_reconnaissance_steps": null,
+    "regret_vs_oracle_steps": 15,
+    "steps_after_critical": null,
+    "termination_reason": "budget_exhausted",
+    "under_reconnaissance": 1.0,
+    "voluntary_stop": false
+  },
+  "strategy": "q_learning"
+}

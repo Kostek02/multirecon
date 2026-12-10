@@ -1,0 +1,38 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "2.0.0",
+  "duration_ms": 56,
+  "episode_id": "ep_20261209T145228_no_recon_s96",
+  "experiment_id": "exp05_constructs_budget_pressure",
+  "finished_at": "2026-12-09T14:52:28.579871Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "budget_pressure_v1",
+  "scenario_path": "scenarios/budget_pressure_v1/scenario.yaml",
+  "scenario_sha256": "67f98e66b51a59221440c64b1ade3e236cca9c27e43faab4a134f1e9d7f8dd5d",
+  "schema_version": "2.0",
+  "seed": 96,
+  "started_at": "2026-12-09T14:52:28.523043Z",
+  "status": "finished",
+  "strategy": "no_recon"
+}

@@ -1,0 +1,142 @@
+{
+  "captures": [
+    {
+      "file": "apex_enterprise_v1_backup_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "0f033fa2dcec3f0d4aa829eda3dc5c313a51fd5807dd810fbfddbb55a6dfc25d"
+    },
+    {
+      "file": "apex_enterprise_v1_backup_service_scan.xml",
+      "host_count": 4,
+      "sha256": "6fe7cc95ce589d3fc715b862a0e84fac982f6b6f2bea24043b10bcd1b2c2a1d3"
+    },
+    {
+      "file": "apex_enterprise_v1_backup_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "0f033fa2dcec3f0d4aa829eda3dc5c313a51fd5807dd810fbfddbb55a6dfc25d"
+    },
+    {
+      "file": "apex_enterprise_v1_db_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "e011b8516dc743bbf33ab0f96581f20dc8ac5984f7925abfad0b478f2d8d890d"
+    },
+    {
+      "file": "apex_enterprise_v1_db_service_scan.xml",
+      "host_count": 4,
+      "sha256": "01f10148f12ac777e25ffd44f72c270501d67eb993b91d58c3353422537fecc2"
+    },
+    {
+      "file": "apex_enterprise_v1_db_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "e011b8516dc743bbf33ab0f96581f20dc8ac5984f7925abfad0b478f2d8d890d"
+    },
+    {
+      "file": "apex_enterprise_v1_dev_host_discovery.xml",
+      "host_count": 5,
+      "sha256": "e5eef9b6f2c93a4da2281e233a30ac8bcd58e40d9d78a07bf4ea3eee3057af4f"
+    },
+    {
+      "file": "apex_enterprise_v1_dev_service_scan.xml",
+      "host_count": 5,
+      "sha256": "22fcf4c8667a9b132c724d28a21508f590e1048c6656daab24a8112dd624a248"
+    },
+    {
+      "file": "apex_enterprise_v1_dev_subnet_discovery.xml",
+      "host_count": 5,
+      "sha256": "e5eef9b6f2c93a4da2281e233a30ac8bcd58e40d9d78a07bf4ea3eee3057af4f"
+    },
+    {
+      "file": "apex_enterprise_v1_dmz_host_discovery.xml",
+      "host_count": 6,
+      "sha256": "1a4bf6178362a55b3db412d57a01e54351f72862df85762f559b09e8032c460b"
+    },
+    {
+      "file": "apex_enterprise_v1_dmz_service_scan.xml",
+      "host_count": 6,
+      "sha256": "04fe9b58ae3321d3bb192045470cbd1a452f979c7d1c2ba406b145e2c85deac4"
+    },
+    {
+      "file": "apex_enterprise_v1_dmz_subnet_discovery.xml",
+      "host_count": 6,
+      "sha256": "1a4bf6178362a55b3db412d57a01e54351f72862df85762f559b09e8032c460b"
+    },
+    {
+      "file": "apex_enterprise_v1_mgmt_host_discovery.xml",
+      "host_count": 5,
+      "sha256": "2f599f3bfee09c053ef5ca4f7b9dd94be9285678d7160ef9d2ab985876814aa3"
+    },
+    {
+      "file": "apex_enterprise_v1_mgmt_service_scan.xml",
+      "host_count": 5,
+      "sha256": "7a8d583a79872d1c4571229c371196eefde563f23c04494a9b6da040d6571017"
+    },
+    {
+      "file": "apex_enterprise_v1_mgmt_subnet_discovery.xml",
+      "host_count": 5,
+      "sha256": "2f599f3bfee09c053ef5ca4f7b9dd94be9285678d7160ef9d2ab985876814aa3"
+    },
+    {
+      "file": "apex_enterprise_v1_monitoring_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "ac01780f39221607fecf2a5fe2cce764ca4886c56e8ae1718c8364f5b71c75b6"
+    },
+    {
+      "file": "apex_enterprise_v1_monitoring_service_scan.xml",
+      "host_count": 4,
+      "sha256": "b11787204fe0dfcc5f6012da0c9683326858144f58d28d8ecb08103b2ac5f044"
+    },
+    {
+      "file": "apex_enterprise_v1_monitoring_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "ac01780f39221607fecf2a5fe2cce764ca4886c56e8ae1718c8364f5b71c75b6"
+    },
+    {
+      "file": "apex_enterprise_v1_server_host_discovery.xml",
+      "host_count": 8,
+      "sha256": "bf34a66f2c6cfba8a5b2aeb388ff1206fd6e257cbc9340026161b7c3d7d3874e"
+    },
+    {
+      "file": "apex_enterprise_v1_server_service_scan.xml",
+      "host_count": 8,
+      "sha256": "01a365d2dfdc2c27a8f7806e8cc4ff554e05f7833e7bea6fee7e7fd9f424808c"
+    },
+    {
+      "file": "apex_enterprise_v1_server_subnet_discovery.xml",
+      "host_count": 8,
+      "sha256": "bf34a66f2c6cfba8a5b2aeb388ff1206fd6e257cbc9340026161b7c3d7d3874e"
+    },
+    {
+      "file": "apex_enterprise_v1_user_host_discovery.xml",
+      "host_count": 8,
+      "sha256": "44194b984a5e66c360bb57520fd69f117dea61ac37c1f263ceedae3d0d2abe40"
+    },
+    {
+      "file": "apex_enterprise_v1_user_service_scan.xml",
+      "host_count": 8,
+      "sha256": "6d6764f548568a82e2b8bf98e8de1c00e18c3518a2bfef3822d4273b07f13c89"
+    },
+    {
+      "file": "apex_enterprise_v1_user_subnet_discovery.xml",
+      "host_count": 8,
+      "sha256": "44194b984a5e66c360bb57520fd69f117dea61ac37c1f263ceedae3d0d2abe40"
+    },
+    {
+      "file": "apex_enterprise_v1_vpn_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "c6cae61d5484cc49085d13af6f71d7b70ec7b79baecd00a74236d3cb6752a411"
+    },
+    {
+      "file": "apex_enterprise_v1_vpn_service_scan.xml",
+      "host_count": 4,
+      "sha256": "ab2e4d247a42a0e820a79382acdd13b877926c56d44eb37d1a7f17ee72c03e54"
+    },
+    {
+      "file": "apex_enterprise_v1_vpn_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "c6cae61d5484cc49085d13af6f71d7b70ec7b79baecd00a74236d3cb6752a411"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "apex_enterprise_v1",
+  "scenario_sha256": "8408e4620260dfe8ed593546c6b73b393b32adc9e4bac57e8d983f7b5b3f92e1"
+}

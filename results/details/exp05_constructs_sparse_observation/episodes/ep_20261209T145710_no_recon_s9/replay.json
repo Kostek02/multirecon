@@ -1,0 +1,25 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T145710_no_recon_s9",
+  "run_context": "experiment",
+  "scenario_id": "sparse_observation_v1",
+  "scenario_sha256": "cc3cd48d26b9ab87e2f6d7105c5f52aff6a6b688ad307c988f0c7fe81d71ae9c",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 1
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///opt/homebrew/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Thu Jun 25 18:11:22 2026 as: /opt/homebrew/bin/nmap -oX - -sn 10.20.2.21-30 -->
+<nmaprun scanner="nmap" args="/opt/homebrew/bin/nmap -oX - -sn 10.20.2.21-30" start="1782407482" startstr="Thu Jun 25 18:11:22 2026" version="7.99" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.21" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6573" rttvar="6573" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.22" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6087" rttvar="6087" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.23" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5994" rttvar="5994" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.24" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6017" rttvar="6017" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.25" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5994" rttvar="5994" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.26" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="5972" rttvar="5972" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.27" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6573" rttvar="6573" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.28" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6552" rttvar="6552" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.29" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6674" rttvar="6674" to="100000"/>
+</host>
+<host><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.20.2.30" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<times srtt="6624" rttvar="6624" to="100000"/>
+</host>
+<runstats><finished time="1782407482" timestr="Thu Jun 25 18:11:22 2026" summary="Nmap done at Thu Jun 25 18:11:22 2026; 10 IP addresses (10 hosts up) scanned in 0.52 seconds" elapsed="0.52" exit="success"/><hosts up="10" down="0" total="10"/>
+</runstats>
+</nmaprun>

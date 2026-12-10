@@ -1,0 +1,10 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,1,service_scan,dmz,,0.0,0.25,0.25,0.5,12.0,10,1,1,0,False,,37.8223,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,2,host_discovery,dmz,,0.0,0.25,0.5,0.5,9.0,9,1,0,0,False,,3.1101,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,3,pivot,,jump01,0.0,0.25,0.5,1.0,33.0,7,0,0,1,False,,0.0,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,4,host_discovery,dmz,,0.0,0.25,0.5,1.0,-3.0,6,0,0,0,True,,0.0,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,5,subnet_discovery,internal,,1.0,0.25,0.75,1.0,8.0,4,1,0,0,False,,0.8,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,6,host_discovery,dmz,,1.0,0.25,0.75,1.0,-3.0,3,0,0,0,True,,0.0,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,7,host_discovery,dmz,,1.0,0.25,0.75,1.0,-3.0,2,0,0,0,True,,0.0,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,8,host_discovery,dmz,,1.0,0.25,0.75,1.0,-3.0,1,0,0,0,True,,0.0,
+budget_pressure_v1,q_learning,ep_20261209T145242_q_learning_s68,68,9,host_discovery,dmz,,1.0,0.25,0.75,1.0,-3.0,0,0,0,0,True,,0.0,

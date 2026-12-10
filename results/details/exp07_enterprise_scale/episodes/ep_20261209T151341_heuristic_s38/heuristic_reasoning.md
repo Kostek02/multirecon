@@ -1,0 +1,20 @@
+# Heuristic trace: ep_20261209T151341_heuristic_s38
+
+| Step | Action | Rule | Catalogue % | Failed rules |
+| ---- | ------ | ---- | ----------- | ------------ |
+| 1 | `host_discovery(dmz)` | R4 | 0.0 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R3(service_scan_not_under_pressure), R5(service_scan_retry), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 2 | `pivot(host02)` | R2 | 0.0 | R1(catalogue_satisfied), R4(host_discovery_empty_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 3 | `service_scan(dmz)` | R3 | 0.0 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 4 | `service_scan(dmz)` | R3 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 5 | `host_discovery(mgmt)` | R4 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R3(service_scan_not_under_pressure), R5(service_scan_retry), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 6 | `service_scan(mgmt)` | R3 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 7 | `host_discovery(vpn)` | R4 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R3(service_scan_not_under_pressure), R5(service_scan_retry), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 8 | `pivot(host07)` | R2 | 0.6667 | R1(catalogue_satisfied), R4(host_discovery_empty_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 9 | `service_scan(vpn)` | R3 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 10 | `service_scan(vpn)` | R3 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 11 | `host_discovery(server)` | R4 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R3(service_scan_not_under_pressure), R5(service_scan_retry), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 12 | `pivot(host24)` | R2 | 0.6667 | R1(catalogue_satisfied), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 13 | `service_scan(server)` | R3 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 14 | `host_discovery(db)` | R4 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R3(service_scan_not_under_pressure), R5(service_scan_retry), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 15 | `service_scan(db)` | R3 | 0.6667 | R1(catalogue_satisfied), R2(pivot_unlocks_subnet), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |
+| 16 | `stop()` | R1 | 1.0 | R2(pivot_unlocks_subnet), R3(service_scan_not_under_pressure), R5(service_scan_retry), R6(budget_pressure_host_discovery), R7(fallback_or_stop) |

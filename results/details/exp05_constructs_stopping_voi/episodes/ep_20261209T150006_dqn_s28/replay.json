@@ -1,0 +1,81 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/stopping_voi__dqn__obs_v2.json",
+    "checkpoint_sha256": "3945e8e593f89bae7744e20ee5ec07d761f052d45b9f303a37fbbf89594ec0e5",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T150006_dqn_s28",
+  "run_context": "experiment",
+  "scenario_id": "stopping_voi",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": "jump01",
+        "target_subnet": null,
+        "type": "pivot"
+      },
+      "scan_xml": null,
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "subnet_discovery"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0004.xml",
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0005.xml",
+      "step": 5
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "internal",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0006.xml",
+      "step": 6
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 7
+    }
+  ]
+}

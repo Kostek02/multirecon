@@ -1,0 +1,23 @@
+# DQN — tiny_office (obs_v3 confirmatory)
+training:
+  id: tiny_office_dqn_obs_v3
+  scenario_id: tiny_office
+  backend_mode: offline_fixture
+  learner: dqn
+  observation_encoder: obs_v3
+  episodes: 200
+  seed: 42
+  checkpoint_out: tests/fixtures/checkpoints/tiny_office_dqn_obs_v3.json
+  hyperparameters:
+    gamma: 0.95
+    learning_rate: 0.001
+    hidden_dim: 128
+    buffer_size: 4000
+    batch_size: 32
+    min_buffer_size: 64
+    train_steps_per_episode: 4
+    target_sync_every: 50
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 160
+    tensorboard: false

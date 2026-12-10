@@ -1,0 +1,102 @@
+{
+  "created_at": "2026-06-27T15:42:20.105978Z",
+  "hyperparameters": {
+    "alpha": 0.1,
+    "epsilon_decay_episodes": 400,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "eval_every": 25,
+    "gamma": 0.95
+  },
+  "provenance": {
+    "git_branch": "private",
+    "git_commit": "2f84734",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6",
+    "scenario_path": "scenarios/scan_tradeoff/scenario.yaml",
+    "scenario_sha256": "f4747a6de2aa42f1c953c60d38b24404ecba01892b7e2748b7b206c4ecfc9cc0",
+    "seed": 1,
+    "training_config_path": "experiments/scan_tradeoff_qlearning.yaml",
+    "training_config_sha256": "f0540d0b8a5be5ba613b82d21dfe944f221dafd18bbd2538ad9e9376b57e8dbb"
+  },
+  "q_table": {
+    "(0, 0, 0, 0, 0, 1)": {
+      "('host_discovery', 'dmz', None)": 72.42327550166955,
+      "('service_scan', 'dmz', None)": 83.1872493974528,
+      "('stop', None, None)": 77.16753458309323,
+      "('subnet_discovery', 'dmz', None)": 72.40729336886857
+    },
+    "(0, 0, 0, 2, 0, 1)": {
+      "('host_discovery', 'dmz', None)": 24.59337316358244,
+      "('pivot', None, 'jump01')": 47.24317456348677,
+      "('service_scan', 'dmz', None)": 62.54471343388988,
+      "('stop', None, None)": 28.16879741786912,
+      "('subnet_discovery', 'dmz', None)": 21.738616283903752
+    },
+    "(0, 0, 0, 2, 0, 2)": {
+      "('host_discovery', 'dmz', None)": 3.636215681252514,
+      "('host_discovery', 'internal', None)": 6.690291603503962,
+      "('service_scan', 'dmz', None)": 20.723799883137666,
+      "('service_scan', 'internal', None)": 5.3112200000000005,
+      "('stop', None, None)": 1.79198413462477,
+      "('subnet_discovery', 'dmz', None)": 3.1178387113309376,
+      "('subnet_discovery', 'internal', None)": 5.558542574756771
+    },
+    "(0, 0, 0, 3, 0, 2)": {
+      "('host_discovery', 'dmz', None)": -0.8130000000000001,
+      "('host_discovery', 'internal', None)": -0.7828183445000001,
+      "('service_scan', 'dmz', None)": 9.59794915709674,
+      "('service_scan', 'internal', None)": 0.6878000000000001,
+      "('stop', None, None)": 0.9118051699241904,
+      "('subnet_discovery', 'dmz', None)": -0.2988246771440385,
+      "('subnet_discovery', 'internal', None)": -0.36390000000000006
+    },
+    "(0, 0, 1, 3, 1, 2)": {
+      "('host_discovery', 'dmz', None)": -1.405677,
+      "('host_discovery', 'internal', None)": -1.70859837,
+      "('service_scan', 'dmz', None)": 2.2,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": -0.551,
+      "('subnet_discovery', 'internal', None)": -1.084
+    },
+    "(1, 1, 0, 3, 3, 1)": {
+      "('host_discovery', 'dmz', None)": 36.85203944432839,
+      "('pivot', None, 'jump01')": 43.35499992824141,
+      "('service_scan', 'dmz', None)": 33.70370822837699,
+      "('stop', None, None)": 39.87061941425531,
+      "('subnet_discovery', 'dmz', None)": 34.51963446723458
+    },
+    "(1, 1, 0, 3, 3, 2)": {
+      "('host_discovery', 'dmz', None)": 5.490040334029671,
+      "('host_discovery', 'internal', None)": 10.899999995107944,
+      "('service_scan', 'dmz', None)": 3.0151096780200244,
+      "('service_scan', 'internal', None)": 9.25478490540468,
+      "('stop', None, None)": 8.31359059773882,
+      "('subnet_discovery', 'dmz', None)": 5.004435096471428,
+      "('subnet_discovery', 'internal', None)": 8.44820992228791
+    },
+    "(1, 1, 0, 4, 3, 2)": {
+      "('host_discovery', 'dmz', None)": -1.716387506141084,
+      "('host_discovery', 'internal', None)": -1.6860337325472234,
+      "('service_scan', 'dmz', None)": -3.1564838197805694,
+      "('service_scan', 'internal', None)": 1.9999999999941096,
+      "('stop', None, None)": 1.0849931713281626,
+      "('subnet_discovery', 'dmz', None)": -2.134606702800026,
+      "('subnet_discovery', 'internal', None)": -2.182609911790704
+    },
+    "(1, 1, 1, 4, 4, 2)": {
+      "('host_discovery', 'dmz', None)": -2.635270036228292,
+      "('host_discovery', 'internal', None)": -2.2374402515013,
+      "('service_scan', 'dmz', None)": -2.04755,
+      "('service_scan', 'internal', None)": -1.7195,
+      "('stop', None, None)": 0.0,
+      "('subnet_discovery', 'dmz', None)": -2.74475761564,
+      "('subnet_discovery', 'internal', None)": -2.0868124000000003
+    }
+  },
+  "scenario_id": "scan_tradeoff",
+  "schema_version": "1.0",
+  "training_episodes": 500
+}

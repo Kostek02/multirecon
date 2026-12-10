@@ -1,0 +1,18 @@
+# Sinkhole Alpha — Docker cyber range stub
+services:
+  web01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-alpha-web01
+    hostname: web01
+    networks:
+      mrf_alpha_dmz:
+        ipv4_address: 10.42.1.11
+
+networks:
+  mrf_alpha_dmz:
+    name: docker_mrf_alpha_dmz
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.42.1.0/24

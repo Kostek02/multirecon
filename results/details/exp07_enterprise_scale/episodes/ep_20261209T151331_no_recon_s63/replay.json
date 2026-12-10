@@ -1,0 +1,25 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T151331_no_recon_s63",
+  "run_context": "experiment",
+  "scenario_id": "apex_enterprise_v1",
+  "scenario_sha256": "8408e4620260dfe8ed593546c6b73b393b32adc9e4bac57e8d983f7b5b3f92e1",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": null,
+        "type": "stop"
+      },
+      "scan_xml": null,
+      "step": 1
+    }
+  ]
+}

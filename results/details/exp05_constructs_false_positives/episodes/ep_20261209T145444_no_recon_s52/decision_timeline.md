@@ -1,0 +1,8 @@
+# Decision timeline — ep_20261209T145444_no_recon_s52
+
+Strategy: **no_recon** | Scenario: **false_positives_v1** | Seed: 52
+
+## Step 1
+- **Action:** `stop` 
+- **Reward:** 0.0
+- **Critical coverage:** 0.0

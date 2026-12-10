@@ -1,0 +1,10 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,1,service_scan,dmz,,0.0,0.1875,0.1875,0.5,57.0,27,3,3,1,False,,6.2346,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,2,service_scan,corp,,0.0,0.375,0.375,0.5,42.0,24,3,3,0,False,,3.2889,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,3,service_scan,corp,,0.0,0.4375,0.4375,0.75,27.0,21,1,1,1,False,,2.6108,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,4,service_scan,ops,,0.0,0.625,0.625,0.75,42.0,18,3,3,0,False,,3.8078,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,5,service_scan,ops,,0.0,0.6875,0.6875,0.75,12.0,15,1,1,0,False,,0.9217,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,6,pivot,,bastion01,0.0,0.6875,0.6875,1.0,33.0,13,0,0,1,False,,3.2178,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,7,service_scan,secure,,1.0,0.9375,0.9375,1.0,57.0,10,4,4,0,False,,2.1976,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,8,service_scan,dmz,,1.0,1.0,1.0,1.0,12.0,7,1,1,0,False,,2.7456,
+information_dependency_v2,dqn,ep_20261209T150243_dqn_s46,46,9,stop,,,1.0,1.0,1.0,1.0,0.0,7,0,0,0,False,,2.6011,

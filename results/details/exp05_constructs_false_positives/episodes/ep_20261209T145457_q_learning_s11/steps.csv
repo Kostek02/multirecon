@@ -1,0 +1,9 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,1,service_scan,dmz,,0.0,0.4,0.4,0.3333,42.0,13,2,2,0,False,,69.9508,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,2,pivot,,decoy01,0.0,0.4,0.4,0.6667,33.0,11,0,0,1,False,,38.9128,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,3,service_scan,dmz,,0.0,0.6,0.6,0.6667,12.0,8,1,1,0,False,,24.6098,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,4,pivot,,jump01,0.0,0.6,0.6,1.0,33.0,6,0,0,1,False,,35.673,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,5,host_discovery,honeypot,,0.0,0.6,0.8,1.0,9.0,5,1,0,0,False,,10.218,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,6,host_discovery,internal,,0.0,0.6,0.8,1.0,-3.0,4,0,0,0,True,,7.4603,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,7,host_discovery,dmz,,0.0,0.6,0.8,1.0,-3.0,3,0,0,0,True,,2.0555,
+false_positives_v1,q_learning,ep_20261209T145457_q_learning_s11,11,8,service_scan,internal,,1.0,0.8,1.0,1.0,27.0,0,1,1,0,False,,1.6841,

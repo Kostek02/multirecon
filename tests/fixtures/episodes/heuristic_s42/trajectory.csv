@@ -1,0 +1,6 @@
+step,action_type,target_subnet,target_host,host_count,service_count,reachable_subnets,critical_coverage,service_coverage,facts_gained,frontier_size,redundant,phantom_filtered,heuristic_rule,q_margin,decision_strategy
+1,host_discovery,dmz,,2,0,1,0.0,0.0,2,4,False,0,R4,,heuristic
+2,pivot,,jump01,2,0,2,0.0,0.0,1,5,False,0,R2,,heuristic
+3,service_scan,dmz,,3,3,2,0.0,0.75,4,7,False,0,R3,,heuristic
+4,host_discovery,internal,,4,4,2,1.0,1.0,2,7,False,0,R4,,heuristic
+5,stop,,,4,4,2,1.0,1.0,0,7,False,0,R1,,heuristic

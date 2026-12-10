@@ -1,0 +1,14 @@
+# Q-Learning training — Small Office (training tier)
+training:
+  id: small_office_qlearning
+  scenario_id: small_office
+  backend_mode: offline_fixture
+  episodes: 500
+  seed: 42
+  checkpoint_out: tests/fixtures/checkpoints/small_office_qlearning.json
+  hyperparameters:
+    alpha: 0.1
+    gamma: 0.95
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 400

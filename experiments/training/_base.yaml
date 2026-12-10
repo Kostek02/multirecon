@@ -1,0 +1,26 @@
+# Shared hyperparameter anchors for training configs
+training_schema: "1.0"
+
+q_learning:
+  alpha: 0.1
+  gamma: 0.95
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_episodes: 400
+  episodes: 500
+  observation_encoder: obs_v1
+
+dqn:
+  gamma: 0.95
+  learning_rate: 0.001
+  hidden_dim: 64
+  buffer_size: 2000
+  batch_size: 32
+  min_buffer_size: 64
+  train_steps_per_episode: 2
+  target_sync_every: 50
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_episodes: 160
+  episodes: 200
+  observation_encoder: obs_v2

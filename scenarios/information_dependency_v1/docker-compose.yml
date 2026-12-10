@@ -1,0 +1,88 @@
+# Information Dependency v1 — IDRF construct lab (dmz → corp → ops)
+services:
+  web01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id-web01
+    hostname: web01
+    networks:
+      mrf_id_dmz:
+        ipv4_address: 10.20.1.11
+
+  jump01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id-jump01
+    hostname: jump01
+    networks:
+      mrf_id_dmz:
+        ipv4_address: 10.20.1.12
+
+  printer01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id-printer01
+    hostname: printer01
+    networks:
+      mrf_id_dmz:
+        ipv4_address: 10.20.1.13
+
+  app01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id-app01
+    hostname: app01
+    networks:
+      mrf_id_corp:
+        ipv4_address: 10.20.2.21
+
+  bridge01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id-bridge01
+    hostname: bridge01
+    networks:
+      mrf_id_corp:
+        ipv4_address: 10.20.2.22
+
+  db01:
+    build:
+      context: ../../prototype/docker/mysql-target
+    container_name: mrf-id-db01
+    hostname: db01
+    networks:
+      mrf_id_ops:
+        ipv4_address: 10.20.3.31
+
+  backup01:
+    build:
+      context: ../../prototype/docker/ftp-target
+    container_name: mrf-id-backup01
+    hostname: backup01
+    networks:
+      mrf_id_ops:
+        ipv4_address: 10.20.3.32
+
+networks:
+  mrf_id_dmz:
+    name: docker_mrf_id_dmz
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.20.1.0/24
+
+  mrf_id_corp:
+    name: docker_mrf_id_corp
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.20.2.0/24
+
+  mrf_id_ops:
+    name: docker_mrf_id_ops
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.20.3.0/24

@@ -1,0 +1,34 @@
+# Episode explanation: ep_20261209T150930_q_learning_s95
+
+- **Strategy:** q_learning
+- **Scenario:** tiny_office
+- **Backend:** stochastic_fixture
+
+## Summary
+
+Episode ended after 6 steps (critical=1.00, service=1.00, reason=stop).
+Critical asset first reached at step 4.
+
+## Stopping
+
+stop (service=1.00 at stop)
+
+## Decision highlights
+
+- Step 1: service_scan(dmz) — Q margin=36.1793 runner_up=38.4113
+- Step 2: host_discovery(dmz) — Q margin=24.7577 runner_up=7.515
+- Step 3: pivot(jump01) — Q margin=36.6211 runner_up=1.2075
+- Step 4: host_discovery(internal) — Q margin=10.1418 runner_up=1.2
+- Step 5: service_scan(dmz) — Q margin=2.2766 runner_up=0.0
+- Step 6: stop — Q margin=0.3 runner_up=-0.3
+
+## Oracle divergence
+
+First divergence from validator oracle at step 2.
+Oracle expected: Pivot via jump01 to unlock internal.
+
+## Metrics
+
+- Regret vs oracle: **2** steps
+- Exploitation success: **True**
+- Oracle alignment score: **0.6667**

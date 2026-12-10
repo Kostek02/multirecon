@@ -1,0 +1,5897 @@
+{
+  "experiment_id": "exp05_constructs_sparse_observation",
+  "mean_trajectory_distance": {
+    "dqn": 0.3778,
+    "heuristic": 0.4696,
+    "human": 0.0,
+    "no_recon": 0.0,
+    "q_learning": 0.5888
+  },
+  "strategies": {
+    "dqn": [
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s1",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s10",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s2",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s3",
+        "fingerprint": "697ed74bd62bb1e0",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s4",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s5",
+        "fingerprint": "baf325bcee3889aa",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s6",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s7",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s8",
+        "fingerprint": "49b4566909054d4f",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145736_dqn_s9",
+        "fingerprint": "0aa65163a667cf07",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s11",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s12",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s13",
+        "fingerprint": "baf325bcee3889aa",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s14",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s15",
+        "fingerprint": "6554199a1c586fd9",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s16",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s17",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s18",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s19",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s20",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s21",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145737_dqn_s22",
+        "fingerprint": "5827e87f9be50218",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s23",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s24",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s25",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s26",
+        "fingerprint": "efde465e823ad372",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s27",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s28",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s29",
+        "fingerprint": "6554199a1c586fd9",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s30",
+        "fingerprint": "efde465e823ad372",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s31",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s32",
+        "fingerprint": "efde465e823ad372",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s33",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145738_dqn_s34",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s35",
+        "fingerprint": "6554199a1c586fd9",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s36",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s37",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s38",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s39",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s40",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s41",
+        "fingerprint": "efde465e823ad372",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s42",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s43",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s44",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145739_dqn_s45",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s46",
+        "fingerprint": "28632e8a51e9c203",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s47",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s48",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s49",
+        "fingerprint": "697ed74bd62bb1e0",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s50",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s51",
+        "fingerprint": "efde465e823ad372",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s52",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s53",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s54",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s55",
+        "fingerprint": "baf325bcee3889aa",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145740_dqn_s56",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s57",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s58",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s59",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s60",
+        "fingerprint": "49b4566909054d4f",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s61",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s62",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s63",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s64",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s65",
+        "fingerprint": "28632e8a51e9c203",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s66",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145741_dqn_s67",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s68",
+        "fingerprint": "82d41b9c9fd37d8e",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s69",
+        "fingerprint": "697ed74bd62bb1e0",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s70",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s71",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s72",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s73",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s74",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s75",
+        "fingerprint": "efde465e823ad372",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s76",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s77",
+        "fingerprint": "697ed74bd62bb1e0",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145742_dqn_s78",
+        "fingerprint": "baf325bcee3889aa",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s79",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s80",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s81",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s82",
+        "fingerprint": "57e67b90b0890b3e",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s83",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s84",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s85",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s86",
+        "fingerprint": "6554199a1c586fd9",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s87",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s88",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s89",
+        "fingerprint": "8a196f16f9c7cd19",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145743_dqn_s90",
+        "fingerprint": "6554199a1c586fd9",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s100",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s91",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s92",
+        "fingerprint": "28632e8a51e9c203",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s93",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s94",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s95",
+        "fingerprint": "d02f40697c2b8e86",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s96",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s97",
+        "fingerprint": "49b4566909054d4f",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s98",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145744_dqn_s99",
+        "fingerprint": "a6cae9b7f18593ac",
+        "length": 13
+      }
+    ],
+    "heuristic": [
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s1",
+        "fingerprint": "bc13d23fc9550247",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s2",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s3",
+        "fingerprint": "217107773e50d6d1",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s4",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s5",
+        "fingerprint": "ece288514a140556",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s6",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145718_heuristic_s7",
+        "fingerprint": "d28d1bf49a7e6429",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s10",
+        "fingerprint": "5db6a89f246de35e",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s11",
+        "fingerprint": "848207b6f513336c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s12",
+        "fingerprint": "621c55083a24446c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s13",
+        "fingerprint": "ece288514a140556",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s14",
+        "fingerprint": "f2d9da21488221b4",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s15",
+        "fingerprint": "987b4b760a8763dd",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s16",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s17",
+        "fingerprint": "06bc9980ef1cb768",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s8",
+        "fingerprint": "84cb2ec898e698a0",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145719_heuristic_s9",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s18",
+        "fingerprint": "b0ac5c509f944c37",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s19",
+        "fingerprint": "f31156a8779155b8",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s20",
+        "fingerprint": "81b6d252b625b97d",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s21",
+        "fingerprint": "a63611e8ed17e69a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s22",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s23",
+        "fingerprint": "d28d1bf49a7e6429",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s24",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s25",
+        "fingerprint": "bc13d23fc9550247",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s26",
+        "fingerprint": "86ccaa4f6e8e69d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s27",
+        "fingerprint": "ffa64d37350165ad",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s28",
+        "fingerprint": "06bc9980ef1cb768",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145720_heuristic_s29",
+        "fingerprint": "010eb0e8bcdbb50c",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s30",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s31",
+        "fingerprint": "649ad1e44d9a9a10",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s32",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s33",
+        "fingerprint": "e237fbd391f28233",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s34",
+        "fingerprint": "9a6815fb1a729a01",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s35",
+        "fingerprint": "83dbd962faaef731",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s36",
+        "fingerprint": "41e8f3d4f2a49d06",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s37",
+        "fingerprint": "9f0098cf458a4bd1",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s38",
+        "fingerprint": "9f0098cf458a4bd1",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s39",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s40",
+        "fingerprint": "86ccaa4f6e8e69d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s41",
+        "fingerprint": "32b9ed541b5f7aa6",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145721_heuristic_s42",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s43",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s44",
+        "fingerprint": "a63611e8ed17e69a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s45",
+        "fingerprint": "32b9ed541b5f7aa6",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s46",
+        "fingerprint": "7edfa3be460d5b87",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s47",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s48",
+        "fingerprint": "5db6a89f246de35e",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s49",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s50",
+        "fingerprint": "e237fbd391f28233",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s51",
+        "fingerprint": "86ccaa4f6e8e69d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s52",
+        "fingerprint": "e237fbd391f28233",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s53",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s54",
+        "fingerprint": "b64a187d509bee47",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145722_heuristic_s55",
+        "fingerprint": "b0ac5c509f944c37",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s56",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s57",
+        "fingerprint": "217107773e50d6d1",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s58",
+        "fingerprint": "b64a187d509bee47",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s59",
+        "fingerprint": "9f0098cf458a4bd1",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s60",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s61",
+        "fingerprint": "a63611e8ed17e69a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s62",
+        "fingerprint": "d28d1bf49a7e6429",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s63",
+        "fingerprint": "a63611e8ed17e69a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s64",
+        "fingerprint": "86ccaa4f6e8e69d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s65",
+        "fingerprint": "7edfa3be460d5b87",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145723_heuristic_s66",
+        "fingerprint": "86ccaa4f6e8e69d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s67",
+        "fingerprint": "bc13d23fc9550247",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s68",
+        "fingerprint": "9a6815fb1a729a01",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s69",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s70",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s71",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s72",
+        "fingerprint": "6374cf5b28852c94",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s73",
+        "fingerprint": "06bc9980ef1cb768",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s74",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s75",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s76",
+        "fingerprint": "86ccaa4f6e8e69d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s77",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s78",
+        "fingerprint": "a63611e8ed17e69a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145724_heuristic_s79",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s80",
+        "fingerprint": "bc13d23fc9550247",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s81",
+        "fingerprint": "621c55083a24446c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s82",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s83",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s84",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s85",
+        "fingerprint": "840df26229600de9",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s86",
+        "fingerprint": "e0471db2e59181f0",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s87",
+        "fingerprint": "5db6a89f246de35e",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s88",
+        "fingerprint": "621c55083a24446c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145725_heuristic_s89",
+        "fingerprint": "bc13d23fc9550247",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s100",
+        "fingerprint": "5db6a89f246de35e",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s90",
+        "fingerprint": "161d3ae09f8da4ae",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s91",
+        "fingerprint": "9f0098cf458a4bd1",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s92",
+        "fingerprint": "9b516440da4de799",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s93",
+        "fingerprint": "a63611e8ed17e69a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s94",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s95",
+        "fingerprint": "d28d1bf49a7e6429",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s96",
+        "fingerprint": "f31156a8779155b8",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s97",
+        "fingerprint": "b0ac5c509f944c37",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s98",
+        "fingerprint": "771b1f3207a568f9",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_heuristic_s99",
+        "fingerprint": "b8346325f11d201c",
+        "length": 11
+      }
+    ],
+    "human": [
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145744_human_s1",
+        "fingerprint": "b831137e56a5c31f",
+        "length": 4
+      }
+    ],
+    "no_recon": [
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s1",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s10",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s2",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s3",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s4",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s5",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s6",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s7",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s8",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145710_no_recon_s9",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s11",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s12",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s13",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s14",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s15",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s16",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s17",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s18",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s19",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s20",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s21",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s22",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145711_no_recon_s23",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s24",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s25",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s26",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s27",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s28",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s29",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s30",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s31",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s32",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s33",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s34",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145712_no_recon_s35",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s36",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s37",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s38",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s39",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s40",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s41",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s42",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s43",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s44",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s45",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s46",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s47",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s48",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145713_no_recon_s49",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s50",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s51",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s52",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s53",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s54",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s55",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s56",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s57",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s58",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s59",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145714_no_recon_s60",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s61",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s62",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s63",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s64",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s65",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s66",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s67",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s68",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s69",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s70",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s71",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145715_no_recon_s72",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s73",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s74",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s75",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s76",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s77",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s78",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s79",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s80",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s81",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145716_no_recon_s82",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s83",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s84",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s85",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s86",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s87",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s88",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s89",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s90",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s91",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s92",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s93",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s94",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145717_no_recon_s95",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145718_no_recon_s100",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145718_no_recon_s96",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145718_no_recon_s97",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145718_no_recon_s98",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      },
+      {
+        "action_sequence": [
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145718_no_recon_s99",
+        "fingerprint": "376e83eba462afa3",
+        "length": 1
+      }
+    ],
+    "q_learning": [
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_q_learning_s1",
+        "fingerprint": "cff5535ad0ae620a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145726_q_learning_s2",
+        "fingerprint": "a02db11923a77c4f",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s10",
+        "fingerprint": "bf868804cdf936df",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "subnet_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s11",
+        "fingerprint": "9299757edf533b78",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s12",
+        "fingerprint": "433730e5166c44f7",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s13",
+        "fingerprint": "e46af611563c7371",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s14",
+        "fingerprint": "894a14b5a69757e7",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s3",
+        "fingerprint": "ea8eb2329f16ac99",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s4",
+        "fingerprint": "4f87d3ba3a752b58",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s5",
+        "fingerprint": "e46af611563c7371",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s6",
+        "fingerprint": "a502a10b8500dd1a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s7",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "subnet_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s8",
+        "fingerprint": "107aa0a8a635e4b6",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145727_q_learning_s9",
+        "fingerprint": "765c428ec2f7a2a1",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s15",
+        "fingerprint": "7f9e4cea6dd00ae5",
+        "length": 8
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s16",
+        "fingerprint": "b831137e56a5c31f",
+        "length": 4
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s17",
+        "fingerprint": "206e16c3ecfde7c6",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s18",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s19",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s20",
+        "fingerprint": "90e09b478f4ca218",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s21",
+        "fingerprint": "bb19b55baa524b78",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s22",
+        "fingerprint": "1a63ae9ada85de33",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "subnet_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s23",
+        "fingerprint": "9299757edf533b78",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s24",
+        "fingerprint": "d8b213e523a60e6d",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s25",
+        "fingerprint": "3850a211f5cd40f6",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145728_q_learning_s26",
+        "fingerprint": "65d732080c613144",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "subnet_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s27",
+        "fingerprint": "9299757edf533b78",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s28",
+        "fingerprint": "a306b1d026b6fedb",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s29",
+        "fingerprint": "7f9e4cea6dd00ae5",
+        "length": 8
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s30",
+        "fingerprint": "2ba3ec82ddff960e",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s31",
+        "fingerprint": "d867a21f162c080f",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s32",
+        "fingerprint": "2ba3ec82ddff960e",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s33",
+        "fingerprint": "a6bc4be4425f5872",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s34",
+        "fingerprint": "a4b6e883997f3244",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s35",
+        "fingerprint": "0e9ae71811402472",
+        "length": 8
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s36",
+        "fingerprint": "d867a21f162c080f",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s37",
+        "fingerprint": "bf868804cdf936df",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145729_q_learning_s38",
+        "fingerprint": "bf868804cdf936df",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s39",
+        "fingerprint": "b831137e56a5c31f",
+        "length": 4
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s40",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s41",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s42",
+        "fingerprint": "4f87d3ba3a752b58",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s43",
+        "fingerprint": "50914ce055d990fd",
+        "length": 8
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s44",
+        "fingerprint": "bf868804cdf936df",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s45",
+        "fingerprint": "4f87d3ba3a752b58",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s46",
+        "fingerprint": "a91568303b5cf6e8",
+        "length": 8
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s47",
+        "fingerprint": "b831137e56a5c31f",
+        "length": 4
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s48",
+        "fingerprint": "bf868804cdf936df",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s49",
+        "fingerprint": "ea8eb2329f16ac99",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145730_q_learning_s50",
+        "fingerprint": "548a5a590d97aea7",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s51",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s52",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s53",
+        "fingerprint": "cff5535ad0ae620a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s54",
+        "fingerprint": "d867a21f162c080f",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s55",
+        "fingerprint": "9d2500414b37045a",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s56",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s57",
+        "fingerprint": "7252dd503decf01f",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s58",
+        "fingerprint": "433730e5166c44f7",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s59",
+        "fingerprint": "206e16c3ecfde7c6",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "subnet_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s60",
+        "fingerprint": "7b711c24224d1094",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "subnet_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145731_q_learning_s61",
+        "fingerprint": "29a6bc9bf608e6d8",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s62",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s63",
+        "fingerprint": "bf868804cdf936df",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s64",
+        "fingerprint": "ea1a7b47e0925672",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s65",
+        "fingerprint": "cc4f16bc961db8e2",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s66",
+        "fingerprint": "4f87d3ba3a752b58",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s67",
+        "fingerprint": "123961d23bd6e081",
+        "length": 12
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s68",
+        "fingerprint": "513ee1d493045bca",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s69",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s70",
+        "fingerprint": "4f87d3ba3a752b58",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145732_q_learning_s71",
+        "fingerprint": "f9293918c3e11fd0",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s72",
+        "fingerprint": "fd71b302ddc91764",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s73",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s74",
+        "fingerprint": "4f87d3ba3a752b58",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s75",
+        "fingerprint": "4f8851ba44c2731c",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s76",
+        "fingerprint": "0f86486c4f804753",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s77",
+        "fingerprint": "e914b148c9841acf",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s78",
+        "fingerprint": "e46af611563c7371",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s79",
+        "fingerprint": "b831137e56a5c31f",
+        "length": 4
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s80",
+        "fingerprint": "de173bbb2fcc8035",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s81",
+        "fingerprint": "d867a21f162c080f",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s82",
+        "fingerprint": "9fb9e45218550e30",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s83",
+        "fingerprint": "9a234d2fbc94768a",
+        "length": 13
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None"
+        ],
+        "episode_id": "ep_20261209T145733_q_learning_s84",
+        "fingerprint": "2c663957685ce201",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s85",
+        "fingerprint": "8054b67f2c65c64a",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s86",
+        "fingerprint": "433730e5166c44f7",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s87",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s88",
+        "fingerprint": "d867a21f162c080f",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s89",
+        "fingerprint": "3850a211f5cd40f6",
+        "length": 10
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s90",
+        "fingerprint": "de173bbb2fcc8035",
+        "length": 6
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s91",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s92",
+        "fingerprint": "773edb6dbe75072a",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s93",
+        "fingerprint": "618175cfa1b7af5e",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s94",
+        "fingerprint": "433730e5166c44f7",
+        "length": 14
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145734_q_learning_s95",
+        "fingerprint": "0d11b9cdecce9f34",
+        "length": 5
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145735_q_learning_s100",
+        "fingerprint": "548a5a590d97aea7",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145735_q_learning_s96",
+        "fingerprint": "c2b35fd53fb9b1c2",
+        "length": 11
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "subnet_discovery:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:dmz:None",
+          "host_discovery:dmz:None",
+          "subnet_discovery:internal:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None",
+          "host_discovery:dmz:None"
+        ],
+        "episode_id": "ep_20261209T145735_q_learning_s97",
+        "fingerprint": "107aa0a8a635e4b6",
+        "length": 9
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "service_scan:dmz:None",
+          "host_discovery:internal:None",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145735_q_learning_s98",
+        "fingerprint": "7252dd503decf01f",
+        "length": 7
+      },
+      {
+        "action_sequence": [
+          "service_scan:dmz:None",
+          "pivot:None:jump01",
+          "service_scan:internal:None",
+          "stop:None:None"
+        ],
+        "episode_id": "ep_20261209T145735_q_learning_s99",
+        "fingerprint": "b831137e56a5c31f",
+        "length": 4
+      }
+    ]
+  }
+}

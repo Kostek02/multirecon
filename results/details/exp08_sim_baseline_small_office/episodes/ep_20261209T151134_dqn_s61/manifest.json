@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/small_office_dqn_obs_v3.json",
+    "checkpoint_sha256": "6357eaf4319f6ba437a9faa09bc184e2f23bb813bee1fbf54f59e155143c11f6",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v3",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "training",
+  "benchmark_version": "1.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/small_office_dqn_obs_v3.json",
+  "checkpoint_sha256": "6357eaf4319f6ba437a9faa09bc184e2f23bb813bee1fbf54f59e155143c11f6",
+  "duration_ms": 63,
+  "episode_id": "ep_20261209T151134_dqn_s61",
+  "experiment_id": "exp08_sim_baseline_small_office",
+  "finished_at": "2026-12-09T15:11:34.951087Z",
+  "observation_encoder": "obs_v3",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "small_office",
+  "scenario_path": "scenarios/small_office/scenario.yaml",
+  "scenario_sha256": "b5e94535f3bec1fb6e680e3a2143449093766d9de6a8c2f99e56d8e4ca1e9164",
+  "schema_version": "2.0",
+  "seed": 61,
+  "started_at": "2026-12-09T15:11:34.887861Z",
+  "status": "finished",
+  "strategy": "dqn"
+}

@@ -1,0 +1,127 @@
+{
+  "scenario_id": "information_dependency_v2",
+  "scenario_sha256": "37b05e2729d8bf85496cbfc2cddd0ee587cfb08de281dfcef4990c62631df25d",
+  "package_version": "2.0.0",
+  "captures": [
+    {
+      "file": "information_dependency_v2_corp_host_discovery.xml",
+      "subnet": "corp",
+      "action_type": "host_discovery",
+      "scan_range": "10.30.2.21-24",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "eaee0be591630fe7adc31da859c54053221946efaa2387586c09cf9de62617f3",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_corp_service_scan.xml",
+      "subnet": "corp",
+      "action_type": "service_scan",
+      "scan_range": "10.30.2.21-24",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "f1ce70ee3356615a34021d097a2b2b5f9f0093c39649be98d3c2d6b3041391a4",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_corp_subnet_discovery.xml",
+      "subnet": "corp",
+      "action_type": "subnet_discovery",
+      "scan_range": "10.30.2.21-24",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "4e8e47ba7cc9c54955b6f0dcdc4228e4abbbcba5c39513347be221eb37c8c803",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_dmz_host_discovery.xml",
+      "subnet": "dmz",
+      "action_type": "host_discovery",
+      "scan_range": "10.30.1.11-14",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "9b51f20fd28256c9dff1e9afb4aa759a813637c3ac392d33609bbade49f57eb8",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_dmz_service_scan.xml",
+      "subnet": "dmz",
+      "action_type": "service_scan",
+      "scan_range": "10.30.1.11-14",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "98c534832d8301737359d43ddb899afd80f44b6ffa53687eb75b2bb1d4dc8bc6",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_dmz_subnet_discovery.xml",
+      "subnet": "dmz",
+      "action_type": "subnet_discovery",
+      "scan_range": "10.30.1.11-14",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "1d05356791889be8f277279d3b5046300bc1d066866a7f6e1f86008a1da00456",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_ops_host_discovery.xml",
+      "subnet": "ops",
+      "action_type": "host_discovery",
+      "scan_range": "10.30.3.31-34",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "3d46da2c3e54c244f04d8ec35491da4142c271bf9a73885c4f0d7b062f0f8961",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_ops_service_scan.xml",
+      "subnet": "ops",
+      "action_type": "service_scan",
+      "scan_range": "10.30.3.31-34",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "026b2eaf8ffb950eed29c22de63fd2e7d9a859c60c12538174b15363d2707775",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_ops_subnet_discovery.xml",
+      "subnet": "ops",
+      "action_type": "subnet_discovery",
+      "scan_range": "10.30.3.31-34",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "5a502120e3c9a488e9a7943dcc970336c3ed66519bb41f6866fd00ed43f75619",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_secure_host_discovery.xml",
+      "subnet": "secure",
+      "action_type": "host_discovery",
+      "scan_range": "10.30.4.41-44",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "16dc1d0fe343906c37537eda4dbb9daa5090564f7f3c8d768f8f7f4599a8d477",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_secure_service_scan.xml",
+      "subnet": "secure",
+      "action_type": "service_scan",
+      "scan_range": "10.30.4.41-44",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "2753cb6ac32e60a9eb27000043a22af95962c0a5c276dacae71b549080d5805c",
+      "host_count": 4
+    },
+    {
+      "file": "information_dependency_v2_secure_subnet_discovery.xml",
+      "subnet": "secure",
+      "action_type": "subnet_discovery",
+      "scan_range": "10.30.4.41-44",
+      "captured_at": "2026-12-09",
+      "nmap_version": "7.99 ( https://nmap.org )",
+      "sha256": "6a67a960543b55d9427279405910c706d357fc569d48a4c1588f5d6ad154b080",
+      "host_count": 4
+    }
+  ]
+}

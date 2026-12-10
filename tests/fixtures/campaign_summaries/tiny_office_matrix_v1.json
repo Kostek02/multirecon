@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.2",
+  "episode_count": 4,
+  "strategies": {
+    "no_recon": {
+      "run_count": 1,
+      "coverage": {"critical_mean": 0.0},
+      "cost": {"step_count_mean": 1.0},
+      "stopping": {"steps_after_critical_mean": 0.0}
+    },
+    "heuristic": {
+      "run_count": 1,
+      "coverage": {"critical_mean": 1.0},
+      "cost": {"step_count_mean": 5.0},
+      "stopping": {"steps_after_critical_mean": 1.0}
+    },
+    "human": {
+      "run_count": 1,
+      "coverage": {"critical_mean": 1.0},
+      "cost": {"step_count_mean": 4.0},
+      "stopping": {"steps_after_critical_mean": 1.0}
+    },
+    "q_learning": {
+      "run_count": 1,
+      "coverage": {"critical_mean": 1.0},
+      "cost": {"step_count_mean": 4.0},
+      "stopping": {"steps_after_critical_mean": 1.0}
+    }
+  }
+}

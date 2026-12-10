@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/sparse_observation_v1__dqn__obs_v2.json",
+    "checkpoint_sha256": "66d01701399f5692a3bf2a38502fa3a03c58dc6aa3eb71dc52b9d18e1fdbd2b9",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "2.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/lec/sparse_observation_v1__dqn__obs_v2.json",
+  "checkpoint_sha256": "66d01701399f5692a3bf2a38502fa3a03c58dc6aa3eb71dc52b9d18e1fdbd2b9",
+  "duration_ms": 67,
+  "episode_id": "ep_20261209T145740_dqn_s52",
+  "experiment_id": "exp05_constructs_sparse_observation",
+  "finished_at": "2026-12-09T14:57:40.658031Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "sparse_observation_v1",
+  "scenario_path": "scenarios/sparse_observation_v1/scenario.yaml",
+  "scenario_sha256": "cc3cd48d26b9ab87e2f6d7105c5f52aff6a6b688ad307c988f0c7fe81d71ae9c",
+  "schema_version": "2.0",
+  "seed": 52,
+  "started_at": "2026-12-09T14:57:40.590621Z",
+  "status": "finished",
+  "strategy": "dqn"
+}

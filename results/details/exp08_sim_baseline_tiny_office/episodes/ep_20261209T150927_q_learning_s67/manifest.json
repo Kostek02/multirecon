@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/tiny_office_qlearning_obs_v3.json",
+    "checkpoint_sha256": "87e909569c0c7b44ee07a5fd979a473eb4bf0120690b4651b43c9a3ed75473be",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v3",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "1.1.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/tiny_office_qlearning_obs_v3.json",
+  "checkpoint_sha256": "87e909569c0c7b44ee07a5fd979a473eb4bf0120690b4651b43c9a3ed75473be",
+  "duration_ms": 64,
+  "episode_id": "ep_20261209T150927_q_learning_s67",
+  "experiment_id": "exp08_sim_baseline_tiny_office",
+  "finished_at": "2026-12-09T15:09:27.574300Z",
+  "observation_encoder": "obs_v3",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "tiny_office",
+  "scenario_path": "scenarios/tiny_office/scenario.yaml",
+  "scenario_sha256": "b5b3e653a035219f80eef2ef49b4da5aba636133968aaa16bdbd79a40189ef99",
+  "schema_version": "2.0",
+  "seed": 67,
+  "started_at": "2026-12-09T15:09:27.510229Z",
+  "status": "finished",
+  "strategy": "q_learning"
+}

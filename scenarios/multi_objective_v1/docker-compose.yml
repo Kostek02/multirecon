@@ -1,0 +1,41 @@
+
+services:
+  web01:
+    build: {context: ../../prototype/docker/http-target}
+    container_name: mrf-web01
+    networks: {mrf_dmz: {ipv4_address: 10.50.1.11}}
+  jump01:
+    build: {context: ../../prototype/docker/ssh-target}
+    container_name: mrf-jump01
+    networks:
+      mrf_dmz: {ipv4_address: 10.50.1.12}
+      mrf_path_a: {ipv4_address: 10.50.2.12}
+  jump02:
+    build: {context: ../../prototype/docker/ssh-target}
+    container_name: mrf-jump02
+    networks:
+      mrf_dmz: {ipv4_address: 10.50.1.13}
+      mrf_path_b: {ipv4_address: 10.50.3.13}
+  db_a:
+    build: {context: ../../prototype/docker/mysql-target}
+    container_name: mrf-db-a
+    networks: {mrf_path_a: {ipv4_address: 10.50.2.20}}
+  db_b:
+    build: {context: ../../prototype/docker/mysql-target}
+    container_name: mrf-db-b
+    networks: {mrf_path_b: {ipv4_address: 10.50.3.20}}
+networks:
+  mrf_dmz:
+    name: docker_mrf_mobj_dmz
+    driver: bridge
+    ipam: {config: [{subnet: 10.50.1.0/24}]}
+  mrf_path_a:
+    name: docker_mrf_mobj_path_a
+    driver: bridge
+    internal: true
+    ipam: {config: [{subnet: 10.50.2.0/24}]}
+  mrf_path_b:
+    name: docker_mrf_mobj_path_b
+    driver: bridge
+    internal: true
+    ipam: {config: [{subnet: 10.50.3.0/24}]}

@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/apex_enterprise_v1__q_learning__obs_v2.json",
+    "checkpoint_sha256": "6f6d54e95e10d85ffbb46cff97540aabdec859f0332cdd0e31cd370d52b16f05",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "evaluation",
+  "benchmark_version": "2.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/lec/apex_enterprise_v1__q_learning__obs_v2.json",
+  "checkpoint_sha256": "6f6d54e95e10d85ffbb46cff97540aabdec859f0332cdd0e31cd370d52b16f05",
+  "duration_ms": 103,
+  "episode_id": "ep_20261209T151411_q_learning_s78",
+  "experiment_id": "exp07_enterprise_scale",
+  "finished_at": "2026-12-09T15:14:11.222792Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "apex_enterprise_v1",
+  "scenario_path": "scenarios/apex_enterprise_v1/scenario.yaml",
+  "scenario_sha256": "8408e4620260dfe8ed593546c6b73b393b32adc9e4bac57e8d983f7b5b3f92e1",
+  "schema_version": "2.0",
+  "seed": 78,
+  "started_at": "2026-12-09T15:14:11.119612Z",
+  "status": "finished",
+  "strategy": "q_learning"
+}

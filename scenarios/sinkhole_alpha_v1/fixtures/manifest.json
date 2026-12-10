@@ -1,0 +1,52 @@
+{
+  "captures": [
+    {
+      "file": "alpha_dmz_host_discovery.xml",
+      "host_count": 8,
+      "sha256": "00eb288da13ff930e439ddf8b20fc5d43e05c4864a23e08a54f202c75f7dff8b"
+    },
+    {
+      "file": "alpha_dmz_service_scan.xml",
+      "host_count": 8,
+      "sha256": "32f1a87de384fca00611441466446da13bac667b052a0f6f53d21fc2d2f58529"
+    },
+    {
+      "file": "alpha_dmz_subnet_discovery.xml",
+      "host_count": 8,
+      "sha256": "00eb288da13ff930e439ddf8b20fc5d43e05c4864a23e08a54f202c75f7dff8b"
+    },
+    {
+      "file": "alpha_lateral_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "72b01db68107a44a29ffb00f25858a6262e90df282a9ddfd1534fd389b0bde20"
+    },
+    {
+      "file": "alpha_lateral_service_scan.xml",
+      "host_count": 1,
+      "sha256": "5889a417159930a9d6eae0cab051a3c29041be1c8bcc3aaa4a5030fa6f791096"
+    },
+    {
+      "file": "alpha_lateral_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "72b01db68107a44a29ffb00f25858a6262e90df282a9ddfd1534fd389b0bde20"
+    },
+    {
+      "file": "alpha_pit_host_discovery.xml",
+      "host_count": 8,
+      "sha256": "bc6bc7390afb50c2f26c16835adc6aea6bb013001f6dbcaa615121754db45b0d"
+    },
+    {
+      "file": "alpha_pit_service_scan.xml",
+      "host_count": 8,
+      "sha256": "47140e553d5e8dface6638715e3fa819d6a54bd5a119dc059defd2b3531cce92"
+    },
+    {
+      "file": "alpha_pit_subnet_discovery.xml",
+      "host_count": 8,
+      "sha256": "bc6bc7390afb50c2f26c16835adc6aea6bb013001f6dbcaa615121754db45b0d"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "sinkhole_alpha_v1",
+  "scenario_sha256": "b6632df9eecca87084b75aee363f97b519389dce739def055d40c81b5231ddbd"
+}

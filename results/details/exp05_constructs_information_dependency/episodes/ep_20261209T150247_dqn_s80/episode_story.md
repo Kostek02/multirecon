@@ -1,0 +1,57 @@
+# Episode story — ep_20261209T150247_dqn_s80
+
+**Strategy:** dqn | **Scenario:** information_dependency_v2 | **Seed:** 80
+
+> Single-page episode narrative. Source of truth: `events.jsonl`. Drill-down: `heuristic_reasoning.md`, `q_learning_postmortem.md`.
+
+## Episode summary
+
+- Critical coverage: **1.0** | Service: **1.0** | Steps: **9**
+- Regret vs oracle: **3** steps
+- Oracle alignment: **0.6667**
+- Exploitation success: **True** | Facts/action: **3.8889**
+- Termination: **stop** (voluntary stop)
+
+## Timeline
+
+| Step | Action | Δfacts | Critical | Reward | Note |
+| ---: | ------ | -----: | -------- | -----: | ---- |
+| 1 | `service_scan(dmz)` | 7 | 0.0 | 57.0 | — |
+| 2 | `service_scan(corp)` | 5 | 0.0 | 42.0 | — |
+| 3 | `service_scan(dmz)` | 2 | 0.0 | 12.0 | — |
+| 4 | `host_discovery(corp)` | 1 | 0.0 | 9.0 | — |
+| 5 | `service_scan(ops)` | 8 | 0.0 | 57.0 | — |
+| 6 | `pivot(bastion01)` | 1 | 0.0 | 33.0 | — |
+| 7 | `service_scan(corp)` | 3 | 0.0 | 17.0 | — |
+| 8 | `service_scan(secure)` | 8 | 1.0 | 57.0 | — |
+| 9 | `stop` | 0 | 1.0 | 0.0 | — |
+
+## Knowledge growth
+
+Total new facts discovered: **35**
+First critical asset at step: **8**
+First pivot at step: **6**
+
+## Stopping rationale
+
+voluntary stop | Steps after critical: 1
+
+## Action justification
+
+Baseline strategy — minimal reconnaissance.
+
+## Oracle comparison
+
+Regret vs validator oracle: **3** extra steps.
+See [episode_explanation.md](episode_explanation.md) for divergence detail.
+
+## Redundancy
+
+Redundancy rate: **0.0**
+
+## Related artefacts
+
+- [decision_timeline.md](decision_timeline.md) — per-step rationale
+- [episode_explanation.md](episode_explanation.md) — causal synthesis
+- [narrative.md](narrative.md) — ASCII step dump
+- [metrics.json](metrics.json) — recomputed metrics (authoritative aggregates)

@@ -1,0 +1,149 @@
+# Episode narrative: ep_20261209T144412_q_learning_s35
+
+- **Strategy:** q_learning
+- **Scenario:** tiny_office
+- **Seed:** 35
+- **Backend:** stochastic_fixture
+
+## Step trace
+
+| Step | Action | Facts | Critical | Rule / policy | Notes |
+| ---- | ------ | ----- | -------- | ------------- | ----- |
+| 1 | service_scan(dmz) | 4 | 0.00 | Q margin=10.1056 | — |
+| 2 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 3 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 4 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 5 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 6 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 7 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 8 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 9 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 10 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 11 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 12 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 13 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 14 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 15 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 16 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 17 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 18 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.0 | redundant, unseen_state |
+| 19 | pivot(jump01) | 1 | 0.00 | Q margin=8.8849 | — |
+| 20 | host_discovery(internal) | 2 | 1.00 | Q margin=2.0 | — |
+| 21 | stop | 0 | 1.00 | Q margin=2.9507 | — |
+
+## ASCII summary
+
+```
+Episode: ep_20261209T144412_q_learning_s35  strategy=q_learning  seed=35  backend=stochastic_fixture
+Scenario: tiny_office  sha256=b5b3e653a035…
+
+Step  Action                     ΔKnow  Hosts    Svc   Crit   Reward  Budget
+----------------------------------------------------------------------------------
+   1  service_scan(dmz)         +2h,+2s   0.50   0.50   0.00     27.0      47
+      valid_actions=4
+      step_outcome: Δcrit=0.00 facts=4
+      q_learning: Q=85.9847 margin=10.1056
+      scan_duration_ms=0
+   2  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      46
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   3  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      45
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   4  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      44
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   5  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      43
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   6  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      42
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   7  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      41
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   8  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      40
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+   9  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      39
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  10  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      38
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  11  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      37
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  12  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      36
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  13  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      35
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  14  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      34
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  15  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      33
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  16  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      32
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  17  host_discovery(dmz)            —   0.50   0.50   0.00     -3.0      31
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  18  host_discovery(dmz)            —   0.50   0.50   0.00     14.0      30
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=0
+      q_learning: Q=0.0 margin=0.0
+      scan_duration_ms=0
+  19  pivot(jump01)              +1net   0.50   0.50   0.00     33.0      28
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=1
+      q_learning: Q=46.3 margin=8.8849
+  20  host_discovery(internal)  +1h,+1s   0.75   0.75   1.00     14.0      27 *crit*
+      valid_actions=7
+      step_outcome: Δcrit=1.00 facts=2
+      q_learning: Q=14.0 margin=2.0
+      scan_duration_ms=0
+  21  stop                           —   0.75   0.75   1.00      0.0      27
+      valid_actions=7
+      step_outcome: Δcrit=0.00 facts=0
+      stopping: crit=1.00 steps_after_critical=1
+      q_learning: Q=0.0 margin=2.9507
+
+Finished: 21 steps, critical=1.00, service=0.75, reason=stop
+Critical discovered at step 20
+```

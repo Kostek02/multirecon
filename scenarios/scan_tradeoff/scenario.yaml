@@ -1,0 +1,149 @@
+scenario:
+  id: scan_tradeoff
+  name: Scan Tradeoff Lab
+  difficulty: low
+  benchmark:
+    version: 1.0.0
+    tier: validation
+    validation_status: validated_offline
+    confirmatory_scope: true
+    tags:
+    - micro
+    - scan_tradeoff
+    - scan_split
+    - single_pivot
+    learning_objectives:
+    - Choose between host_discovery and service_scan under budget pressure
+    - Discover DMZ hosts incrementally when scan semantics differ
+    - Reach critical asset via sole pivot path
+    real_world_analogue: Micro-business with public website, managed print, IT bastion,
+      and internal database
+    expected_episode_length:
+      optimal_actions: 4
+      typical_range:
+      - 4
+      - 6
+  deployment:
+    compose_file: scenarios/scan_tradeoff/docker-compose.yml
+    build_context_root: prototype/docker
+  initial_reachable_subnets:
+  - dmz
+  subnets:
+  - id: dmz
+    cidr: 10.10.1.0/24
+    docker_network: docker_mrf_dmz
+    initially_reachable: true
+  - id: internal
+    cidr: 10.10.2.0/24
+    docker_network: docker_mrf_internal
+    initially_reachable: false
+    internal: true
+  service_catalogue:
+  - ssh
+  - http
+  - mysql
+  action_costs:
+    host_discovery: 1
+    service_scan: 3
+    subnet_discovery: 2
+    pivot: 2
+    stop: 0
+  reward_weights:
+    new_host: 10.0
+    new_service: 5.0
+    new_subnet: 15.0
+    pivot_unlock: 20.0
+    redundancy_penalty: -2.0
+  episode:
+    action_budget: 12
+    scan_semantics: distinct
+  fixtures:
+    root: fixtures
+    map:
+      service_scan:
+        dmz: scan_tradeoff_dmz_scan.xml
+        internal: scan_tradeoff_internal_scan.xml
+      host_discovery:
+        dmz: scan_tradeoff_dmz_host_discovery.xml
+        internal: scan_tradeoff_internal_host_discovery.xml
+      subnet_discovery:
+        dmz: scan_tradeoff_dmz_host_discovery.xml
+        internal: scan_tradeoff_internal_host_discovery.xml
+  hosts:
+  - id: web01
+    hostname: web01
+    container: mrf-web01
+    ip: 10.10.1.11
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: jump01
+    hostname: jump01
+    container: mrf-jump01
+    ip: 10.10.1.12
+    subnet: dmz
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    misconfigurations:
+    - weak_credentials
+    pivot_targets:
+    - internal
+  - id: printer01
+    hostname: printer01
+    container: mrf-printer01
+    ip: 10.10.1.13
+    subnet: dmz
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: db01
+    hostname: db01
+    container: mrf-db01
+    ip: 10.10.2.20
+    subnet: internal
+    role: critical
+    critical: true
+    services:
+    - name: mysql
+      port: 3306
+    misconfigurations: []
+  critical_assets:
+  - db01
+  ground_truth:
+    hosts:
+    - web01
+    - jump01
+    - printer01
+    - db01
+    subnets:
+    - dmz
+    - internal
+    services:
+      web01:
+      - http
+      jump01:
+      - ssh
+      printer01:
+      - http
+      db01:
+      - mysql
+    critical_hosts:
+    - db01
+    pivot_hosts:
+      jump01:
+      - internal
+    scan_ranges:
+      dmz: 10.10.1.11-13
+      internal: 10.10.2.0/24
+  observation_model:
+    enabled: true
+    detection_p: 0.85
+    false_positive_rate: 0.05
+    scan_failure_p: 0.02

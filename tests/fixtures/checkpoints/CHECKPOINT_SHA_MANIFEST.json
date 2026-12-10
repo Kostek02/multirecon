@@ -1,0 +1,209 @@
+{
+  "scenario": "information_dependency_v2",
+  "rows": [
+    {
+      "learner": "q_learning",
+      "seed": 42,
+      "primary": true,
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_qlearning.json",
+      "sha256": "a21237cb133a07217aed8733e46cda194e9c83fa40ad3d7364efc0520bfd9216",
+      "episodes": 800,
+      "wall_s": 32.63,
+      "training_config": "experiments/training/information_dependency_v2_qlearning.yaml",
+      "training_config_sha256": "03a56a0eefee2c482e819ba4236b04de862d751c604461a6b00f516e5724a4bc"
+    },
+    {
+      "learner": "q_learning",
+      "seed": 43,
+      "primary": false,
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_qlearning_seed43.json",
+      "sha256": "b62b51323b4e8fcacbfa6992d2fae48f86e01b8ed7095a1881ada166b4f244ca",
+      "episodes": 800,
+      "wall_s": 36.35,
+      "training_config": "experiments/training/information_dependency_v2_qlearning.yaml",
+      "training_config_sha256": "03a56a0eefee2c482e819ba4236b04de862d751c604461a6b00f516e5724a4bc"
+    },
+    {
+      "learner": "q_learning",
+      "seed": 44,
+      "primary": false,
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_qlearning_seed44.json",
+      "sha256": "80fc9f62a47dcd1248cd11d3b590c222c32c233a5bb37a13abec0401533d5dcb",
+      "episodes": 800,
+      "wall_s": 40.04,
+      "training_config": "experiments/training/information_dependency_v2_qlearning.yaml",
+      "training_config_sha256": "03a56a0eefee2c482e819ba4236b04de862d751c604461a6b00f516e5724a4bc"
+    },
+    {
+      "learner": "dqn",
+      "seed": 42,
+      "primary": true,
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_dqn.json",
+      "sha256": "31768ce5853d52a347899e7530b4604b024037580a3ed80a4a025e0cfb46abc8",
+      "episodes": 800,
+      "wall_s": 183.92,
+      "training_config": "experiments/training/information_dependency_v2_dqn.yaml",
+      "training_config_sha256": "57fb6a4e6e602d0d715d9742bcd0aad6f2643e0105f3b0f318c788b20ac44108",
+      "weights": "tests/fixtures/checkpoints/information_dependency_v2_dqn.pt",
+      "weights_sha256": "3a2b59dc360d20cf479e60bcb43d27a97400a2e3edbdee9363d3b3de9ab6168c"
+    },
+    {
+      "learner": "dqn",
+      "seed": 43,
+      "primary": false,
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_dqn_seed43.json",
+      "sha256": "9099ee5a46785a50a0b2c4a2e40193c331700510e7405ceceb9c9fa2822ca214",
+      "episodes": 800,
+      "wall_s": 177.21,
+      "training_config": "experiments/training/information_dependency_v2_dqn.yaml",
+      "training_config_sha256": "57fb6a4e6e602d0d715d9742bcd0aad6f2643e0105f3b0f318c788b20ac44108",
+      "weights": "tests/fixtures/checkpoints/information_dependency_v2_dqn_seed43.pt",
+      "weights_sha256": "8a0de504027ef7206dafacfa3ddbc94b4491c64c4fc4bdf6aa9dcda7300b1784"
+    },
+    {
+      "learner": "dqn",
+      "seed": 44,
+      "primary": false,
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_dqn_seed44.json",
+      "sha256": "ce7fe187235d4d3218e3cea5d91abed0b276cb52662f62d141fd3feea45409a9",
+      "episodes": 800,
+      "wall_s": 157.7,
+      "training_config": "experiments/training/information_dependency_v2_dqn.yaml",
+      "training_config_sha256": "57fb6a4e6e602d0d715d9742bcd0aad6f2643e0105f3b0f318c788b20ac44108",
+      "weights": "tests/fixtures/checkpoints/information_dependency_v2_dqn_seed44.pt",
+      "weights_sha256": "2635d9abb3620dee44dc1f14098112ce5881a3addf2be5e8975e027e39f82055"
+    }
+  ],
+  "freeze_primary_checkpoints": [
+    {
+      "checkpoint": "tests/fixtures/checkpoints/tiny_office_qlearning.json",
+      "sha256": "172ab2e27a7f206659107e4a90a1e07d8d4a7ed6762bea12815e3c019640343d",
+      "bytes": 3578
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/budget_pressure_v1__q_learning__obs_v2.json",
+      "sha256": "007d952e5365272afffa9b986d52efb036784a1d81a9580f7122de7d38bc084c",
+      "bytes": 117454
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/budget_pressure_v1__dqn__obs_v2.json",
+      "sha256": "7d68fbda7fb9835fbd961f98b2f7fefb9c36e5576955d038820c7a6d31befb67",
+      "bytes": 1177,
+      "weights": "tests/fixtures/checkpoints/lec/budget_pressure_v1__dqn__obs_v2.pt",
+      "weights_sha256": "5dde8bfca6db53371a99aa3f657d6bdb3a49137a3880185ab7f865f836686a1b"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/false_positives_v1__q_learning__obs_v2.json",
+      "sha256": "428670d1b3119663b08159e2350425f7376c160847135c63b6836e60170eba2b",
+      "bytes": 366641
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/false_positives_v1__dqn__obs_v2.json",
+      "sha256": "862bd858ed8b7cc3dd3a24089567e7e46fc62dd5add9bceac2c3400cf7e3a81e",
+      "bytes": 1177,
+      "weights": "tests/fixtures/checkpoints/lec/false_positives_v1__dqn__obs_v2.pt",
+      "weights_sha256": "6883b752db4d55a658ed026033b8aa00cdc95f5b24791e31f89981d7b15acc80"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/sparse_observation_v1__q_learning__obs_v2.json",
+      "sha256": "95d06aac2138d304899f32ecbda68c41ec8c613a3583b6cb85fd783d060c4f54",
+      "bytes": 282690
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/sparse_observation_v1__dqn__obs_v2.json",
+      "sha256": "66d01701399f5692a3bf2a38502fa3a03c58dc6aa3eb71dc52b9d18e1fdbd2b9",
+      "bytes": 1186,
+      "weights": "tests/fixtures/checkpoints/lec/sparse_observation_v1__dqn__obs_v2.pt",
+      "weights_sha256": "c695a0f9b1ed7c78726f4cbc1bd47315a9c06d6846d10da883a8ddffc58bc518"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/stopping_voi__q_learning__obs_v2.json",
+      "sha256": "ae80db65af213e54f9f16c4d138bee30fa18b862d7a1f9fee634bda73afe4367",
+      "bytes": 221811
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/stopping_voi__dqn__obs_v2.json",
+      "sha256": "3945e8e593f89bae7744e20ee5ec07d761f052d45b9f303a37fbbf89594ec0e5",
+      "bytes": 1159,
+      "weights": "tests/fixtures/checkpoints/lec/stopping_voi__dqn__obs_v2.pt",
+      "weights_sha256": "35c274f3e6df79c24f807da1d3e847699403c0dc8c976b579cd7ce56c1198ccd"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_qlearning.json",
+      "sha256": "a21237cb133a07217aed8733e46cda194e9c83fa40ad3d7364efc0520bfd9216",
+      "bytes": 3679556
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/information_dependency_v2_dqn.json",
+      "sha256": "31768ce5853d52a347899e7530b4604b024037580a3ed80a4a025e0cfb46abc8",
+      "bytes": 1076,
+      "weights": "tests/fixtures/checkpoints/information_dependency_v2_dqn.pt",
+      "weights_sha256": "3a2b59dc360d20cf479e60bcb43d27a97400a2e3edbdee9363d3b3de9ab6168c"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/deep_chain_v1__q_learning__obs_v1.json",
+      "sha256": "0b94002f0c724ce5f4c7aee94e8373d061df98a1d0056f0779dcbc2bb8df51a3",
+      "bytes": 80503
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/deep_chain_v1__dqn__obs_v1.json",
+      "sha256": "044c81ba24d38c676ec9f8d28cbfee3498d426e0e177557169e4c2997f97d6b7",
+      "bytes": 1161,
+      "weights": "tests/fixtures/checkpoints/lec/deep_chain_v1__dqn__obs_v1.pt",
+      "weights_sha256": "21c44ba8a9132dd0dc4b10c4752763eccf46c1cf763b2434a281bf40cd612567"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/deep_chain_v1__q_learning__obs_v2.json",
+      "sha256": "edf9200ba9d818d15f87bf1b23ca34934ed8e9719c9e932e659556f1f89697d0",
+      "bytes": 2724480
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/deep_chain_v1__dqn__obs_v2.json",
+      "sha256": "7d6ef97cc199ebda071e09e01e50fd3999d07b9da36b91aee47bdb698399365b",
+      "bytes": 1163,
+      "weights": "tests/fixtures/checkpoints/lec/deep_chain_v1__dqn__obs_v2.pt",
+      "weights_sha256": "bb09ad6a72c87f9069c2e2229f3850feb77a78057a1534d5bb7023b5df06a115"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/tiny_office_qlearning_obs_v3.json",
+      "sha256": "87e909569c0c7b44ee07a5fd979a473eb4bf0120690b4651b43c9a3ed75473be",
+      "bytes": 2768786
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/tiny_office_dqn_obs_v3.json",
+      "sha256": "fe410a6952c491b789ec81135dd66d65b21c21394711c3ab131b2e002f917fba",
+      "bytes": 1151,
+      "weights": "tests/fixtures/checkpoints/tiny_office_dqn_obs_v3.pt",
+      "weights_sha256": "5b60f05f32bd2661b276ff7a24a45493ca07926feac2b0da269e4ed57e5eb4d0"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/small_office_qlearning_obs_v3.json",
+      "sha256": "2bab29f4a844f91878ffc8e74231e9a617f6f99a2d53a4075b25fb164f6ef3f5",
+      "bytes": 8146983
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/small_office_dqn_obs_v3.json",
+      "sha256": "6357eaf4319f6ba437a9faa09bc184e2f23bb813bee1fbf54f59e155143c11f6",
+      "bytes": 1154,
+      "weights": "tests/fixtures/checkpoints/small_office_dqn_obs_v3.pt",
+      "weights_sha256": "91a774b77472249efcbf1dda482951a04395a899084f94b549f22294a49348dd"
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/apex_enterprise_v1__q_learning__obs_v2.json",
+      "sha256": "6f6d54e95e10d85ffbb46cff97540aabdec859f0332cdd0e31cd370d52b16f05",
+      "bytes": 8001035
+    },
+    {
+      "checkpoint": "tests/fixtures/checkpoints/lec/apex_enterprise_v1__dqn__obs_v2.json",
+      "sha256": "8e940cb7fcc00b09eb243f1bd2f9a4a32c68618e5ec6c8884f6357bb16750989",
+      "bytes": 1178,
+      "weights": "tests/fixtures/checkpoints/lec/apex_enterprise_v1__dqn__obs_v2.pt",
+      "weights_sha256": "76d801147ec40c94f744f292a07662fa2a47966e010a928f03c41768abaef8c5"
+    }
+  ],
+  "notes": [
+    "IDRF v2 trained offline_fixture 800 eps \u00d7 seeds 42/43/44; primary=42",
+    "Other freeze ckpts pre-existed (lec/ + Path A obs_v3); SHA recorded, not retrained",
+    "Campaigns remain training.policy: never"
+  ]
+}

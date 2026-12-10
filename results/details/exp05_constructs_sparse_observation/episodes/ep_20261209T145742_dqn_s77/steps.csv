@@ -1,0 +1,12 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,1,service_scan,dmz,,0.0,0.5,0.5,0.5,27.0,13,2,2,0,False,,1.8859,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,2,pivot,,jump01,0.0,0.5,0.5,1.0,33.0,11,0,0,1,False,,1.8336,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,3,service_scan,dmz,,0.0,0.75,0.75,1.0,12.0,8,1,1,0,False,,0.7387,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,4,host_discovery,internal,,0.0,0.75,0.75,1.0,14.0,7,0,0,0,True,,0.8773,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,5,host_discovery,internal,,0.0,0.75,0.75,1.0,-3.0,6,0,0,0,True,,0.881,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,6,host_discovery,internal,,1.0,0.75,1.0,1.0,9.0,5,1,0,0,False,,0.8813,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,7,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,4,0,0,0,True,,0.6563,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,8,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,3,0,0,0,True,,0.6466,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,9,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,2,0,0,0,True,,0.6347,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,10,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,1,0,0,0,True,,0.6289,
+sparse_observation_v1,dqn,ep_20261209T145742_dqn_s77,77,11,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,0,0,0,0,True,,0.6401,

@@ -1,0 +1,177 @@
+# Information Dependency v2 — IDRF multi-gate lab (dmz→corp→ops→secure)
+services:
+  web01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-web01
+    hostname: web01
+    networks:
+      mrf_id2_dmz:
+        ipv4_address: 10.30.1.11
+
+  jump01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id2-jump01
+    hostname: jump01
+    networks:
+      mrf_id2_dmz:
+        ipv4_address: 10.30.1.12
+
+  printer01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-printer01
+    hostname: printer01
+    networks:
+      mrf_id2_dmz:
+        ipv4_address: 10.30.1.13
+
+  dns01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id2-dns01
+    hostname: dns01
+    networks:
+      mrf_id2_dmz:
+        ipv4_address: 10.30.1.14
+
+  app01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-app01
+    hostname: app01
+    networks:
+      mrf_id2_corp:
+        ipv4_address: 10.30.2.21
+
+  bridge01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id2-bridge01
+    hostname: bridge01
+    networks:
+      mrf_id2_corp:
+        ipv4_address: 10.30.2.22
+
+  files01:
+    build:
+      context: ../../prototype/docker/ftp-target
+    container_name: mrf-id2-files01
+    hostname: files01
+    networks:
+      mrf_id2_corp:
+        ipv4_address: 10.30.2.23
+
+  ldap01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-ldap01
+    hostname: ldap01
+    networks:
+      mrf_id2_corp:
+        ipv4_address: 10.30.2.24
+
+  bastion01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id2-bastion01
+    hostname: bastion01
+    networks:
+      mrf_id2_ops:
+        ipv4_address: 10.30.3.31
+
+  ci01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-ci01
+    hostname: ci01
+    networks:
+      mrf_id2_ops:
+        ipv4_address: 10.30.3.32
+
+  mon01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-mon01
+    hostname: mon01
+    networks:
+      mrf_id2_ops:
+        ipv4_address: 10.30.3.33
+
+  build01:
+    build:
+      context: ../../prototype/docker/ssh-target
+    container_name: mrf-id2-build01
+    hostname: build01
+    networks:
+      mrf_id2_ops:
+        ipv4_address: 10.30.3.34
+
+  db01:
+    build:
+      context: ../../prototype/docker/mysql-target
+    container_name: mrf-id2-db01
+    hostname: db01
+    networks:
+      mrf_id2_secure:
+        ipv4_address: 10.30.4.41
+
+  backup01:
+    build:
+      context: ../../prototype/docker/ftp-target
+    container_name: mrf-id2-backup01
+    hostname: backup01
+    networks:
+      mrf_id2_secure:
+        ipv4_address: 10.30.4.42
+
+  vault01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-id2-vault01
+    hostname: vault01
+    networks:
+      mrf_id2_secure:
+        ipv4_address: 10.30.4.43
+
+  replica01:
+    build:
+      context: ../../prototype/docker/mysql-target
+    container_name: mrf-id2-replica01
+    hostname: replica01
+    networks:
+      mrf_id2_secure:
+        ipv4_address: 10.30.4.44
+
+networks:
+  mrf_id2_dmz:
+    name: docker_mrf_id2_dmz
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.30.1.0/24
+
+  mrf_id2_corp:
+    name: docker_mrf_id2_corp
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.30.2.0/24
+
+  mrf_id2_ops:
+    name: docker_mrf_id2_ops
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.30.3.0/24
+
+  mrf_id2_secure:
+    name: docker_mrf_id2_secure
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.30.4.0/24

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.40.2.21" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-sink21.docker_mrf_lab_quagmire" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.40.2.22" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-sink22.docker_mrf_lab_quagmire" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.40.2.23" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-sink23.docker_mrf_lab_quagmire" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.40.2.24" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-sink24.docker_mrf_lab_quagmire" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.40.2.25" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-sink25.docker_mrf_lab_quagmire" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.40.2.26" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-sink26.docker_mrf_lab_quagmire" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="6 hosts up" exit="success"/><hosts up="6" down="0" total="6"/>
+</runstats>
+</nmaprun>

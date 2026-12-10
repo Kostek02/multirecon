@@ -1,0 +1,19 @@
+
+services:
+  host02:
+    build: {context: ../../prototype/docker/ssh-target}
+    container_name: mrf-host02
+    profiles: [dmz_corp, full]
+    networks:
+      mrf_dmz: {ipv4_address: 10.60.1.11}
+      mrf_vpn: {ipv4_address: 10.60.2.11}
+networks:
+  mrf_dmz:
+    name: docker_mrf_apex_dmz
+    driver: bridge
+    ipam: {config: [{subnet: 10.60.1.0/24}]}
+  mrf_vpn:
+    name: docker_mrf_apex_vpn
+    driver: bridge
+    internal: true
+    ipam: {config: [{subnet: 10.60.2.0/24}]}

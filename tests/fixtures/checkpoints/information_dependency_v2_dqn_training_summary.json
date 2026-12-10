@@ -1,0 +1,38 @@
+{
+  "buffer_size": 6981,
+  "checkpoint_path": "tests/fixtures/checkpoints/information_dependency_v2_dqn.json",
+  "checkpoint_sha256": "31768ce5853d52a347899e7530b4604b024037580a3ed80a4a025e0cfb46abc8",
+  "episodes": 800,
+  "final_loss": 22.923931121826172,
+  "hyperparameters": {
+    "batch_size": 64,
+    "buffer_size": 20000,
+    "epsilon_decay_episodes": 600,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95,
+    "hidden_dim": 128,
+    "lr": 0.0005,
+    "target_update": 20
+  },
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "package_versions": {
+      "numpy": "2.5.2",
+      "pyyaml": "6.0.3",
+      "scipy": "1.18.0"
+    },
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "scenario_id": "information_dependency_v2",
+  "schema_version": "2.0",
+  "seed": 42,
+  "strategy": "dqn",
+  "training_config_sha256": "57fb6a4e6e602d0d715d9742bcd0aad6f2643e0105f3b0f318c788b20ac44108",
+  "training_id": "information_dependency_v2_dqn_001_s42"
+}

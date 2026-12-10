@@ -1,0 +1,6 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+budget_pressure_v1,dqn,ep_20261209T145251_dqn_s41,41,1,service_scan,dmz,,0.0,0.5,0.5,0.5,27.0,10,2,2,0,False,,6.0491,
+budget_pressure_v1,dqn,ep_20261209T145251_dqn_s41,41,2,pivot,,jump01,0.0,0.5,0.5,1.0,33.0,8,0,0,1,False,,4.831,
+budget_pressure_v1,dqn,ep_20261209T145251_dqn_s41,41,3,service_scan,dmz,,0.0,0.75,0.75,1.0,12.0,5,1,1,0,False,,3.5882,
+budget_pressure_v1,dqn,ep_20261209T145251_dqn_s41,41,4,subnet_discovery,internal,,1.0,0.75,1.0,1.0,8.0,3,1,0,0,False,,0.3151,
+budget_pressure_v1,dqn,ep_20261209T145251_dqn_s41,41,5,stop,,,1.0,0.75,1.0,1.0,0.0,3,0,0,0,False,,0.5065,

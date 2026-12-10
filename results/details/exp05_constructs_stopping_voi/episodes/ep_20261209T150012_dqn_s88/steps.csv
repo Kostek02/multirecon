@@ -1,0 +1,7 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+stopping_voi,dqn,ep_20261209T150012_dqn_s88,88,1,service_scan,dmz,,0.0,0.4,0.4,0.5,27.0,13,2,2,0,False,,2.8777,
+stopping_voi,dqn,ep_20261209T150012_dqn_s88,88,2,host_discovery,dmz,,0.0,0.4,0.6,0.5,9.0,12,1,0,0,False,,0.3436,
+stopping_voi,dqn,ep_20261209T150012_dqn_s88,88,3,pivot,,jump01,0.0,0.4,0.6,1.0,33.0,10,0,0,1,False,,10.3893,
+stopping_voi,dqn,ep_20261209T150012_dqn_s88,88,4,service_scan,internal,,1.0,0.6,0.8,1.0,12.0,7,1,1,0,False,,0.1342,
+stopping_voi,dqn,ep_20261209T150012_dqn_s88,88,5,subnet_discovery,internal,,1.0,0.8,1.0,1.0,13.0,5,1,1,0,False,,2.7815,
+stopping_voi,dqn,ep_20261209T150012_dqn_s88,88,6,stop,,,1.0,0.8,1.0,1.0,0.0,5,0,0,0,False,,0.0678,

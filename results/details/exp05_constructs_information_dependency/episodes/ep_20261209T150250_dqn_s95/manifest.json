@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/information_dependency_v2_dqn.json",
+    "checkpoint_sha256": "31768ce5853d52a347899e7530b4604b024037580a3ed80a4a025e0cfb46abc8",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "2.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/information_dependency_v2_dqn.json",
+  "checkpoint_sha256": "31768ce5853d52a347899e7530b4604b024037580a3ed80a4a025e0cfb46abc8",
+  "duration_ms": 102,
+  "episode_id": "ep_20261209T150250_dqn_s95",
+  "experiment_id": "exp05_constructs_information_dependency",
+  "finished_at": "2026-12-09T15:02:50.730783Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "information_dependency_v2",
+  "scenario_path": "scenarios/information_dependency_v2/scenario.yaml",
+  "scenario_sha256": "37b05e2729d8bf85496cbfc2cddd0ee587cfb08de281dfcef4990c62631df25d",
+  "schema_version": "2.0",
+  "seed": 95,
+  "started_at": "2026-12-09T15:02:50.628475Z",
+  "status": "finished",
+  "strategy": "dqn"
+}

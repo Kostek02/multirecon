@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/stopping_voi__q_learning__obs_v2.json",
+    "checkpoint_sha256": "ae80db65af213e54f9f16c4d138bee30fa18b862d7a1f9fee634bda73afe4367",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "1.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/lec/stopping_voi__q_learning__obs_v2.json",
+  "checkpoint_sha256": "ae80db65af213e54f9f16c4d138bee30fa18b862d7a1f9fee634bda73afe4367",
+  "duration_ms": 103,
+  "episode_id": "ep_20261209T150000_q_learning_s76",
+  "experiment_id": "exp05_constructs_stopping_voi",
+  "finished_at": "2026-12-09T15:00:00.306631Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "stopping_voi",
+  "scenario_path": "scenarios/stopping_voi/scenario.yaml",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969",
+  "schema_version": "2.0",
+  "seed": 76,
+  "started_at": "2026-12-09T15:00:00.202959Z",
+  "status": "finished",
+  "strategy": "q_learning"
+}

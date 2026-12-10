@@ -1,0 +1,48 @@
+# EXP08 — Sim-to-real live Docker (small_office) — live docker-compose eval
+campaign_schema: "1.0"
+
+_seeds_30: &seeds_30 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+research:
+  experiment: EXP08
+  question: "Can offline-trained policies deploy on live docker-compose of the same topology? (H8 live Docker)"
+  hypotheses: [H8]
+
+campaign:
+  id: exp08_sim_to_real_small_office
+  scenario_id: small_office
+  observation_encoder: obs_v3
+  phase: confirmatory
+  backends: [live]
+  benchmark:
+    validate: true
+    tier: training
+  analysis:
+    explainability: full
+    min_n_for_inferential: 30
+  outputs:
+    root: results
+    narratives: true
+    figures: true
+    reports: true
+    export_formats: [csv, md]
+    promote_episodes: true
+  training:
+    policy: never
+  strategies:
+    - strategy: heuristic
+      seeds: *seeds_30
+    - strategy: q_learning
+      checkpoint: tests/fixtures/checkpoints/small_office_qlearning_obs_v3.json
+      observation_encoder: obs_v3
+      seeds: *seeds_30
+    - strategy: dqn
+      checkpoint: tests/fixtures/checkpoints/small_office_dqn_obs_v3.json
+      observation_encoder: obs_v3
+      seeds: *seeds_30
+  live:
+    auto_deploy: true
+    teardown: true
+  parity:
+    check: true
+    baseline_campaign: exp08_sim_baseline_small_office

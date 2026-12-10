@@ -1,0 +1,2593 @@
+{
+  "artefacts": [
+    {
+      "path": "experiments/dissertation/EXP08_Sim_To_Real/small_office.yaml",
+      "sha256": "2f57c4d9294636c44a2695a8c78a237970a516a443931e59773d1a54218bfdbd"
+    },
+    {
+      "path": "tests/fixtures/checkpoints/small_office_qlearning_obs_v3.json",
+      "sha256": "2bab29f4a844f91878ffc8e74231e9a617f6f99a2d53a4075b25fb164f6ef3f5"
+    },
+    {
+      "path": "logs/experiments/exp08_sim_to_real_small_office/experiment.json",
+      "sha256": "33a4dc2bc882468188ac1acbc0a021d3432f1c24b35d55d55a0360dd64e2976f"
+    },
+    {
+      "path": "logs/experiments/exp08_sim_to_real_small_office/summary.json",
+      "sha256": "a9ff0df7988e0f56ea3b905e13449ace3fc991737c2511d3e1660d52c626378d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/summary.json",
+      "sha256": "a9ff0df7988e0f56ea3b905e13449ace3fc991737c2511d3e1660d52c626378d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/metrics/summary.json",
+      "sha256": "a9ff0df7988e0f56ea3b905e13449ace3fc991737c2511d3e1660d52c626378d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/tables/tables_descriptive.csv",
+      "sha256": "1756f72f6c18c0cadd369b7996d0c55edca5e27e0e8f1fe487f5d345f3e5e28e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/tables/tables_descriptive.md",
+      "sha256": "65c8ef9a81dc93017ec84cedeaeac577130739f05dfb9093b2193667a94bd707"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/tables/tables_inferential.md",
+      "sha256": "d8146f6972611e637e884c18ba27e01ae05b3d59efb134face78ec43cd70401b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/reports/report.md",
+      "sha256": "4538c92cb99734711937e18c69acfdf703e01d569657722da070087f043367ec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/reports/stopping_report.md",
+      "sha256": "cd8cbd3d466ae5d40cde021241d9d9fa54a2e697f57b369345f55e60c22aa8f1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/reports/transfer_rca.md",
+      "sha256": "8cc77e34672e88b600cbff7b7e3b4a7cf63c2628029d81cefa94b8e172b35f9d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/campaign.yaml",
+      "sha256": "2f57c4d9294636c44a2695a8c78a237970a516a443931e59773d1a54218bfdbd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/events.jsonl",
+      "sha256": "293e4133339c812e02fce39cd3ca59e460aeea11f017a4d15cc47958fcb38c5f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/manifest.json",
+      "sha256": "d19cbd8199a9b84613a42c0e20dbc48cf606e6ea7de5ab187c07f4b497432588"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/replay.json",
+      "sha256": "9b695e1598902cb7f84bcc35eb2f57dbc144466c23dc33c8c33482685e7d6d9c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/metrics.json",
+      "sha256": "d9f8d0b56fa69a703ee29a3880af603c3d96202358572bdf76bf5c22d5c59bc5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/narrative.md",
+      "sha256": "399ec94ca246c5c6a4ab8c26c29d2cad4dc01ba8b6a98aed35e6d4dc648a585d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/episode_explanation.md",
+      "sha256": "d4ed32e50874467e3ffeec24af8e5094ac30ee93e9318b4973bb7ca836cd0b44"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211907_heuristic_s1/transfer_diagnostics.json",
+      "sha256": "cbe55f9ccb8e8d373755d345847c6a6e7164c2585b34366579bf1437a16a2fdb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/events.jsonl",
+      "sha256": "f33785aad8cb3e8ac97e139b18a1db73f9e2486539d1ba1e53045d6492aab8c4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/manifest.json",
+      "sha256": "fc088d26a82b725cf5b699ee44610117fab7c72d4a9d1bee33aab26a9f2b8e07"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/replay.json",
+      "sha256": "fcc169dab7f6ddda3a2d245ad234a76bfc55a7afd58e3be64f26e568cd48d44c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/metrics.json",
+      "sha256": "38b15ae4e990cf2e4a656d04055ef3703667714a1522125829305b92859c9a30"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/narrative.md",
+      "sha256": "8097a7bbaa9aadb9f625112bb19acbdac80e9917ee4099fa1491f1cd850b4cb2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/episode_explanation.md",
+      "sha256": "a5b4a7291260414130c91146f36385e5c70e93dc4c8bd3aaffa5f50a53872532"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T211958_heuristic_s2/transfer_diagnostics.json",
+      "sha256": "93b273d29f30678e9450105bddbf1815155293ac69c08d52dd586204a2d49fac"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/events.jsonl",
+      "sha256": "7795c63fb3aeb0e1b92d46d2b2d6b9fb0531e4b8e2871af4feac2241b1c3df64"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/manifest.json",
+      "sha256": "7804908b0f943274dc41e8d86761c88268d957a451d6989482af37a0dfdc59c0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/replay.json",
+      "sha256": "4a68f2f03660e70ffde304a3ada06943ec2b6d17de2a4224a6b424cb1a08f725"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/metrics.json",
+      "sha256": "56b6156521a134bc995799806df831a3c5870c7379e919d665aaba8611d5e79e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/narrative.md",
+      "sha256": "e17e12005c805210e4189ca77ede5adcd3fb9ee17d9190872e86fba9c7b86865"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/episode_explanation.md",
+      "sha256": "af92e78c010a7cb86eba98c3c18500bab790a26e001bea21e7a72dbb82faa2cd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212049_heuristic_s3/transfer_diagnostics.json",
+      "sha256": "7cc87c3876a7892b636c345dad7beead456e9df8d195bfa0af58e27b3d2cf1a1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/events.jsonl",
+      "sha256": "1d13e40c391fed6706e75e0f2192dfb1b01f4d4a2dd7881753e3948e931338ca"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/manifest.json",
+      "sha256": "7e3ceb46247f3e40fd200140d37667cd51b6e60a832a7bc68aa1dd85e07a4bf7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/replay.json",
+      "sha256": "072fd037305f9c3dd9075e3bc5355b268b512ef505059b092a46db4a5cd2c2d7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/metrics.json",
+      "sha256": "b77271fcd6f7a2bcf8b8dad6fddd11c30f818db1285800299b87f9f2daa6f160"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/narrative.md",
+      "sha256": "7f6d722a4f6432ca36b90e806c91372f4cc51701f7de757d940cb10d6ea1e19d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/episode_explanation.md",
+      "sha256": "fb61e58270f28b8696817c0178d6a3478b62ad8926aab0bc59af72f6184a40c5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212140_heuristic_s4/transfer_diagnostics.json",
+      "sha256": "f2c9aa40c604b64b314528ae2d8769397be6fab14924255378fbecc829e59dbf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/events.jsonl",
+      "sha256": "baf292e98ee933cb23e6f85ab1e1a8ccf07a0e9a1ef4a855fee04ac7c49ca2e2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/manifest.json",
+      "sha256": "357570ecc4aa5fd65745d2cdd3bf2e475cd9ed05389b993fe423f9ba8b972120"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/replay.json",
+      "sha256": "145e9ce637d8b6eb843c47338cc10a8632f72b8217a44f6ff5da9a7008800993"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/metrics.json",
+      "sha256": "65aab35ba5cb9b9f2401e03f5641a2f80ecd2c7f7e3030a2cbdf7cbfaf0fa6b9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/narrative.md",
+      "sha256": "34e5f71e098cc1d4cdcaf19cdba53e8da7440a41b3ff7007f3770737d8478ab7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/episode_explanation.md",
+      "sha256": "2d94ce7f50b67bad46b116cbcc5775a040b32933a4da557c17ee012dbbd1fc79"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212230_heuristic_s5/transfer_diagnostics.json",
+      "sha256": "1aca1320d06d26113159486a82bf2f1620eaa8f34d00cc92b32b3096cf141a30"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/events.jsonl",
+      "sha256": "66147234dfc41a6c18245dd28af8ea6663be2a7df14628ac5fb335e5431475c8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/manifest.json",
+      "sha256": "48de48d52f95bb4bdebea857d7b4051eb421480951633fac2ad74d36312c57a8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/replay.json",
+      "sha256": "286a206c4846aa177c1d3e080f2b7f9b71c0735d15f9d8c0f44f22d16e5e2006"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/metrics.json",
+      "sha256": "7d203554c36c478824cf7edde3b04d31c20296f28905c5f9b397b0498844623d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/narrative.md",
+      "sha256": "0037dd44f1da5580f6aba9fec98b45a9692735284a7023bb17b3e5df2426deab"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/episode_explanation.md",
+      "sha256": "93cde869882f5ef25de26c31e680b9cd2bdea3f3b6512c32e70a2912ccf0356b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212322_heuristic_s6/transfer_diagnostics.json",
+      "sha256": "ef0b364b1c26b02b2f8ff7be21cab034568fb0c5b7366216955712df2a76b191"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/events.jsonl",
+      "sha256": "7c4fec7c08827647cd68295dab0ed03ed036d9fcc3acfe795ec6cc5b429d49ef"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/manifest.json",
+      "sha256": "d1b93779a26685745b4fc4aebf5768d932972df1b212b844474ddec906887533"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/replay.json",
+      "sha256": "85a864dca32fcf3764f859acab479d400f9d95c90bce179fced15b3795878101"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/metrics.json",
+      "sha256": "8b994e7ddbc3d4873dcfe011771d53d500b064a6585a4ebe02d1b2429f0d5a7a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/narrative.md",
+      "sha256": "ff0a7018d451b8347851594846bf7397d59c7d6e01a120b1cd317195d8ac3b5a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/episode_explanation.md",
+      "sha256": "399a514a469dc74ae5d49629f3843b42fb881a8a9818cef4136cad22a47fe40f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212413_heuristic_s7/transfer_diagnostics.json",
+      "sha256": "b886da5f6299ad0d48017308730c301b27cda534bc43b30b71f23a698afaa1e8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/events.jsonl",
+      "sha256": "dd992bc97d5377fcfe0ea4b36fecd56331e8db1ed91ba82ae233bc596ed04193"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/manifest.json",
+      "sha256": "2559290fa2d9534238058c51691a6cfefac70c7d4e3dd9412d109ff3a3ac8ec9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/replay.json",
+      "sha256": "dc181ab67cead010822cbd239bde6cbe8d9bf127ecbdeb361cf080495f40376a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/metrics.json",
+      "sha256": "fe3a254a9c9d4376328969cda48fbd5193210639098c0029aec72ee92e4154f4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/narrative.md",
+      "sha256": "0e96348f0690283ae0fd46217c5982aa8932fc7f281bbb2f80534dc30c5ed8a9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/episode_explanation.md",
+      "sha256": "4d7e26789fa912f3edcf3a175b9ae98c4182c7e2866b8768a22106728df7b8cf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212504_heuristic_s8/transfer_diagnostics.json",
+      "sha256": "7221a48ab4b0eb768da4d14d628702f4afe81941d5237fa4b05c269cf9e18fc7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/events.jsonl",
+      "sha256": "1557e06944c44a9744f6bddbe0975c01ce0bd47c08b246639e9ff1c657895775"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/manifest.json",
+      "sha256": "71d66ea6637052c9c3588eaea51a8ae25608f6234edc7a394e307fcc85648e5c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/replay.json",
+      "sha256": "40d2087f074c0bba20d3a00de9f6d1918704fc8bdfaec28c2b8798bcc0de25b6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/metrics.json",
+      "sha256": "5550c7380cb3221b97498374ff5e8cd47335b7a90c01e1f868eb95ae755b4064"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/narrative.md",
+      "sha256": "e79f17b3ac2351372796bb647c5065a362f9cfb16729249384f75386d942c58b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/episode_explanation.md",
+      "sha256": "a4cfde6860e9b9cf446647238ea341e00e67f6301cd2a2342cc092c7d49140da"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212555_heuristic_s9/transfer_diagnostics.json",
+      "sha256": "c4ddca123ec7fc861144f019fa544e1751eb016bc6db9ef60d4f9542694db1d3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/events.jsonl",
+      "sha256": "50b5f9d92289b20a1dfff25caf1825f503b28a880521f3b369f43c64c79b7e25"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/manifest.json",
+      "sha256": "40d692598bb9881f40d5e2dc9779c95c104855d20466b5c56e6562ddc71139cd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/replay.json",
+      "sha256": "621dab39b087fd7a2b7277107b5715670163bdb4c4d24ec0e4a8a9eeb3f865d1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/metrics.json",
+      "sha256": "594d61f38da3f8f98d8c3e247c49e36a4c21b5752c35409c7aa6e86c5b16db26"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/narrative.md",
+      "sha256": "d3cc32ead13956359a33c36524e7492e2aafd887503693f02462d63b00103e13"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/episode_explanation.md",
+      "sha256": "dab0a5882d204a21a000adcf19cb980a655762a425faab73a02ccb0e0950d526"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212646_heuristic_s10/transfer_diagnostics.json",
+      "sha256": "184a353b5a8ed3f09508683dace8508d7630674ee2f3ba66d6d96377850be50f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/events.jsonl",
+      "sha256": "6c0d6b92bb5e8255b50b63ff03aeb7bf5f45633e2124664dc12d8b3109bf79e9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/manifest.json",
+      "sha256": "77c194979339315b4902197bc9a8e362943ea8ad4b362be65f4b0733f40d8806"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/replay.json",
+      "sha256": "5c032a127795da956d716a4cd9c822db2cf16635ecef174c978129416dee6254"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/metrics.json",
+      "sha256": "56d9aaecae14fa4fae9be64fd9592b053f0d4f1608ea7c62fb134e155b495033"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/narrative.md",
+      "sha256": "33b52fbd7636b938e99370d631d87b141a972242c07886a4f0ec82e25d5e3f46"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/episode_explanation.md",
+      "sha256": "be1a7fd3993a869ec89f134268b72a471a873ef609c36866f2452ae754b9273b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212737_heuristic_s11/transfer_diagnostics.json",
+      "sha256": "a051d80a1a8d3528d97ff46f84f00422759891cec40d5ea0a60e4322e888595c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/events.jsonl",
+      "sha256": "51ef3a756392af84f54b967afc2ebdf2dd88002cf9336ee309c7b498f6343fd1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/manifest.json",
+      "sha256": "347e612f5c12a21feb375b81f10b3b344cd7a5b06a66c5c875cf85ec9cf485c9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/replay.json",
+      "sha256": "483dc4dc460af922dd30125493e980c2885baa58a392237d32909e3af7d8d7c8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/metrics.json",
+      "sha256": "05a3317a1b110dd7f108736e39268da42adf9dba1e0d35d6a4824a9fcb4264c5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/narrative.md",
+      "sha256": "9838e0425f707a78a2d54e58599a19fb95c483af738ccd83d6d65ac03f038c17"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/episode_explanation.md",
+      "sha256": "75937e71b042ae7e5d5d22852b44e388595d4141e89ab2d8021079f017510375"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212827_heuristic_s12/transfer_diagnostics.json",
+      "sha256": "24df0a569a3c0e2b5ea52a7df56a7f61fce3d78cc5a63b254215e9d8312c1d8b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/events.jsonl",
+      "sha256": "af14c6f0bbbe194e184b692616011eaf2ada71d438fc3188109c9b6b2f0d82fd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/manifest.json",
+      "sha256": "dce2892540c5fcb3bf23a18135f7e78c1ab39e2ce16c1a737fad008ce0f8f780"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/replay.json",
+      "sha256": "83418a9fbabe8d1eb988619665f2a8dceeec0922cb01bb1064aaccdd7d26f7bb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/metrics.json",
+      "sha256": "3329e5e8ab9654a9d2c4af22768191dead304659f1963ce9e4591e1681a26c54"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/narrative.md",
+      "sha256": "16b51779e9152ee5928023a809879df81d7ec49b6ac0489460f5c79c1b13ed7d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/episode_explanation.md",
+      "sha256": "a084d509a3ddb5b93f536f6ea3c0559c6d867b2ff3a40b8b459661a5a10df1dd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T212918_heuristic_s13/transfer_diagnostics.json",
+      "sha256": "3cc102807bf5f48ea9ade5b009a50e5d0268d1e7fb1f657e1d3febafb0d0f0aa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/events.jsonl",
+      "sha256": "02071d756286caeb87e409ce1073ebcdf4c171a7e3aede205b59f37c6eb6a338"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/manifest.json",
+      "sha256": "c690de4bc66b07edcb0e63d2d0ac3243d8aa719d53371760b6fa911c3d85da31"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/replay.json",
+      "sha256": "1ad3f64a683cf5c4d01f9ea88a9d9ab21a05c995088fed604b0105e4ac691150"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/metrics.json",
+      "sha256": "8192b89573cc6e916220a969ba3f3229fcff18cb7c5a9a7a64db9a7c9820b17f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/narrative.md",
+      "sha256": "8b90fbc941f0df78d095713c851411bbba99d7ea89e2ddb027f26cc8991a37e8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/episode_explanation.md",
+      "sha256": "a7d4af8a4a4eaa19c1afaed394d596afe6b48b9df4c704a49e4108e85e2c3314"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213011_heuristic_s14/transfer_diagnostics.json",
+      "sha256": "c40dee09a2f737216fbdd5aaa76bcd510002fd43275d53dca1b20d0da09b13f3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/events.jsonl",
+      "sha256": "d49457d6884ec28acf825e3231a2e916fcd8765fd6d1b9242590eb15b13b8db3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/manifest.json",
+      "sha256": "887fae99bfc85783df41be4cb6af769c4711378d1f63358ccae663593a0edf74"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/replay.json",
+      "sha256": "dcb5a4a58f11817bd61199e1a795c0095dfc2c76c7fa686fa7163299744087a2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/metrics.json",
+      "sha256": "89edcc2e3c777cbc75af4fc744204ce395d6a33014f31eb15331fad3458307f1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/narrative.md",
+      "sha256": "fa7972ed18fc211fd0392b8ec0314a25cc920b4f8360748ad242c46de6015125"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/episode_explanation.md",
+      "sha256": "6df3fa8c95e617f57eb5bb7f91a23a03a15c5ab929caccff688d9d684691d028"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213101_heuristic_s15/transfer_diagnostics.json",
+      "sha256": "db94b36c85e4455b254f49d8d89822529654faa5015fd60090e4f9ce02287e36"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/events.jsonl",
+      "sha256": "224318ca9f2a90e08aa7ef212b951267e2d3a3c474294c453b37e46faff60b6e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/manifest.json",
+      "sha256": "cc3af6e11e70bacba87ddcbb2c0a4ae98d7f0e5c81e9022a6a390d9f6d822508"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/replay.json",
+      "sha256": "d1db24852a0bfdddad402343ca9e6e201ce55b6dc14f0d323e429ee9d61bd213"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/metrics.json",
+      "sha256": "0404f653fb7133d98fee358e682619e8020a5377b83b9c409eeb71d372f4e189"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/narrative.md",
+      "sha256": "0df0cf03871edea946c1ec4b888601ce15057c8972c1b9bf89a43af36e707918"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/episode_explanation.md",
+      "sha256": "4c77cf23c105c122bb5d5501547dd5744e9cdcbdf31185e03fcc10b055bcfdb0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213151_heuristic_s16/transfer_diagnostics.json",
+      "sha256": "afd6a485e07d4ba72c59bc0090399dc649dc1524323d9c5ca8beef4e574c53a4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/events.jsonl",
+      "sha256": "331bae1db477854bced64ac8e716c5da408d0a5e0d3109d3f94b0a79c844dc80"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/manifest.json",
+      "sha256": "86cc6e85c017d5abb8bfe2fb2ad4f29047d208834369577359e6b524bd90fa42"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/replay.json",
+      "sha256": "6fea8a36874dcdecd3acac3bca8a47f5614005f1c2e3f35a464acbc147568752"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/metrics.json",
+      "sha256": "e5b4914993742951df5e87d2183d3a1f54b29a0d5c1c17ef5b7a04031f9bc064"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/narrative.md",
+      "sha256": "3780e4dcb0fbdef22e12458a4fafc01a7b1d48db43f9aca0e4710dde6c3ae2ba"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/episode_explanation.md",
+      "sha256": "192ad60bf5b03838e72cbb6c4bf557564cd5f63eabe152335ace0792f64c5c41"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213242_heuristic_s17/transfer_diagnostics.json",
+      "sha256": "7b34a9214d4f9ef072b0f2423b5c531a851336583a802531da52470e619c864a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/events.jsonl",
+      "sha256": "5fdb78396eff180d807afa8b0695d71f1be41db5ff21445b695ff6e467989ab7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/manifest.json",
+      "sha256": "d46092863c165056aa8eb4290f44b10dc2bc189fd29b1ab7a39a4eda1c92de87"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/replay.json",
+      "sha256": "f94a20863e8521f82da22402afa5022145d473fe85f1beacdc3a7c36192e7c3e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/metrics.json",
+      "sha256": "5d3bdc47ce9b144502deffad581d109b2659c465158989040e5023b8c92b7ead"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/narrative.md",
+      "sha256": "d54778f0e09929989140bd2f2de765424363eb1d05aebc9c725480239662f3c0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/episode_explanation.md",
+      "sha256": "9dc49b541b7a1c57bab184d5631d4049fe0968a1988010ef5f55057266db32cb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213332_heuristic_s18/transfer_diagnostics.json",
+      "sha256": "5f9cf10d661e05d950701e435900875d5deaad0b020290a00e11f3b3ff627c18"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/events.jsonl",
+      "sha256": "8ae8d4be35d415ed441d7b59b538c2e1028854fa4a189b80406387717881252e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/manifest.json",
+      "sha256": "04093e7c18a4f6e695e66fb6dfc38a454f399c0d3ed36bcace4a54b986ec5b1b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/replay.json",
+      "sha256": "d4d32c5d611d69b4dd85e04c41a5e12bddbf210adbd1f51b420b090f8fa236d9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/metrics.json",
+      "sha256": "38f65cf21544d09dc13d2a453f64cb08dc5fb1f4e4e583931e0a6336c7047399"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/narrative.md",
+      "sha256": "4125f99f495527df55fbdd6d5a85ee18863789d75ca8c109808ab098cd32777c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/episode_explanation.md",
+      "sha256": "272a6e0331402e02c4f6862680d9b7044d11f21a40f332523ab5d5d5c4c2ab3f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213423_heuristic_s19/transfer_diagnostics.json",
+      "sha256": "8618db85b063a33587ab744cc4df00e3f48feaa57226cfb20a960125ebf46127"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/events.jsonl",
+      "sha256": "a4db5342831d20caf889eb6e1718b157800510b14e71e40c41d610311f79571e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/manifest.json",
+      "sha256": "6daf140fb64b9a5376f96520ba4f2c7dfd2cf258adbabb0f6b7c26ec30017281"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/replay.json",
+      "sha256": "376d6bd69f49c0a19da77c3fb4dd989bb35fea1b540fd5e023fa454566242dc2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/metrics.json",
+      "sha256": "59d4e97b8595e86063f02cc21e868588a44dc78e22dd7b9a13aa152421994b90"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/narrative.md",
+      "sha256": "ad7151bc93e942bbcd671eeea109d1570382cb8eb797fa7dba36475339e852c3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/episode_explanation.md",
+      "sha256": "01903653142b60cd53759b74b7f24a2ca75838fb27330f530b1cedf04147a73c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213513_heuristic_s20/transfer_diagnostics.json",
+      "sha256": "c911d6d06e46c4fed3860e12e0723d62ae0e54df80afd9f7b646e0f12db2eae9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/events.jsonl",
+      "sha256": "c2fd7ece8a2755dae613755ee28667e9b44ff628965be68913d3b84dc22fd388"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/manifest.json",
+      "sha256": "1ede083573735ed414aeb7dfcf898e69da15f8543fb405637d9038c8ae3abb7f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/replay.json",
+      "sha256": "db36b9bb28caf17927a5ca8c8a849cdbbb261b516fadde17dcefb7eca73621d0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/metrics.json",
+      "sha256": "18efe8dfaaf26ea9b303c5caf0e81bc62c4ed6cac3b519285748f49868fc3dea"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/narrative.md",
+      "sha256": "df4eb5444f6d51400eccda9f0d97e0eafb163b69436c68836920ab0bc2a998e1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/episode_explanation.md",
+      "sha256": "9b75db9bed01d12dc627980faca0ce6d96f7ef2b9a891a05a5646546a100a593"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213604_heuristic_s21/transfer_diagnostics.json",
+      "sha256": "01e7ccd7d501f897a9901660bc19c8a49ef6c57d39fb4848ccd6519bfac2e5bd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/events.jsonl",
+      "sha256": "dcef9eed7b254aefe8c06f49889bf1730e8ae71e047ea3c51fe9399326251c9b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/manifest.json",
+      "sha256": "04062c0b2e7a181ecce0170f10200decb29367c0f03be15cf2b594ba568fe45b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/replay.json",
+      "sha256": "ee6eabebda9a71d9758aaf47352c41c49fcc0926dc62b1737544aba385dc694f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/metrics.json",
+      "sha256": "0d557c9aeca92e022c5afbe4931878eeaebd4a414c19099817ffb488983785e3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/narrative.md",
+      "sha256": "6eaec498dbe1d3c906d1d68abe73639ae900c115cafdffcb03e42829f2733286"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/episode_explanation.md",
+      "sha256": "c05e0f21255133f7844df14fffd25bb0d929eedc38e81ab87fe6b314f450a753"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213655_heuristic_s22/transfer_diagnostics.json",
+      "sha256": "63febafb22e678867683620910807174bd00cdc5938c630fcb28a56f72e5aad1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/events.jsonl",
+      "sha256": "fecc18444026b3dd1498aca324a24763cc3d8b15f55d4e2906c40816656f6fec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/manifest.json",
+      "sha256": "219ddaba73d4f0109c7c91fe6dc691da5242b5f1bc6f80eb3653c5bcda8f431c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/replay.json",
+      "sha256": "4df943e3471341eaa90a3ed4387424633a7d04b1836cd55a56c47292552d1ebf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/metrics.json",
+      "sha256": "018bb0853fd736f31eb738fe70acb72c392ed74b16ded39a548b1565fad27bf2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/narrative.md",
+      "sha256": "7eadf852b66117e26732632eb1111092ae1ef947fd960f7d046f35410ad9a2f0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/episode_explanation.md",
+      "sha256": "39ffbe0f0da53d41a30735cad43d1cac9a68aca0b808614490e625f3778f7450"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213745_heuristic_s23/transfer_diagnostics.json",
+      "sha256": "e869cb395ed9411636d265c6890652b1bb961829feb4abc50657cfc2be8778a3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/events.jsonl",
+      "sha256": "89bfed5394ab29d3dc85e6a53b0fb8fdbc95b059d3c7e9d0b9a03e5c29464914"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/manifest.json",
+      "sha256": "61b5bf25483863d81deee46112495034de026d5433a74125d1c6cd28c05c40ca"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/replay.json",
+      "sha256": "7a108794790d0330458b0d2329d8ad6f24f4202b9c4c00d88d4dfed6eda8a1f0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/metrics.json",
+      "sha256": "c1919c2c4196c3114358ffbef871a7913ee5a7c0777783391c9ceb4af06343b1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/narrative.md",
+      "sha256": "4fcc54fdcfadad5c540762c57378eb9f634faa7ca8226939d8b7bd3c79e7135c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/episode_explanation.md",
+      "sha256": "1dc6f98bcb13af9ff7ce8a3bb6cfa34f08f25c224e6e4f5147a5458a73c0973c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213835_heuristic_s24/transfer_diagnostics.json",
+      "sha256": "fee685a827edcc588e521a4c8435518124f6cba1254e9bfef4f2167b4797e820"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/events.jsonl",
+      "sha256": "572e32ba6ac864f43b25d7c4ae775925ed725185157e404e11b43b271cfb68d5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/manifest.json",
+      "sha256": "872421f3100809e6e12d1874a4b3a5b5c037bf0b4604ac458040a506f473247e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/replay.json",
+      "sha256": "7245aa64feed069edf9f1dddebbdd451d6beef92a04d62ca9125993642d92311"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/metrics.json",
+      "sha256": "dd20841163821901b7c2def55eb20782c0a2d3978b37fb442a4050a469d7133d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/narrative.md",
+      "sha256": "6ebcbb7bbc50af80537ad6c4ae8c1bb80b81a87b183313cb899b821f25e3d644"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/episode_explanation.md",
+      "sha256": "49bbfcfc9010a963c2634a5698ee1703710e8722cb1838c743edf985bbcb86db"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T213926_heuristic_s25/transfer_diagnostics.json",
+      "sha256": "fb1d4573d6bbe9995a4ed2a8e892040a3ebc533afdd7411071ed76b29f8a1727"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/events.jsonl",
+      "sha256": "76b9c091a6c274ddb69c9d1a81f3249d66c36eaee16f49fdd933f8ae22af9e76"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/manifest.json",
+      "sha256": "110aa3ee878e7a378c5f429f9b263ceb9711157b70f166c4048ee3f29da2f205"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/replay.json",
+      "sha256": "75f055aef56b1c4622cceb257e7529fa9f912303e534ef0d53eff04fb12a5b4a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/metrics.json",
+      "sha256": "263187226075930bc3dd048bbaeecc9c250606783486718ee59fe31f0c0f39cc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/narrative.md",
+      "sha256": "ccb2a40f865d6b2410e15c204dd02d9bb64bb218c589dc65148989ea1a3f1214"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/episode_explanation.md",
+      "sha256": "1d94e9d4fde0f6ea5d4f1f73aefcf344c43c34c36b13a934dc253de5e47edffb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214017_heuristic_s26/transfer_diagnostics.json",
+      "sha256": "7a1c0b1137d590cfa1668e5c6a69cd4d2994e261730bd3f0aef23fc41278b073"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/events.jsonl",
+      "sha256": "c2b4e5a66f53f14b2a8f721f128caafb55c39b1ff33f7bc358ff3f4f95cc7ed1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/manifest.json",
+      "sha256": "0ef192862afb5d8713b5be9b18ab90f9d17fe5dfe6432e6a266bf17f91abfa85"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/replay.json",
+      "sha256": "aca6f1b56bd56f4a5688e0590ab1aa5b6f6ba84271b552f697933efd24f2b16d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/metrics.json",
+      "sha256": "02f3b4697ab51ef8fa42199352f83c142b9044f75c0b45555d812952f5e41b14"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/narrative.md",
+      "sha256": "32aa134de78bfdddbed5b4aff0cb7ba002acf02fb9d279aa2a6e73a519e79232"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/episode_explanation.md",
+      "sha256": "f9798682c8f31cfd7407b076977c6e393f0682ddaebcb794753aea5d78ad12d9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214107_heuristic_s27/transfer_diagnostics.json",
+      "sha256": "7c3c8eddf249844e564eaa38e46e6995c81bbcd9415ece20663645e7d64d7971"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/events.jsonl",
+      "sha256": "b0f67c876428d80e1a2476b976624dabf91b2918fc104a742ef85f2a0b6cd7ff"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/manifest.json",
+      "sha256": "2166ffe6c61f6ecbbbff2af4f276e198970f583c6a8b7289fea7c3ede2ab6a39"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/replay.json",
+      "sha256": "be870c9b4e5d44c29f8a854b9d9f870f00c50ec5fd4e4428bfcba2fb6db552eb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/metrics.json",
+      "sha256": "09e1ce2fcb69ac0575bfd182958f02d7634665530fa9ce9e6de143569d70c50c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/narrative.md",
+      "sha256": "6167fba74e352321e4a377cf164570bcad05e9d1cae0b3b34a1d648b4cd38515"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/episode_explanation.md",
+      "sha256": "2784d8d104cfb389cd4e2883148dffdc5d5ddfd05caa31e33574de2916f26162"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214158_heuristic_s28/transfer_diagnostics.json",
+      "sha256": "cc5cb47151624564b87f7357e077ed62a134512b2b3007c2637f852e9e987be9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/events.jsonl",
+      "sha256": "ff4eac5ec5c5d01e1b57ace7c3341773bc99c2369c0f123e20e647afe216966e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/manifest.json",
+      "sha256": "0f28eac7856796fc00f81c34f845207460ba0b1a426c39e982e35f2025dfa41b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/replay.json",
+      "sha256": "ad6070260d603e8a1967a3c5056854e2dcce188c3cff9ea8ff37e121ec023bdf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/metrics.json",
+      "sha256": "1f89a557bb33e59077f85184bd7c0fbe0157227e77608cc94a6067743b9c1bec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/narrative.md",
+      "sha256": "7c7ad1109dcfe5d9ad90ae38cf1a29add5a63cbbbef9efb782534bfa67e65849"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/episode_explanation.md",
+      "sha256": "a37472d16faff0ee09c988f0ad2191a6053a75cd72bcb830d60412cb077dee4f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214248_heuristic_s29/transfer_diagnostics.json",
+      "sha256": "96e952b91212c95af21bea0dcc1642fcac9724b3e93d274e5ac1768e638b9ee8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/events.jsonl",
+      "sha256": "56ad526cc695ccfbc251b20680f66cfe22c247e0e50f099076fc05926197d25b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/manifest.json",
+      "sha256": "703d750976cd65a83a00310b240dd92be79e366d3a262a04a600d02211838f82"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/replay.json",
+      "sha256": "da20ef51e2ccadbe3a42276859991f5b0db8990929d77569141c309f7424a62e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/metrics.json",
+      "sha256": "a38caa0d46686e468521586e802f7f13231a0ff3bf540f0efe5276ae1dd41277"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/narrative.md",
+      "sha256": "b85e4888ee806b74c4cdd5a932ef836fcdd1dd95543816f5605182b4a43fe775"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/episode_explanation.md",
+      "sha256": "435c2e67157630eed539dbef344a16ee6fcf9f79825d58f11abaed74908f3e56"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214338_heuristic_s30/transfer_diagnostics.json",
+      "sha256": "49d1de0e9dd7b6095cb3af81e6552b204912c9a0074950ec565ecff62ce95f46"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/events.jsonl",
+      "sha256": "c613c524e329adbc7b5b30843aea47eb322ded1471e1124e84b0534e7f7a5905"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/manifest.json",
+      "sha256": "855fb9cc4cd2ad8642f4ebbc894539544941ff53e49e4dbe52bdaa8a7f384adf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/replay.json",
+      "sha256": "74707dd25bd4f82865fe56bfb5ac7cce39ec9ab3a05f10c58f400b4e4f73e827"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/metrics.json",
+      "sha256": "8c185866140e3196ef49be295be2790970fdbf3456828f164188c5d000681955"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/narrative.md",
+      "sha256": "29de1cb893d72fadd6588411e84a04f1538a182b6e1171932b7f27122ea2e01f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/episode_explanation.md",
+      "sha256": "a21fb3f592129d14a0990ec8cf2b059c9d000d71ec5c058e0d3ef99289e908e4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214429_q_learning_s1/transfer_diagnostics.json",
+      "sha256": "2307fb2c5e1d89c5ccebd3d9cf47d82f49af4a7550962dce4566130ce3df1d15"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/events.jsonl",
+      "sha256": "9398f1ff4b9d8bac70332716a4a19eec9de2544b689d4a01806b41a618b63cbd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/manifest.json",
+      "sha256": "ff3bc7bfcaeed87fd3d5f1cc419ed91df121195f6f013c362555b976ad7292ad"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/replay.json",
+      "sha256": "74f2a8f0be0161a0a763af84692db49cd41b8fffbc27fad35aebcd2ca8c062b4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/metrics.json",
+      "sha256": "a37835ff0dc1342e6b8c288164f93365f6c967b21fa67548d588d2c570fd8981"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/narrative.md",
+      "sha256": "2fa08e87d59a7c344f503b629378b1abd49b5a3881b9d46de17c3cc684751b1e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/episode_explanation.md",
+      "sha256": "8ad7431933ef7e222b7a1c8ce71e270f1f343da0a14b14fe4a61f48049bedc54"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214504_q_learning_s2/transfer_diagnostics.json",
+      "sha256": "a8abb629aa0923e195f7264ba8f8d60e3a3988f7a4aeaa7a3f1107a3eec484e7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/events.jsonl",
+      "sha256": "a7a8c5fa7ac3268c08a9aee0d238e0265b88635cc44ea06b34c6919de65830c9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/manifest.json",
+      "sha256": "b8c4df982d6d985bd34376b077a7ad7108eca67b5d466b56ec61e3db7e3f7da5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/replay.json",
+      "sha256": "289f8e7036cc0cbdf1314438301b42d0a7814e4652c5ac68aa16eb5c6d9c6b2a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/metrics.json",
+      "sha256": "531094b037a4ddae45bd0c2453e58d72529a08309dd9e3a30b29c52b1a44299d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/narrative.md",
+      "sha256": "43ad7abe00783ac3ac39915fe4e264961f74f51db5d6277ffb0f54595950fb68"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/episode_explanation.md",
+      "sha256": "4b52bb541f96657fca2dd15b4f35d095d6c2db31096b3b02910c4d5fefa235ff"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214539_q_learning_s3/transfer_diagnostics.json",
+      "sha256": "c2f0dcd78a171fc504a83705a4eb61b84e30769cb9e33e50c9e9febad172cb99"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/events.jsonl",
+      "sha256": "43537a5642309cee550687d89cd3af39ef373915b3057d14cf8075878ad1f799"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/manifest.json",
+      "sha256": "85d1a638d9667f98f9c8951f1cb5625643a17f2a4ddc27d92f1f2df84af9567c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/replay.json",
+      "sha256": "474986cc2f76f23020185dd0e9c12b6b358375ff67b043b7407dcea00562195e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/metrics.json",
+      "sha256": "e282a32595d339d828fc1c2897f91b0aa0b553da27ddec03f108c310106d78bf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/narrative.md",
+      "sha256": "285f6105144de2b32c49e362d1e2352350893d19c151e7ea432eb903cf73661a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/episode_explanation.md",
+      "sha256": "fa74ec704458aa865eab364656731525e693bf0256570fb195eeec65081cb38c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214614_q_learning_s4/transfer_diagnostics.json",
+      "sha256": "e167429e1402763ba60ab6316de3139ca85ea0edae8897351c6cbf207601c3a3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/events.jsonl",
+      "sha256": "9bf2d49d21614c5da766fc8437d272e75bf4be569de026322338bfa9e2ca01f0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/manifest.json",
+      "sha256": "247176e3d2916eba076a599ba7ffc9f9af3bb8ad9acc8ea6dd03d43a70b4ebb4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/replay.json",
+      "sha256": "aa27b95eb91654f241a240ed31925ff37e6e53e7a049f581c3cd9cab873353c3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/metrics.json",
+      "sha256": "4e538e690c7fb9f3dd6d04b2827e9c8b6a989b699b88bdd8fba931be6d11fe0e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/narrative.md",
+      "sha256": "02f31ce943135a76a1d639fe5d28b295fdd168a76863ab4e7c020fe066af2fcd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/episode_explanation.md",
+      "sha256": "25f7f975c316fea0af62959cf1c1e3167d1a056a457b2f5231b5a09d06284f88"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214649_q_learning_s5/transfer_diagnostics.json",
+      "sha256": "e712f43743d2984cf840b9c20394d24761a411a38bc4f90389b31a8a71de0c33"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/events.jsonl",
+      "sha256": "fae8c8abe095e6999411512ba75c6395d466d65e4552bd978880a91caf72750e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/manifest.json",
+      "sha256": "172d02f83f8c577bb04864d179b0a5149117e13a31b75c00f54dc84354345935"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/replay.json",
+      "sha256": "79a919ffafae70774ecf6d973e6723a0ed2f7134beb2e53b0257a776743a9d8b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/metrics.json",
+      "sha256": "25c042ca1e8d8ca5326236aa8885a2139aef6a5fb72fce013ae60cf2b25893ec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/narrative.md",
+      "sha256": "99cac6224a566916f72307a70591b4c0c1382e74430792abc89e7b1203d4e99e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/episode_explanation.md",
+      "sha256": "e9b4a0a1aa3d1ecc0aa3ad414e7c3e727776b3f5ecdd84b2f56db3b0e292afc9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214724_q_learning_s6/transfer_diagnostics.json",
+      "sha256": "5a516ac053e51a63aad01281dcf16a9dccb54042dca44a01e09da1dc77666188"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/events.jsonl",
+      "sha256": "3daf4ebd6cd193449108ed112718f970dcf1b16a89896a4514ded111bc395400"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/manifest.json",
+      "sha256": "04610e83df40c2c094177e2220d00be706642f7a90e897c3ca60f49259fe965d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/replay.json",
+      "sha256": "113b68f2dc6d5dc27db3b455c141d2d8198ee797a85d71aec07e5d1109d769d0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/metrics.json",
+      "sha256": "d64fdd1f24897365c01c324aa730734dcbef862eb1b44311a9cc2b8c9575c22a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/narrative.md",
+      "sha256": "55d481cf1d7a3f7b078a2eb401af92b0693bbef1c37e5d9dacd34803baf507ce"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/episode_explanation.md",
+      "sha256": "3a3bb30cfd4b7c6682c46611a82ba78812fa75b99d01636be057c723a62ff422"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214759_q_learning_s7/transfer_diagnostics.json",
+      "sha256": "b92e132f8b77d9b00121663942ebb012be5e4f129066989a0d77d8a1c3112fa0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/events.jsonl",
+      "sha256": "530ed918625ea7fe1cfe3112cf33057d06b53fd68c5745e2c774de99121b2d22"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/manifest.json",
+      "sha256": "aa3cd50b217a3c5b3f10846f55a00cdba3521eec9ce350aa8fe4ec60fbb9bc06"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/replay.json",
+      "sha256": "b52d901765cbc2cf691b13ef0e7948d580024f1c035640718f59d6b38ad3bb54"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/metrics.json",
+      "sha256": "4d8d30bd3125921b50558a45ead5f97826467d2e1b3ddde3fad8a7decc5b5c0f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/narrative.md",
+      "sha256": "2d90b5ddb441f7c21d5865a0c7585b1d88248db787478e61160ebfa411a45477"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/episode_explanation.md",
+      "sha256": "b44d6f9ab393db6304dd38b4f312d59601ca1a0490e3a9943791b75505d62919"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214836_q_learning_s8/transfer_diagnostics.json",
+      "sha256": "620fed60cb5bbd33a3e41a4cee5e682cb8fd27aa599f9068eb9cb41dd25a68cd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/events.jsonl",
+      "sha256": "1d20e29bf1a3015aaedd92b9896fbaf5b036623f216fae174a5b26779c442d45"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/manifest.json",
+      "sha256": "5e1190c1b726f707c0e9515522483a751fbc75cf71b5c449da1cce6f27360a2d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/replay.json",
+      "sha256": "3c78414556d18be520dcb4800b1dac8c4b6bb69072582e019d16e40bf39ecb0e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/metrics.json",
+      "sha256": "e4f1e70d5842be5ea4b1ea035c555d0a7e511d499752751cf81fb6b7a7bbca3d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/narrative.md",
+      "sha256": "b321157672629717d60a27a5527e35a09323b407d2932772cb3e1d29ca91a95b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/episode_explanation.md",
+      "sha256": "daab72edf963d650df429537f7b1707802c56831448ade16810d8399309f8a5d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214911_q_learning_s9/transfer_diagnostics.json",
+      "sha256": "d38b91595731537b24b79c75c0dc98dfc84bb812aa5aba0dc38c64000036b721"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/events.jsonl",
+      "sha256": "3393d0693ef5680875d33f95616b86ab6d8eda867a0fa63a5c0a7c619ae937e8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/manifest.json",
+      "sha256": "1b914ab0d1bb454930c60b77a2157707d788aa2560a24af735561a5d47c97b59"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/replay.json",
+      "sha256": "132e5ec2ee4996dbb1dfa10525457b8be9bd1b2c17f6f93588d7cb579169f03c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/metrics.json",
+      "sha256": "946d03e5ce2f30e6f61b7d8869b8baf5d457fe041d66f2d45f1784e4cf28a7cc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/narrative.md",
+      "sha256": "1ef7c814b5df135fca67373cf195f68dda03c97a2ceea96236bcd3c3284a4f3b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/episode_explanation.md",
+      "sha256": "6b03c2a2c627d14d2f3a685d508d6319471212be02c50561f2f3faec09c16843"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T214946_q_learning_s10/transfer_diagnostics.json",
+      "sha256": "fd92f5c0d3e6f34faab951a4aa0920b5b1bc1aa311681638a6d414b36be99311"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/events.jsonl",
+      "sha256": "e186fad2addde5d7d5af8c4736335cf82bdf1a8a2275c491ada954970e575ab3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/manifest.json",
+      "sha256": "718f37e1ab2b70116b9b390056397f839e668f94bfb79cf2ce63be46c7ecf1f9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/replay.json",
+      "sha256": "bdc7b6f7000a0238075912d1eb743c65aaf0ba666ee99bc5c5f365539deba4b7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/metrics.json",
+      "sha256": "16a78c1ba243b09737226d06706f3091f62e425ce00ae547ca39d7d6f4f94abd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/narrative.md",
+      "sha256": "b7fe5a0837b220368bc7fbd5f042548e8e0ee3fb8f653bdecedbbb9b1494aff6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/episode_explanation.md",
+      "sha256": "e26bc76cd39a0a20def77b44dfa1983f131d4f0e2e3ba402b037b025e6eb5164"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215021_q_learning_s11/transfer_diagnostics.json",
+      "sha256": "e74a38fd9ae58111d3364dc031250c79e1c15085e854c25d7f2868c00b101968"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/events.jsonl",
+      "sha256": "ddd755206ed3af2da65d79ecf9acf146548ee132b31288572d80dc840ed62ae6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/manifest.json",
+      "sha256": "f883ec92ebbb500c444d5a261b1ca802158536cadb17cd851568e9390c62d808"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/replay.json",
+      "sha256": "38ddf6b03fcd5f3a10e7746fee8de001e04032f2732d30682cc00c769efdff60"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/metrics.json",
+      "sha256": "e5897a1ce3f6aac933527d1c1ff36900a32b9d1d5ea0539cfc4a816426fd761a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/narrative.md",
+      "sha256": "d4b6440fc60db32bc37488bc9bec410862df3f22520ff338b211044c2a991e81"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/episode_explanation.md",
+      "sha256": "a25fe65b7434d3af287e37107eb2cdc76bbde522147e6c6c84f02405f13eaa6b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215057_q_learning_s12/transfer_diagnostics.json",
+      "sha256": "0e4eb451b0451545ded84045c7d85018c6b4fb7f72ff702de14db44d853c0a93"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/events.jsonl",
+      "sha256": "7005ecabc1cfbbc39318a1f647e7222a5bb028f952d471c1f41d76da88f53872"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/manifest.json",
+      "sha256": "14e09b031a1bb40ef1c04f83c851ff38370e0a44c072c5ef34dd2090f0cc038a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/replay.json",
+      "sha256": "9a6d1437b81d58726719928adc07f19a2ca46eac4d5b6f06dd5d1622b770ab14"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/metrics.json",
+      "sha256": "5f343a4ed681e23e51e73b5bfa54783e58b28d5a8994784a7e90240eeb98947e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/narrative.md",
+      "sha256": "d9ddff7c9722b3cc3d54b5bf4b9a3886f452522d83145fc0abfb09b2ae01f8a3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/episode_explanation.md",
+      "sha256": "3af35b10a8c4312748c9bbb164487f58f0e5b56eb31c8113ffcc3c8bb247a42c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215133_q_learning_s13/transfer_diagnostics.json",
+      "sha256": "b7ac572eca5304442d05090cbc45ba8e34fad324eb07e1a4751310d944398be3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/events.jsonl",
+      "sha256": "c878abd70ee89b45c4f155b17e5133202a82bcf4d0b8ad54030684a81735c255"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/manifest.json",
+      "sha256": "1aa23b935f2902d67b76a2bcaca9d6ef6463a339aa498a266a6fbae09426263c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/replay.json",
+      "sha256": "fb5d8d16d3a55cc67f89251426d07701f90535864a735ab13e2dfa38baaf5085"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/metrics.json",
+      "sha256": "7644ae068677d95939c330cf9ed7fcf72668db480483a2c4deda4bc3b63eeceb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/narrative.md",
+      "sha256": "135dae97fa702e3c47754bd3fc6c507d038c2d03a611322826c10fee816149c3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/episode_explanation.md",
+      "sha256": "c6c0a69a61089b0db7a33fbf24e4b0a301bc77aff882a74b4fd07e5f44c87c75"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215209_q_learning_s14/transfer_diagnostics.json",
+      "sha256": "52878474dc5db7ba8c7ed76b93a3212ed4d46348adcb4033043f481982a9c4b1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/events.jsonl",
+      "sha256": "99c80f7f2d16644ffa600aaf13b90ea7c161acde738e2f991a33326ce5c417d3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/manifest.json",
+      "sha256": "6848c799d4054f5060b8044947e888d74ee24c9858c93022f52e6b3e064b5b83"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/replay.json",
+      "sha256": "8bfbba6d2cc9922d98b652890aa70a6cb8f47c32dcb36213b519b0d568572a21"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/metrics.json",
+      "sha256": "9a121666a397e4a8026411a44a355c94fe401aeda067380e498a739f3f41246a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/narrative.md",
+      "sha256": "20cddbe24d864cd2500aa2f0edd81653c1788bdc6d863b2431f602e771d656da"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/episode_explanation.md",
+      "sha256": "2cc1551af8832805bc7bb0a14d6e509dbf12d78feb71a805296e86af2acf6e55"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215244_q_learning_s15/transfer_diagnostics.json",
+      "sha256": "886db190fefac8e872f0a31032d054e81c7933d1ced06d04c917e69eff6ccee2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/events.jsonl",
+      "sha256": "6d557a1291ab7fd48ab7d917912faaa65bb8fc7464afcc02eb5400987d24f5a0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/manifest.json",
+      "sha256": "62f86df1f5357792fb190f9f6db60a9d0418d5648dba346f5406598a7a655683"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/replay.json",
+      "sha256": "ffe22e10ecfb718fa56e74fd4d9a541211b202b146fa10b17eee664b8dffee8f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/metrics.json",
+      "sha256": "52515752be5a64f638e169b72da1b1190c71cd5914926498d71fd53a79cdd50c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/narrative.md",
+      "sha256": "3fb484df983a820dbaad184d676f71fc090993cabb8c91d349ae505e1f203485"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/episode_explanation.md",
+      "sha256": "1b3fe4f3435959f1a9fe10a8017e988263cf6f439416506e8d5b4f2aceda3232"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215320_q_learning_s16/transfer_diagnostics.json",
+      "sha256": "bedad7b910352d9008b0b91bccf53940393aad48ef8f0b07b30c1abf127cc427"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/events.jsonl",
+      "sha256": "2194b90aa24049cc8324527e3dcdf1035e99d7d6902799534ea1dfdafb809688"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/manifest.json",
+      "sha256": "4d17a99097fd530e4df58081f784db08590a6be90ddbf058d99dd8a49370f823"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/replay.json",
+      "sha256": "1884624b0bf3d9cdf1bb08e63f134d17543d9f79315e2475ceb09530f342a8db"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/metrics.json",
+      "sha256": "6c5c2d6d283a819c60ac5216f3581e729f328e4bbef6c1c653be538862054ea2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/narrative.md",
+      "sha256": "93db0f8d48199b7d80086f812fdeffd6bacbbd201b53b15d585c07b3c11db44a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/episode_explanation.md",
+      "sha256": "9798b53334de006a00de77984bf70c9feb3ca9226d27869f594a4649742fbc54"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215355_q_learning_s17/transfer_diagnostics.json",
+      "sha256": "713b9ac1afed683bb1d784045ecd012aa8ff6eb7dca1cbd115e6e2de9d116bd8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/events.jsonl",
+      "sha256": "0e7dba23837a1970c20b936a447bf77372040ceeac2ef088b404ae11744a5f5f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/manifest.json",
+      "sha256": "7fc7613d8a7202392b7e3d57e25b97a81849b1f42b6e95c6b93beb53d368ec6f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/replay.json",
+      "sha256": "7e29470f53f37953963a1c5d1522040e3af123857bd36f33a89cdc2ffe809de6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/metrics.json",
+      "sha256": "97649c2f51d20d492ed4ddab0bf69aa2629eb621a75dc638ad955b49ebf8c080"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/narrative.md",
+      "sha256": "b1273e3b44d26aeafa391396081c852980cc8432c7629a66530c4326a3056ee7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/episode_explanation.md",
+      "sha256": "9d707763fdf331c2d36fba9fcffe6268da521a6813a87cc95eeeecd6ffda93b4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215430_q_learning_s18/transfer_diagnostics.json",
+      "sha256": "7cdd0c595e12be2e0d55144967a36682f94668a566645436d2c2f24a8893a344"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/events.jsonl",
+      "sha256": "7e2eac0881a043128cbfbbe435878a99f8ccbd7e5a6096c066a95c5eeba4f938"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/manifest.json",
+      "sha256": "b917cd5f8b9afcad923fac5d1216dc9795250054836383cffdddfe5d24fa56bb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/replay.json",
+      "sha256": "f936e9b096c82de445aba2916edd69e0fb1dbf8365b1f2dded78885a49b0ef5e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/metrics.json",
+      "sha256": "c0c0358bf984453cf782bd180cf7fd650488ae7f34065ce15aee1f52f6892c38"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/narrative.md",
+      "sha256": "6779d4ada36bad00edac883696d4cb675e0bc4f0cacdcf9cc4843d742677cbe4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/episode_explanation.md",
+      "sha256": "5c2bf00e5db626e5c62561abe8f402ec8efac6b55fc972f2ec8fac2549400a40"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215506_q_learning_s19/transfer_diagnostics.json",
+      "sha256": "53dace104fbaa00c7ce27160e94bc8dcf8839d6605e46386d3f26a33380f8f95"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/events.jsonl",
+      "sha256": "f66a5c0a33cc96257fe5eb51221e9d00f6d55fc2a5a9d7df0e18983e42bf4625"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/manifest.json",
+      "sha256": "897f4f217b9b43f71ddde05e7670914a68956977fa0ff4ebe49b3f655452da7b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/replay.json",
+      "sha256": "d99d66c001ab33fe831ebbdf4683311f45c5f38df641e0e7edf4f22fc4532fad"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/metrics.json",
+      "sha256": "2e03d9537d8cff0140015f4b76636f7809ee4e383bbb5f2c4f7798292b4676b2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/narrative.md",
+      "sha256": "2224c409a891b116b96633381ac566fd7a0ad181038540a15538179cb9e946a9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/episode_explanation.md",
+      "sha256": "62f786ffb2088cd72084a8cada982e78d6c47ee59dd0930ba3467ccc36f1e07f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215541_q_learning_s20/transfer_diagnostics.json",
+      "sha256": "14ab541064deac4973cf158648afca602fc976e1b467c94b40a1fe587cd768a0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/events.jsonl",
+      "sha256": "302f03dd22bbde2d53f5566d383dbdcb0cc560f6745d3948e14ba57cbdce7810"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/manifest.json",
+      "sha256": "40d9e1d645567c1091296c15eee4b37ba90e43ae41362071780bccd13b8be6e4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/replay.json",
+      "sha256": "8dc74d53055cbb497d7e7af620d841cb6c30c13e3f9eeda17bda07298c1e41ec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/metrics.json",
+      "sha256": "5e4e65419921b3a20a606b62ac777c120502d004c88014fb5c01129417c10745"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/narrative.md",
+      "sha256": "c73c046e2d68297fc613e4bd44879219cbc1f6a9bd9c644456c27e64c68e89ab"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/episode_explanation.md",
+      "sha256": "e52f70e4a9729e7a840ca6ba89e570455a00d9002326d87b482a91cab07286e0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215617_q_learning_s21/transfer_diagnostics.json",
+      "sha256": "eaa0c4ab41720389ce1e6e3faa22e8c2e460695099f20c81f7be62bd547e7733"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/events.jsonl",
+      "sha256": "631a113c066c11c16dcd42388b4148501e0adcc151743f070d7a1b56b8df1953"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/manifest.json",
+      "sha256": "301837e8fdfb763d9098c0a045d848cf06f70a37920e1fff8b62b9baca802015"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/replay.json",
+      "sha256": "f4847a623ad257d21b3b39838fc449c35788e6c2d5b87404b992c8ac03df23fd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/metrics.json",
+      "sha256": "5f52eb8d72bc4837c4df2a743843ff81ef735f8e38474d65889ad594ca336a2b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/narrative.md",
+      "sha256": "192951786330cb8725c855480cfbd3d7ef68728a794038d00c7902f6cac767f3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/episode_explanation.md",
+      "sha256": "2629649e59484d8604878881b70b39dabca1d443e9e1218570fee3d6eacc1625"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215652_q_learning_s22/transfer_diagnostics.json",
+      "sha256": "628b18ad6711fc689b8b82fbb6037e0362d6a0ca71b68ae74274cc4b3cbecc21"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/events.jsonl",
+      "sha256": "b41a46f7f3e6fec0fd5b28a14cb4581c6fc643e2d8c054dd6ca5ccbc14a68306"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/manifest.json",
+      "sha256": "4a9c20ae3546db5e18f31f100eacc8a331146c7d79d65516c5e63d01d81edeaa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/replay.json",
+      "sha256": "3e02eb8d07d48b0df160aa3d3f1446b7faebd5c29a738aaa619b2205447eebcc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/metrics.json",
+      "sha256": "3da610af088bf1f04067a4404d8a41e9a53b0ae53e712e2081da56ab11a2aa35"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/narrative.md",
+      "sha256": "b9948ec3abaad237e62255e424f0059a03773eefc8327164b16ee4d2ff09a0ec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/episode_explanation.md",
+      "sha256": "0d467c16a1cb14aef8ec1d15c46acbd7d41eb4d16b33c98dfd56e758a27255a2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215727_q_learning_s23/transfer_diagnostics.json",
+      "sha256": "c67bc4e516d04f7d4ac77254e493d7ec473a1396ef042bd60a6d1440d707245a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/events.jsonl",
+      "sha256": "cb7f5682c4005dcc7069e2a454564924365039d047d8f34b39df79bae66b4612"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/manifest.json",
+      "sha256": "1580e50936ebc4729ea3b43aa9b768fb524eab7e01968b5e75499ed423c4aae5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/replay.json",
+      "sha256": "ba3ef64e0613151efa18084fd40ee62d31e38b2e1c69c5056d22918fe44c6b08"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/metrics.json",
+      "sha256": "533762cd9c30f174d43846e079a7dbf062e6cb024289172c5f1621f5a73c63f2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/narrative.md",
+      "sha256": "2f67d99b20650bc1b4a69c57d4bdc81653f5f885a3024ac1ba1a3387668956c7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/episode_explanation.md",
+      "sha256": "84eec719f6d73c4d255c64f95b413cf2ad1750f5d675c8f1947df58813cb9d4c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215803_q_learning_s24/transfer_diagnostics.json",
+      "sha256": "1b6d3c343d91163f90efa2534bb6ce0649903517b216f0a40d073f62f936bccf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/events.jsonl",
+      "sha256": "0d8bf1ded7eabea71f3504390397ad3c9193e31f8a7bc3b62d608acbed23dd61"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/manifest.json",
+      "sha256": "eaa62832e1f5754dad4f4b7be5ddabdedba85cf1b7995483fae599133d67ebfb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/replay.json",
+      "sha256": "b7f839af11e47503eda2a5f3b9c62a7e9455dcabc9e309cb7d77c5e974103ebc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/metrics.json",
+      "sha256": "46c4ee4fc3edda7e014a39d37d05c30b385ef44ca5ae047b9a50a6d62ea3c553"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/narrative.md",
+      "sha256": "d3a2d8c7c8757febc4699db967ffa560bb9f2004e1ca0978083bd67e1b28c9ad"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/episode_explanation.md",
+      "sha256": "47550c749d6b86e0d087c090c31e80a77d3e6d46905c075199d5b8da9dfd579a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215839_q_learning_s25/transfer_diagnostics.json",
+      "sha256": "3a270ad3e2b57c8f99070f6996d0a306a54f9acf2350fd4c7a9d59daaa32055b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/events.jsonl",
+      "sha256": "cc6ae53ce1aa1cd4abf789bfdc764df842f46b01f92795760e8bc33c3f9f3ecf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/manifest.json",
+      "sha256": "b7c58fedf561332346e17216b4c7fcb2d3140285f5e302c8443e8a36f6d4ceb7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/replay.json",
+      "sha256": "cbc055be992c902b4315d99da080b1da6d3a676289d4185af99ca27a825ac3e3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/metrics.json",
+      "sha256": "c636869866e24c912643e2694a1b05dc511d7edcbcaf6fe142e5000092430c8d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/narrative.md",
+      "sha256": "e7628097e2cbf48b789f370f92b1e4cc02a7819700cb8128bb3caf5aba0936e1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/episode_explanation.md",
+      "sha256": "605f505b5cd0278db11058961aa6f9e6fd56162538c66fe643172d3783036823"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215914_q_learning_s26/transfer_diagnostics.json",
+      "sha256": "79b98224f29eb96c2e9258f7d74c42c65d31dd042cf553f788755120e26231fa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/events.jsonl",
+      "sha256": "5ed376ad2f7d02d8eea8ff1ecac3ac1966f26aa6cd0993f73a492598e1d71968"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/manifest.json",
+      "sha256": "9aabd4d64a5baba762b9c186981f5170fa41757bc880b772f2ea02b81bde6f67"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/replay.json",
+      "sha256": "e8567711acfeee887f00cbcc726931e4b14e3e5f1b9b3e5fae139df2e9b3ade1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/metrics.json",
+      "sha256": "d8e381837c875115972110b7ccf851c7341bb8955596a0eda4abec4f621d13f7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/narrative.md",
+      "sha256": "0a26bad8ae2c6996d621dd17ac874a628a680c171041fc4881d07b6a817ac997"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/episode_explanation.md",
+      "sha256": "59dbf2e302304d7e40b8c2f1630e346d417a76dd3231f9900382b269fd19739e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T215949_q_learning_s27/transfer_diagnostics.json",
+      "sha256": "eb2ba3bf6bd6be2f535f30f21e43f1af0c4dd4f35f72503131b4844aa9ecbe1b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/events.jsonl",
+      "sha256": "f352461e609f661d4cf107e92ce35f0a256e3112678c09c314e34711a20aec5d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/manifest.json",
+      "sha256": "cfd1158d17a4345d6f4ab614c5a2e1ecea3ef897fe1c76a33507e537a2d0e9a5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/replay.json",
+      "sha256": "160d37871130288943ab90b846a16349554eaa3e940ad41cf9f214a8f2445ed8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/metrics.json",
+      "sha256": "c9fe1509f0d77b9b27d0038c93bf41e882ef52de9c7b5ff37f1b6bc289d83b50"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/narrative.md",
+      "sha256": "eb74df97a650a33de516a7a32e4e616ff058fa19e48f795c2093f929c3fccb29"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/episode_explanation.md",
+      "sha256": "79ba5f8520f0a22249d02911037825144fd8787ccf9786ea406bf7f55cfa7883"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220025_q_learning_s28/transfer_diagnostics.json",
+      "sha256": "1ae9ce68e0ae0852424670c56971b66d48d9304d2f9f67d1242d16d3a54b076f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/events.jsonl",
+      "sha256": "ffbe35e5fd93b2cb8223b097725a62e8699c0177d34d6b59b4edecf35b71b6c7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/manifest.json",
+      "sha256": "87e6a2f1aed658a2909823b6e3db0f67ebac7afd874cfe75a39f6a0345b77491"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/replay.json",
+      "sha256": "de3dc603cdd847a2af5b643e45fd01a000545a6e8154b8263c4287c99da9fcbe"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/metrics.json",
+      "sha256": "6ea5b7f0795b3170164c50966b2f9e229aea37be3498d27ebcd69b7242191d8c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/narrative.md",
+      "sha256": "d854731b5dd674760d2fa5a2d3e67babab93b857d8999fb3a3b0c64224e2e355"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/episode_explanation.md",
+      "sha256": "14d72b9e435ed2db6ea1576500b5efb9b59176ea4f01f080316225fd2fcd323a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220101_q_learning_s29/transfer_diagnostics.json",
+      "sha256": "9b790bd8314e31f38d5740dd0544a1a99a6d3932236ed0fb5f132390ae545353"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/events.jsonl",
+      "sha256": "cf8624c5ea04627e6e6b62fc303e55910a6f2343b7f95489bc637c12d2bddf7b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/manifest.json",
+      "sha256": "14e2923265da4c263a9d01a977bd29a7e3eebea1ddca15c7323b6098e73da3e8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/replay.json",
+      "sha256": "696cbb69c272c354e968cfc27cd1f8712a23b7249364264f1245d1bbbc321dfd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/metrics.json",
+      "sha256": "16561eb86cde91ae64592301eef4dc8f66057e1e51ba0b8197d23195c969e3b0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/narrative.md",
+      "sha256": "7052f386078298dd558db7b5f08333c79d787e1cccece8bfef266d54b3b418fa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/episode_explanation.md",
+      "sha256": "f34236858edee81c8630dfaf2503ed523a4bb731d38f5170853098bc587a4038"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220136_q_learning_s30/transfer_diagnostics.json",
+      "sha256": "4678e4ab8073d0bfd2c3223ed5e8217e59cc733e281a20decb3211025802604c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/events.jsonl",
+      "sha256": "0d9a8e34afb961cb469172319201a9cd38f0c885bdba21ab6216f413cb33592a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/manifest.json",
+      "sha256": "672afe4dc97b6edb075261ec44da31f785a24a25bad6ba7ba5c78853aad952e0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/replay.json",
+      "sha256": "67cb0e47964484b5085163a61bb536727cf5ba73d5edfefc7893ab2444b0109d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/metrics.json",
+      "sha256": "fd339bfccd7a8ee92506b218bb46e90cdc081174fc90b219006a832752c9901f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/narrative.md",
+      "sha256": "e77ccc8db0ac23acbb8bf51cf4785478973280686fee0e3aae024793ed98e2b3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/episode_explanation.md",
+      "sha256": "9550afed04f9c80fa400d1246f29d1f50d8cf9b83983d4184e24f1018920f80f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220212_dqn_s1/transfer_diagnostics.json",
+      "sha256": "8715f74ce8b4dffc294c97785557c9d91334c7c7ec8760b2bb5a322bb10b7696"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/events.jsonl",
+      "sha256": "0efbcb5acaff1a7b1d5fff7c69f25f6dcc307cf04e53c1bcd50c9d70517a9547"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/manifest.json",
+      "sha256": "37a6e16d7a79741d86260ed5bd8ec2139dcd7b3f0d2695269a19afaae0cf44ba"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/replay.json",
+      "sha256": "9f398976714bfcf837d68718581938e23c1f420ecf4b9c140fed0a35c7bc90c5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/metrics.json",
+      "sha256": "cf119d519e3ace28d29a32f615e41ee174fafc046e31104f9751c0c712bc8252"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/narrative.md",
+      "sha256": "e07caab0a98b7303c3f09bc0b6bcc46223923273d1b5e1956402d4b66d930ccf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/episode_explanation.md",
+      "sha256": "986225e8e1943445ddf6819f8ddc766a562bc75941e7091390c2f7c44b9b354e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220244_dqn_s2/transfer_diagnostics.json",
+      "sha256": "cf1f8eee69e99c8c03ae6032bc2ddd0a9c69b13ed8a79a79808e442972758e4d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/events.jsonl",
+      "sha256": "36f5e836bc195b27567630a1c155acb86b0f20b8f26e9d463de07f1936e3a97d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/manifest.json",
+      "sha256": "f02534e624e5edc245c0e101816258c558535ef4606d305cbebdd8e7639b4466"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/replay.json",
+      "sha256": "b2fe5472e5f61103e1ce85d7f9932c11b476b1d9e74ab72ed5115e3bfdce562a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/metrics.json",
+      "sha256": "2ccb78eae0f1439c37f5dbf94b0ffb372ed53dde3a1c82bfbdd2f2048c1729e9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/narrative.md",
+      "sha256": "dd694908a4472743f16b6300e2e57074e4c2d1deab1f50d83b2e80c264fc49e6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/episode_explanation.md",
+      "sha256": "d06d61d757d4962131b68a9e5a713d0cb333bb01c284298b5734b812ca14a8aa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220315_dqn_s3/transfer_diagnostics.json",
+      "sha256": "181014ea3433e9d52faf21660950195b089e0e436c24c1b451fe78ed7c0575e8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/events.jsonl",
+      "sha256": "7287b50213ee978ae6c475bae2356c575b1c48de3458dcc7b7e124b189f6368f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/manifest.json",
+      "sha256": "81f0c1edde994b1ca6b58de8bb68e17ba8f3728dd85cdc8a34e036965d0d796f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/replay.json",
+      "sha256": "04cd04f125fdccd3d26ff770de182aec19333f33bac8d19aff2916b2d8931537"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/metrics.json",
+      "sha256": "1bef269c0330acd7be7be02abdb87a0546e496549772e722fbb7b39fcf41249a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/narrative.md",
+      "sha256": "107745dc8727fb7f7cb86f0203490399ecd1c328e300717388bc102f7449e0e1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/episode_explanation.md",
+      "sha256": "ade0fd0f1f05450867157d2ca76443880d41ba39538ca217608936c222cedcbd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220347_dqn_s4/transfer_diagnostics.json",
+      "sha256": "46bc048521b15b0f3011ae1f512ed3f8121d83ea8ea0a1cb3db2683f49444edd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/events.jsonl",
+      "sha256": "da7218c3f8278756245b5c6415463b34d178194f198c55ae1c03cb2478362d29"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/manifest.json",
+      "sha256": "dc8906fc7da291faa4562ad55b47d2375593cfc4aaf3b210c2801ac6b0449a7c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/replay.json",
+      "sha256": "e756ac56dcab6ed0cec5fe73bd3e07f297a620501efc54c85c5531e1698870d3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/metrics.json",
+      "sha256": "81d5327d60bffbed0f6ef02c23aa48bfe8aba14f352436f4d3b992711739203a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/narrative.md",
+      "sha256": "650da6254efd0ae3da8116eb8ed7776ea6a78a08b97c94471a0abf556e054bf1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/episode_explanation.md",
+      "sha256": "8e64a7af1c9948c01057ab4d90bdc0779a329d34586b7ef79e2f9eac5922e2e5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220419_dqn_s5/transfer_diagnostics.json",
+      "sha256": "508ea58a90575291da9d5b6bb8c58e4ced4dec098f41a58d56d4a222b10b16fd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/events.jsonl",
+      "sha256": "5db526bbc4c1662d985bc09a95387d591b265bff79d663c7233dbf08027ed1c4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/manifest.json",
+      "sha256": "655b24fd7204d382d8f0bedebcca7cdb3adec8769a3316a4731b39b044368264"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/replay.json",
+      "sha256": "fe95b7d1ee014e7da88864902ce00d3853ac15f58dfa9ba0d114babb7e858010"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/metrics.json",
+      "sha256": "a2b348130689e5b2d6d42a8f92196aa7619a7e4dcaa5d77b2b00972ef98e5c7a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/narrative.md",
+      "sha256": "7b5c00f9741a3a87803382ceb9585121107aa161c7aa0e07072d0605a859fc5f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/episode_explanation.md",
+      "sha256": "a106402e984e42a6ac1e34d991ebf210839b2ea13ac91e1a93906adc4f7cc399"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220450_dqn_s6/transfer_diagnostics.json",
+      "sha256": "ad0dead9fcb19d9281e11de55738ac90a6264b581eed37914e17c22ed3dbd398"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/events.jsonl",
+      "sha256": "78675830d66e3564e1bbd7a9a5485fceaf557584ac16a0b730d86305cf0fa4dd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/manifest.json",
+      "sha256": "330da4002087d8e5af3eb59b75ab32dcdf7849b62c66c1594edd30f1c789b09c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/replay.json",
+      "sha256": "ee7117fd538c598cd0ca42715e0aab5fd8ec0e66fb29b5cd5e2ff3a24d4ab187"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/metrics.json",
+      "sha256": "19a4edaf2a9762eae680ebe2323eaeb9e2dfeef12cea23ddfa174cafdac5d219"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/narrative.md",
+      "sha256": "928a9fed713fcff62c2df1eed4472303454fe884c2270022a980cd9617291936"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/episode_explanation.md",
+      "sha256": "dc785ae028a8490511b104e9cbba6ad9e3967a5f1009a227bac2bc45fdcc652f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220522_dqn_s7/transfer_diagnostics.json",
+      "sha256": "b45b437869b56ebab6a381f80364f0ac2353dfe78daf5c288178e29401e2e99c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/events.jsonl",
+      "sha256": "b1df74b641aa5b923d60210e997354061352a5e2ea95cc3150fab2b76d2fb0d5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/manifest.json",
+      "sha256": "3443b44364b09876a7f755f4143b959941d1fdc8ae972916dc0a920b4b31762f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/replay.json",
+      "sha256": "4285bfe748a267175b79facf861d40c8b3a535adbc2b4f3b4e6900c8ea3f4a63"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/metrics.json",
+      "sha256": "a0c8f7a9716f70f6a8c3ddc91a2b203b861c7ca6b27c388a49496789e96c3852"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/narrative.md",
+      "sha256": "1bfbfd471cb21c72d1c9f50ea95ac4b7ad0389c2a29ebae76c824e9fca9a0494"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/episode_explanation.md",
+      "sha256": "6410f1568f2a38e842dbb01539112af3d727a9bdec7e8d6e8ec2d069b280bb78"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220553_dqn_s8/transfer_diagnostics.json",
+      "sha256": "2b65158e4fc78ccb42dea83ab225c80e75d7e92f06d584efa547d124009648c1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/events.jsonl",
+      "sha256": "51d3f7763b0c7b57785d27821a138c3896ec6c5790d7110548631759fee8bddc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/manifest.json",
+      "sha256": "66565e93949530fa4babe3b3b208136d1d4d058fbe9b6afca6ce7d23bb8c45d1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/replay.json",
+      "sha256": "fe2553390bafd5e7803c1e488fb2a438ae3d1d1fb469ac42867a8474d04b9adb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/metrics.json",
+      "sha256": "c6005b9f0958b5a75acb6e9041d32abae3eb3d24d2b368895974c846cb52dbeb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/narrative.md",
+      "sha256": "e22fda8441e2aabda00b6efb88fa3f99369eebcafb20ab6b8627ae3e18c80532"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/episode_explanation.md",
+      "sha256": "ff8a263763b3992f81bc1aabc60e2983417908af5305f268c716ba0572769783"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220625_dqn_s9/transfer_diagnostics.json",
+      "sha256": "280e507c2e27c08317aa36fa4e8a27b88cd91bc69b2e3c17c18fe7cb6b3532d7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/events.jsonl",
+      "sha256": "b10246ef0a3a6629d61f403e49b436e444c4e7ac84b0e3ba68a30996a8f9cd5e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/manifest.json",
+      "sha256": "051430d20efa874ea71c1ff95ab70689577f6a13f0a6292cbe9ce43231f2dfab"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/replay.json",
+      "sha256": "a27b5352285d83324715c6af86a605da0f9cfd3d0e78be59f2f44a4144dbba55"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/metrics.json",
+      "sha256": "f5d986ddef53571667b54dfd2d42c96cb59ed6e5ca1629f376fb1db84407e488"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/narrative.md",
+      "sha256": "4c0079596b9981697f739c8e51537e87aa8bad02866a94e837aa4292702fa416"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/episode_explanation.md",
+      "sha256": "161f0cd4ee79bf8a18ad22d2540b39fc7aa1ca468e5882221183105d012fb337"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220657_dqn_s10/transfer_diagnostics.json",
+      "sha256": "1176d2bc6daaa213fbc3644fd1dce53664231fee36a8057c86dd6ba153b4e2b7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/events.jsonl",
+      "sha256": "05f511c2303f2d107149c813126fc3dbd856825609c0b94e6d6d5ce6da7a4b4a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/manifest.json",
+      "sha256": "cbda7c4d2890b6ce3db957adf286b2f5521071627e8f26bebf9cd9d175165d60"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/replay.json",
+      "sha256": "9cb943f8332af28ef85d1a232db1f06a95adc59f385a08f446cc79f2ae894a08"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/metrics.json",
+      "sha256": "20e4a1ef09222604a5c13a084d7473ef5be5606393f3a99d9e8e046bb0ce05f2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/narrative.md",
+      "sha256": "5561bc4da97b21e036e27c67fe4d3dbc94b4b4a9757a29ecf33af4c4087fc115"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/episode_explanation.md",
+      "sha256": "35560255ff8ac25898305b84eb04cb9f5b4505ef708d3e8bbc0c00471d79946a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220729_dqn_s11/transfer_diagnostics.json",
+      "sha256": "6141aa319363b97bc8d4aad144fb32d34b142ce3484c60becb7068d21a867b22"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/events.jsonl",
+      "sha256": "98ebdf49d72f9561f8dff29ec6cf830c7f75d11d6862879637ea5e0ecb476302"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/manifest.json",
+      "sha256": "63dbc0757355b3a3d12a7798332b3c96947519be9919075905620a861db4a20c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/replay.json",
+      "sha256": "f4a5870c232e38bd53702a3e5a4fa7da79e20e0db9cc006feb0fb43e17e9bdf9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/metrics.json",
+      "sha256": "5a91335b3ef94d61091dd5328ead4d430eaec900053852ff688a70e6b3737781"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/narrative.md",
+      "sha256": "5c2d6e3f2c40dff658c25648028e1be292640c518d3a2c7511e44687875a00d5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/episode_explanation.md",
+      "sha256": "d9e692fed46c572a863d5a1ae8295d4f1bef11788220dbc9df052dd8c6ca3552"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220800_dqn_s12/transfer_diagnostics.json",
+      "sha256": "062ebbd58fd79041e0c0e1ad324c6b8661dbdbffb56bccfce8f3f773a57b520c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/events.jsonl",
+      "sha256": "ebaf32ea7b00edd73977fbd341e27a00c2c979af382386a0ed5b3d3943b6ffcd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/manifest.json",
+      "sha256": "1513c2a2abda579d06e0c7fcb1392547f136dd0b0c27c48b41c4ee27dbda47d6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/replay.json",
+      "sha256": "73ad41e4eccaaa705ae56504f2085787be45d5e9e713e75ffd4e5ce12678afcf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/metrics.json",
+      "sha256": "7f2900d78a924f03cf34607efeabd510e56f1d9ccc566ef29c48b65e9d1dcc5b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/narrative.md",
+      "sha256": "7fd54d2cb6d5c8ef1e00325168aca7ca7f866d28b45b8ebef2f00e6ba69ca475"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/episode_explanation.md",
+      "sha256": "1eff2572b059ebb7f64aa1faa51f6472625d9886ca41254511f42217d6403154"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220832_dqn_s13/transfer_diagnostics.json",
+      "sha256": "88855a35210ae6e3b2da12b7b1fc5b91e7d80ed8b2f58cb31757255e087f5473"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/events.jsonl",
+      "sha256": "dc7430af2b4d85cc101b018dc24666550f10c668584701622f08795421641a7a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/manifest.json",
+      "sha256": "588cd42d943346676793a6370df1c551bec287b51d7349ff1b1c43e608923b53"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/replay.json",
+      "sha256": "2e1b0d1c2988b007265ff12ae5a9ad6e91f31ce0c36934185b3fb67365fa31d8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/metrics.json",
+      "sha256": "ab85098c575fda0cac3c354238b038000200c7509257e39c5312db09aee72005"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/narrative.md",
+      "sha256": "93396ac4674471afd49a46877af53e5b5eae20b3c2d3d7049bc3595d9f21ae69"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/episode_explanation.md",
+      "sha256": "53b100f357cb2d0a9843d81146b8db94a83d296d732ab79949e72979f6b288fb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220904_dqn_s14/transfer_diagnostics.json",
+      "sha256": "e3976a26c80e46014f1371fdf824d0ce896e853b1110632e2d1b755b0e8e41ac"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/events.jsonl",
+      "sha256": "463cdc18543cd0a7dd8621d63ee59f46bda577459784f14822fe2770f3383c13"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/manifest.json",
+      "sha256": "dd37b3b73c1466738ed9e745e56592caf702d7a1d0b1ce5e2cb108affbcf8916"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/replay.json",
+      "sha256": "d44dcdcf5b4fd7e4a3206897c565570dde2d6706d45a2813e669a453ce3eea05"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/metrics.json",
+      "sha256": "8d64e8bbf7fd0b573b8e9872f55fdfcca47dbe23fd0a8cfc8b5de21b26c736de"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/narrative.md",
+      "sha256": "be60b3ccba33ee1125c1fa122de9a0ebccbd37049198badc1aa5dde1129fe101"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/episode_explanation.md",
+      "sha256": "090fad524dd490f0b64a340e5e67d133cc1e8a0ee7c30e97f140f1e346d54b8b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T220935_dqn_s15/transfer_diagnostics.json",
+      "sha256": "1a6939dc868e560ca224a7b51a09b86c82d5f5185699f4cd293347523d760c22"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/events.jsonl",
+      "sha256": "4de2fb52465fdb70490d9ad5530f3c905183ed4f81f8ea2fbe61e117e5df6b5c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/manifest.json",
+      "sha256": "4f3cdb5e20b4a752f3422285604ca34296e728b7446bad55a7c0a64f096170d2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/replay.json",
+      "sha256": "25f8b301cbefc808a1741280fb4859b38971cdde58c6c688677f48cd9f0d00ae"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/metrics.json",
+      "sha256": "6e316ad9e54408da9960b8d9c18b947ba88fe6b92c1c522bd1eb1be82b0fbcb7"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/narrative.md",
+      "sha256": "3258724f1832c0f85524841c717a6d9aafc9af0139fb4f14c667e471b825528c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/episode_explanation.md",
+      "sha256": "b193b00268da6f781da3c960934f742c1b19d3235f1ec7797ff21f1d515ee585"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221007_dqn_s16/transfer_diagnostics.json",
+      "sha256": "ba286a28daa09faa1db2c8a4d562b0edc2accc127f3a66b9da57c053b53a52dd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/events.jsonl",
+      "sha256": "ff850f444ea6cd66a2e579ad81844f18c992623f9fb65f8b7c6098f178a7f3ec"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/manifest.json",
+      "sha256": "04c0934d0ff26612a3aff86aaf58f6d16b066be038d8f67a862fadd334a05eca"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/replay.json",
+      "sha256": "5281bdcfec2354fa3b81a5461591ca2cd89c4d470cb9dd5afee497040d50a370"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/metrics.json",
+      "sha256": "42ad15a0d1b812a5673afd6edc425372bbd165609c58e0f722bf10902dcd069d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/narrative.md",
+      "sha256": "80a6988520b6e62a7c0cf34dafcff4969b27a0d33242cdaec6402236b225b4ac"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/episode_explanation.md",
+      "sha256": "190c60e562ba748d4008699244744c2be509d34e7542bf4bb02234a84e0f5762"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221039_dqn_s17/transfer_diagnostics.json",
+      "sha256": "19e27bd90fc026476a1af7f1305652d660400d6aef444e16fb0d45d9a0a0f4ce"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/events.jsonl",
+      "sha256": "fa5e6b3d0b65d3797f1218bd52660d0344b525344c22a7cbae348cfb26ef2e55"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/manifest.json",
+      "sha256": "0fe055ae5e357e7a971cbce3f3e8c1651424c143ca40bb374ae5987a94b78883"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/replay.json",
+      "sha256": "045b97de2e8f3e4d39975208cd267bed1cf21a560e933a26f6a933bc5fcf7c89"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/metrics.json",
+      "sha256": "a862bc0544fc78328b1ffd3a099f8b0966201528c489b92b52555932f6fb8747"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/narrative.md",
+      "sha256": "50bab16f33b76a5bcd6927b14ab5cebc16125f81eaf3e177e891e0696671f34e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/episode_explanation.md",
+      "sha256": "cd0a4b081b2889f2bb807837fae8ab895fde11558b22a9d8450667f87c76a7a8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221111_dqn_s18/transfer_diagnostics.json",
+      "sha256": "c9c9663192b1f8005adbcfc5c0e99731f73ba1aa46e55f0c5f741b0b686e9f67"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/events.jsonl",
+      "sha256": "5ded552e6e96864661b1bd926106a789e073191ea9b3af14da1be65e77f6cdaa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/manifest.json",
+      "sha256": "4990e984cd318a2945da8254719d877d48f1189fe67e23461e8bbfc0b53e3677"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/replay.json",
+      "sha256": "197884ec0c4068bc22b57cfa7ac8b1d9a561413424cdb3ad85b4a10816655a11"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/metrics.json",
+      "sha256": "4cf984027192db8bfbec8e44da24c078e98506a5cfdcb0f6c2c04a3463541256"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/narrative.md",
+      "sha256": "5d3c5078fcf2697dee64e0bd5d46312d5813fdd979b8695f9bc3a639bf26cc3e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/episode_explanation.md",
+      "sha256": "17aae186b3b5e849ba41f5938bbfd8ac961a53a6b55c7138a03975038531ff39"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221143_dqn_s19/transfer_diagnostics.json",
+      "sha256": "540010f5ea9218bc500a5e7c2f169f7d83bbf263117527f609041ba7ec871a55"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/events.jsonl",
+      "sha256": "9c7584fc148b168b705174e119e8c272f1bbaf02385db1ef2c9fe74be691cdfd"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/manifest.json",
+      "sha256": "b2c4365700056eaa2592f40aa6980dc17456205bfac1a9a1b2b604dc1e18eb19"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/replay.json",
+      "sha256": "47b55a005f1f9d3650b64ca0312d8d78a10bb8f5437b46ffefadb6455080ee3f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/metrics.json",
+      "sha256": "cf8fdd42ea4eac5913df8bc2e207d7c4c0bc7d9d0845dfde4f3cbf4e83ffe2ae"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/narrative.md",
+      "sha256": "b6db3d8092a7a8a1d76db42343e6a832a2b6fcf47c8a0c96ec16c40d6ed1f00e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/episode_explanation.md",
+      "sha256": "297d334bc346fab686f7453214cb2477890a8527be0e76f7fd5fae3afec8d0e4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221214_dqn_s20/transfer_diagnostics.json",
+      "sha256": "06357735931fb54753b5325764a120e4068c95ab7954ceeb2707b04932cf3a63"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/events.jsonl",
+      "sha256": "aeda04b4b9238ed475689814e7285cdb3a95852c557f410382fdff60b3d4c9ad"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/manifest.json",
+      "sha256": "fbbcb329d5a8ae56a39f65c54c2255ce9c80556109eacecac0cc949667ce4f2d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/replay.json",
+      "sha256": "65b0c2c885c4917497aa19bf8585bbc216ef55c07613d7a49570d504c3684af5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/metrics.json",
+      "sha256": "6bd80ab38d0c847d87cbad802cda80389d93fd4c44ef0468803cff65dbb19b6e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/narrative.md",
+      "sha256": "64a2d9bc65c97b21f14f02e9a25dbb25c919732f1030f23a23017973e5a15a87"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/episode_explanation.md",
+      "sha256": "2bf111b58ad197dbd3918091915944d5db2fccb2fff22228302f279fc99b6eb5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221246_dqn_s21/transfer_diagnostics.json",
+      "sha256": "9e60f23b8753e516f5eb3b1b704afe6d39c773abca4b6e4e3d962595f837eda3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/events.jsonl",
+      "sha256": "b678ae026b7a2521a016ee7e77d398b80cc3b715bc2330a2986e7ea9822d47a8"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/manifest.json",
+      "sha256": "b31c8d9ae6224a3084545914029cf7ed9b702a3db4e9ae4428db1b2e532c203f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/replay.json",
+      "sha256": "18418fb2100d75790a5a54982174fa42c2d07100c3f132d4a4ab9247e89ebfae"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/metrics.json",
+      "sha256": "84ce91f8028110a5b884885e4037c9dcf864de84900b397a8a74be62c60fd1f9"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/narrative.md",
+      "sha256": "4fd72440e305f604a39e0c9494112bb161eff2e5a7c88310e23476b6255aed5f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/episode_explanation.md",
+      "sha256": "bb1a5bc9396c858ede0d55510cb10deeee001f1a06e65443bde0858a98fa092c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221318_dqn_s22/transfer_diagnostics.json",
+      "sha256": "2bf04841843a1e2328fa0cd89d0dbeb102e3e2df6b249a4b8cae1514f369881c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/events.jsonl",
+      "sha256": "576b270e61ee2dcc3083f497f78bfd03e1619fb1244b756971ed2b007736174a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/manifest.json",
+      "sha256": "e91d5d061d80b74266a76d33c4c642df9780beae3217d23a46349a603efc6e8c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/replay.json",
+      "sha256": "268161541750ef9fb9c0f7d23627b8a8855b3ab7c4ffd497aa1c4430f2de84cc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/metrics.json",
+      "sha256": "7dcba0b3f383672db6deb3518b9c916bf5300b0f9546263dc6ce68c78918158c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/narrative.md",
+      "sha256": "066c5dc6f3b56a27b854040dec0a797557b7ef8f6a04be123e09664db1870955"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/episode_explanation.md",
+      "sha256": "a635dc65e806061b325a990ff2c1f12f7d656f906841af91af96bd7e2a2c9250"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221349_dqn_s23/transfer_diagnostics.json",
+      "sha256": "4e5eeef382cc9c0587bf38ca99806b91c28353ba7b33f68ff14ecdc504e56df2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/events.jsonl",
+      "sha256": "a7f5d9b1fe88e2eb28d0e747b9d1201cc525c462ea9d9245f68c2e56977e4190"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/manifest.json",
+      "sha256": "2f9e0a777585a8adee2123e6ea4bc94c99d81f318c2d4ba541c36fec532deda1"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/replay.json",
+      "sha256": "b3abae94c0d8253de225b0f2e1d0b21f9769a27e35aad0c2f5c68123b883f3d0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/metrics.json",
+      "sha256": "b61667d29eefeb535aac1a96c1e67876cf1cc9a74822e0f27e681b856c962caf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/narrative.md",
+      "sha256": "86a5a14a6790d26a30a2dbd5b67d1d2eaee60247bf10da8b2cae669f1d04426d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/episode_explanation.md",
+      "sha256": "566112a9434fc20c05043393ea39e7c200e66b34ff2c8dea55f4000e7e9fdec6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221421_dqn_s24/transfer_diagnostics.json",
+      "sha256": "6b6101e1dd48257ed4fc9b9db514a4385b34139142fd37d6e115cc2f10b33c70"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/events.jsonl",
+      "sha256": "884fa7f9e0feb2f71433dc662c580dec498dfbfd3dc548028b4a586b3ac5c8cf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/manifest.json",
+      "sha256": "23c8a05f6c3629112e50168b066e906267b950af8ee1e866f5bfd34b82d824cc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/replay.json",
+      "sha256": "2c602e8398a2f46bff946fbd7ae0398392a3807c3f885cefbf6e52ad1751f1b4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/metrics.json",
+      "sha256": "d25bdd164c7285dfb7e0fc89579455b413db87f448e8b8df1fb8807f1f513c11"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/narrative.md",
+      "sha256": "97db633bb4ea0176ab3f426f132b317824d1aea23686eede89dcebba64d507a6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/episode_explanation.md",
+      "sha256": "99ac7cc1f3f14ee4282c2b313de773afa024a4e4b4f8b35ab9e6c9ebc89d6faa"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221453_dqn_s25/transfer_diagnostics.json",
+      "sha256": "5c9e1cc5e7b74202a55aae29aed16625ada39513b0b138dbf0a5f4391468d550"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/events.jsonl",
+      "sha256": "90f4ca245295bf33fb5da5f914d6cc71c33932907f3c34427618dd788be1fcfc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/manifest.json",
+      "sha256": "845f32017e8b08a0a397452dda259376e009cb88b74031a1cad7f0d7dab0c657"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/replay.json",
+      "sha256": "dc301e83dcbba70a5f838fd7ce5c1cb4dc06599d05a6192f8fef25a3c68bf12a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/metrics.json",
+      "sha256": "66da902fc67e1435035701940fa7e2208c0907b0b84594c603066f45b5b9e5dc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/narrative.md",
+      "sha256": "507c2c683dc9610d9fb6ecca91d648190041c98e8b29adc4b60fa5074ff26caf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/episode_explanation.md",
+      "sha256": "8a560f2f8311b1d66cf6cd621264ae7bf361af0fdd7416729f99b0203fb2fae5"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221525_dqn_s26/transfer_diagnostics.json",
+      "sha256": "b8b03f69a91385c9d869f38e65190a613f6821179db096bd99f01092023353cb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/events.jsonl",
+      "sha256": "fa6af4b96d01073a0422ef9a995a5807d24dab50e2f375484568cef3bf1d5f3a"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/manifest.json",
+      "sha256": "90616933d6e2978f6dd620e03bd30a18567398e65845fd8ce0229bcd0533f204"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/replay.json",
+      "sha256": "30980cc68a8c041e56475df812f1f40c6ff12aa009173bb84ef9c05baac7c545"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/metrics.json",
+      "sha256": "5976b374132a5a91366bf31061eef29df4d31d3ad2ad36939b10505fc97ad77d"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/narrative.md",
+      "sha256": "a6d8a453e8555fa1cb4f61c5001b054c34728e62ec3d7bace62445c53c3e9dbc"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/episode_explanation.md",
+      "sha256": "31272e67f8206ff0704fb891212930e903570622c8e126b56fbf7aef644d4a51"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221557_dqn_s27/transfer_diagnostics.json",
+      "sha256": "9bfec13bb6b0609a6d1f56a30ea93200b5157c0fda8e68cb3ff2fa51047796a6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/events.jsonl",
+      "sha256": "85047848fb7efa8eb65e3fc2709bdf3582f5358ca6b293b74d9b1ba59caf5b42"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/manifest.json",
+      "sha256": "51026fa0b4860754efcfd7ed52c23fbf1f291d25bd1c1f5680bd831e0e443fd2"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/replay.json",
+      "sha256": "15e37ee3481106ef732804386b1897008c7617b9b18cb34db9f1e121c1810ecb"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/metrics.json",
+      "sha256": "a496389e1e6c128a970da73bd20e9aa05c51bcfcd97724507dfa54f039315502"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/narrative.md",
+      "sha256": "d85820225b07f360d27f10c117b04b173df80c651903b63dfb4d50b592e3a6a3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/episode_explanation.md",
+      "sha256": "02b06da6d1f934aa35f48c10dd84314d2b88ef002c48315bf46dff697ef645d3"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221629_dqn_s28/transfer_diagnostics.json",
+      "sha256": "308347f563d0111f2ce5c494333f92b5962bd9ac55ffffe92f1fcd20e6be3688"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/events.jsonl",
+      "sha256": "51250a4a9a41e6303797f14dc6dbf583d3ffba805b42e640526b9684d7d06656"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/manifest.json",
+      "sha256": "51c7bd5996df38c0176f4c7b7a9a1f1b2a2ce78458270469c3931bccabc3f0b4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/replay.json",
+      "sha256": "059ba9ebf34f0db57830c7dca070412df09126f3838613b0b39ba8fbdee0b47b"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/metrics.json",
+      "sha256": "7e0d089cf244c2c6de8fc58015035a64a142f3bbe9a98ceeead72b6c56bca40e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/narrative.md",
+      "sha256": "fd5c78b41866001e980b7c539d496a6766baef032e053ed857b7513b048a116c"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/episode_explanation.md",
+      "sha256": "babfeed4311d42a461540076822ae6d63f4de2a71d6dfb015ee6f09a139f6d3f"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221701_dqn_s29/transfer_diagnostics.json",
+      "sha256": "e3abb4be476f5303f177faf07faa385cf24b015fd61ab254f5faf5b5c6734b66"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/events.jsonl",
+      "sha256": "7c5e8037fb3730c3093185b72e9690ddec222fda01154c3259f3ff0dc8b05e98"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/manifest.json",
+      "sha256": "0d6d407b8a6d8dcbc1ee95e0e2e84dbc17e433d0a33cadf1ed37733c4698b3f0"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/replay.json",
+      "sha256": "bfbf760fefa38ca2ff9e75671c0dac9d227c5ed0d0c626d841060fdf7f8e5a2e"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/metrics.json",
+      "sha256": "5ecdf14ed4128fb4c9cfcbef8d0518e4ad4b7456172e68ad944ec1c14fcedbd4"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/narrative.md",
+      "sha256": "dd32c37be60f126d5dfb8fa923e7b690faf56a3af5cf79e47a0cfb980c4c9bf6"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/episode_explanation.md",
+      "sha256": "16be6a79b5ad4c2935ac004721731fc52aa01c449cc42480b7f657643d5e4ccf"
+    },
+    {
+      "path": "results/exp08_sim_to_real_small_office/episodes/ep_20261209T221733_dqn_s30/transfer_diagnostics.json",
+      "sha256": "06fa6676481bd8321816a028f04b6d69a3d7375d57b7a0faf06841c6622f5879"
+    }
+  ],
+  "campaign_id": "exp08_sim_to_real_small_office",
+  "experiment_id": "exp08_sim_to_real_small_office",
+  "mrf_version": "1.0.0",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "package_versions": {
+      "numpy": "2.5.2",
+      "pyyaml": "6.0.3",
+      "scipy": "1.18.0"
+    },
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "schema_version": "1.1"
+}

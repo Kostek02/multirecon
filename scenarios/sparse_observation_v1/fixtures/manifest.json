@@ -1,0 +1,37 @@
+{
+  "captures": [
+    {
+      "file": "sparse_observation_v1_dmz_host_discovery.xml",
+      "host_count": 3,
+      "sha256": "d972f9ed3cfd2da82764752588ffbb49a3b7fcfcaf8d831600af4b2252d62bd6"
+    },
+    {
+      "file": "sparse_observation_v1_dmz_service_scan.xml",
+      "host_count": 3,
+      "sha256": "c9407b8df92f561470869496255418595bdffa7113a81dd434b439178df10efc"
+    },
+    {
+      "file": "sparse_observation_v1_dmz_subnet_discovery.xml",
+      "host_count": 3,
+      "sha256": "d972f9ed3cfd2da82764752588ffbb49a3b7fcfcaf8d831600af4b2252d62bd6"
+    },
+    {
+      "file": "sparse_observation_v1_internal_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    },
+    {
+      "file": "sparse_observation_v1_internal_service_scan.xml",
+      "host_count": 1,
+      "sha256": "a1654b81b64e9bfb14be49c82350fdc8e2f75f2fd567132c3cc34ea131812af9"
+    },
+    {
+      "file": "sparse_observation_v1_internal_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "sparse_observation_v1",
+  "scenario_sha256": "cc3cd48d26b9ab87e2f6d7105c5f52aff6a6b688ad307c988f0c7fe81d71ae9c"
+}

@@ -1,0 +1,13 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,1,service_scan,dmz,,0.0,0.15,0.15,0.2,42.0,23,3,3,0,False,,3.8322,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,2,pivot,,jump01,0.0,0.15,0.15,0.4,33.0,21,0,0,1,False,,3.1656,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,3,host_discovery,corp,,0.0,0.15,0.35,0.4,39.0,20,4,0,0,False,,0.1317,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,4,pivot,,bridge01,0.0,0.15,0.35,0.6,33.0,18,0,0,1,False,,4.6408,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,5,service_scan,dmz,,0.0,0.25,0.45,0.6,27.0,15,2,2,0,False,,2.3679,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,6,pivot,,apex01,0.0,0.25,0.45,0.8,33.0,13,0,0,1,False,,12.3384,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,7,service_scan,sink,,0.0,0.45,0.65,0.8,57.0,10,4,4,0,False,,2.6561,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,8,service_scan,corp,,0.0,0.7,0.7,0.8,32.0,7,1,5,0,False,,4.2425,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,9,service_scan,ops,,0.0,0.85,0.85,0.8,42.0,4,3,3,0,False,,3.2019,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,10,pivot,,relay01,0.0,0.85,0.85,1.0,33.0,2,0,0,1,False,,10.1335,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,11,host_discovery,sink,,0.0,0.85,0.9,1.0,9.0,1,1,0,0,False,,0.963,
+deep_chain_v1,dqn,ep_20261209T150742_dqn_s89,89,12,host_discovery,dc,,1.0,0.85,0.95,1.0,9.0,0,1,0,0,False,,4.2592,

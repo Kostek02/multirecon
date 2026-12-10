@@ -1,0 +1,38 @@
+{
+  "annotations": {
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "1.0.0",
+  "duration_ms": 78,
+  "episode_id": "ep_20261209T150706_heuristic_s1",
+  "experiment_id": "exp04_deep_encoder_iv_obs_v2",
+  "finished_at": "2026-12-09T15:07:06.293140Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "deep_chain_v1",
+  "scenario_path": "scenarios/deep_chain_v1/scenario.yaml",
+  "scenario_sha256": "3d3a0b096da808a932e10b4a70e062d407cc1798e597677f272fe3f58ee1c27e",
+  "schema_version": "2.0",
+  "seed": 1,
+  "started_at": "2026-12-09T15:07:06.214315Z",
+  "status": "finished",
+  "strategy": "heuristic"
+}

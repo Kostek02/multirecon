@@ -1,0 +1,52 @@
+{
+  "captures": [
+    {
+      "file": "multi_objective_v1_dmz_host_discovery.xml",
+      "host_count": 3,
+      "sha256": "1c33ae0076d788146b218cfd558eaf8fab1c989eb4085fd2c6d4ee2e693d609e"
+    },
+    {
+      "file": "multi_objective_v1_dmz_service_scan.xml",
+      "host_count": 3,
+      "sha256": "a47815dd1e9b152a0bbd53cf464eae3f342e07a8f8d19eb84365a1cc4d6879fb"
+    },
+    {
+      "file": "multi_objective_v1_dmz_subnet_discovery.xml",
+      "host_count": 3,
+      "sha256": "1c33ae0076d788146b218cfd558eaf8fab1c989eb4085fd2c6d4ee2e693d609e"
+    },
+    {
+      "file": "multi_objective_v1_path_a_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "8cee5ca71b273ba1db43548d47232336f334615fa23c7987cb65e9bc9c55c3f5"
+    },
+    {
+      "file": "multi_objective_v1_path_a_service_scan.xml",
+      "host_count": 1,
+      "sha256": "9d50e326e73d1b8fbf2ea95670d2e53d1f270f0acd00785b550830e62b66da1f"
+    },
+    {
+      "file": "multi_objective_v1_path_a_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "8cee5ca71b273ba1db43548d47232336f334615fa23c7987cb65e9bc9c55c3f5"
+    },
+    {
+      "file": "multi_objective_v1_path_b_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "7d23476f74c3a0cd0d13c534875016993cf89aa0c59c30e1fd89099613c45cd5"
+    },
+    {
+      "file": "multi_objective_v1_path_b_service_scan.xml",
+      "host_count": 1,
+      "sha256": "6244091f6c3d0996439c78983251279b9c3ba4c702ae55f2bb30cd8c92c91402"
+    },
+    {
+      "file": "multi_objective_v1_path_b_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "7d23476f74c3a0cd0d13c534875016993cf89aa0c59c30e1fd89099613c45cd5"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "multi_objective_v1",
+  "scenario_sha256": "efac7a7e7cd4689f2e41a0fa8ab05add2204399c12f923676ce4ced0b42ed70e"
+}

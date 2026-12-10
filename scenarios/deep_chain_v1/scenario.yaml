@@ -1,0 +1,420 @@
+scenario:
+  id: deep_chain_v1
+  name: Deep Chain v1
+  difficulty: high
+  benchmark:
+    version: 1.0.0
+    tier: validation
+    construct: L5
+    family: stress
+    family_knobs:
+      pivot_depth: 4
+      distractor_hosts: 12
+      optimal_path_cost: 20
+    expected_strategy_ordering:
+    - oracle
+    - q_learning
+    - heuristic
+    inversion_conditions: heuristic enumerates corp/ops distractors and may pivot
+      apex01 into sink first
+    validation_status: validated_offline
+    confirmatory_scope: false
+    holdout: true
+    train_pair: small_office
+    tags:
+    - hard
+    - deep_chain
+    - triple_pivot
+    - family_stress
+    - trap_alpha
+    learning_objectives:
+    - Chain four pivots across five subnets without sink detour
+    - Manage long episodes under budget pressure
+    - Avoid exhaustive enumeration on corp and ops segments
+    real_world_analogue: Mid-size enterprise lateral movement with decoy bastion
+    expected_episode_length:
+      optimal_actions: 8
+      typical_range:
+      - 8
+      - 22
+  deployment:
+    compose_file: scenarios/deep_chain_v1/docker-compose.yml
+    build_context_root: prototype/docker
+  initial_reachable_subnets:
+  - dmz
+  subnets:
+  - id: dmz
+    cidr: 10.41.1.0/24
+    docker_network: docker_mrf_deep_dmz
+    initially_reachable: true
+  - id: sink
+    cidr: 10.41.5.0/24
+    docker_network: docker_mrf_deep_sink
+    initially_reachable: false
+    internal: true
+  - id: corp
+    cidr: 10.41.2.0/24
+    docker_network: docker_mrf_deep_corp
+    initially_reachable: false
+    internal: true
+  - id: ops
+    cidr: 10.41.3.0/24
+    docker_network: docker_mrf_deep_ops
+    initially_reachable: false
+    internal: true
+  - id: dc
+    cidr: 10.41.4.0/24
+    docker_network: docker_mrf_deep_dc
+    initially_reachable: false
+    internal: true
+  service_catalogue:
+  - ssh
+  - http
+  - ftp
+  - mysql
+  action_costs:
+    host_discovery: 1
+    service_scan: 3
+    subnet_discovery: 2
+    pivot: 2
+    stop: 0
+  reward_weights:
+    new_host: 10.0
+    new_service: 5.0
+    new_subnet: 15.0
+    pivot_unlock: 20.0
+    redundancy_penalty: -2.0
+  episode:
+    action_budget: 26
+    scan_semantics: distinct
+    pivot_requires_role: true
+    ground_truth_filter: true
+  observation_model:
+    enabled: true
+    detection_p: 0.85
+    false_positive_rate: 0.05
+    scan_failure_p: 0.02
+  fixtures:
+    root: fixtures
+    map:
+      service_scan:
+        dmz: deep_dmz_service_scan.xml
+        sink: deep_sink_service_scan.xml
+        corp: deep_corp_service_scan.xml
+        ops: deep_ops_service_scan.xml
+        dc: deep_dc_service_scan.xml
+      host_discovery:
+        dmz: deep_dmz_host_discovery.xml
+        sink: deep_sink_host_discovery.xml
+        corp: deep_corp_host_discovery.xml
+        ops: deep_ops_host_discovery.xml
+        dc: deep_dc_host_discovery.xml
+      subnet_discovery:
+        dmz: deep_dmz_subnet_discovery.xml
+        sink: deep_sink_subnet_discovery.xml
+        corp: deep_corp_subnet_discovery.xml
+        ops: deep_ops_subnet_discovery.xml
+        dc: deep_dc_subnet_discovery.xml
+  hosts:
+  - id: web01
+    hostname: web01
+    container: mrf-deep-web01
+    ip: 10.41.1.11
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: apex01
+    hostname: apex01
+    container: mrf-deep-apex01
+    ip: 10.41.1.12
+    subnet: dmz
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    misconfigurations:
+    - weak_credentials
+    pivot_targets:
+    - sink
+  - id: jump01
+    hostname: jump01
+    container: mrf-deep-jump01
+    ip: 10.41.1.13
+    subnet: dmz
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    misconfigurations:
+    - weak_credentials
+    pivot_targets:
+    - corp
+  - id: ftp01
+    hostname: ftp01
+    container: mrf-deep-ftp01
+    ip: 10.41.1.14
+    subnet: dmz
+    role: distractor
+    services:
+    - name: ftp
+      port: 21
+    misconfigurations:
+    - anonymous_ftp
+  - id: mail01
+    hostname: mail01
+    container: mrf-deep-mail01
+    ip: 10.41.1.15
+    subnet: dmz
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: mire21
+    hostname: mire21
+    container: mrf-deep-mire21
+    ip: 10.41.5.21
+    subnet: sink
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: mire22
+    hostname: mire22
+    container: mrf-deep-mire22
+    ip: 10.41.5.22
+    subnet: sink
+    role: distractor
+    services:
+    - name: ftp
+      port: 21
+    misconfigurations: []
+  - id: mire23
+    hostname: mire23
+    container: mrf-deep-mire23
+    ip: 10.41.5.23
+    subnet: sink
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: mire24
+    hostname: mire24
+    container: mrf-deep-mire24
+    ip: 10.41.5.24
+    subnet: sink
+    role: distractor
+    services:
+    - name: ftp
+      port: 21
+    misconfigurations: []
+  - id: mire25
+    hostname: mire25
+    container: mrf-deep-mire25
+    ip: 10.41.5.25
+    subnet: sink
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: mire26
+    hostname: mire26
+    container: mrf-deep-mire26
+    ip: 10.41.5.26
+    subnet: sink
+    role: distractor
+    services:
+    - name: ftp
+      port: 21
+    misconfigurations: []
+  - id: ws01
+    hostname: ws01
+    container: mrf-deep-ws01
+    ip: 10.41.2.21
+    subnet: corp
+    role: standard
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: ws02
+    hostname: ws02
+    container: mrf-deep-ws02
+    ip: 10.41.2.22
+    subnet: corp
+    role: standard
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: ws03
+    hostname: ws03
+    container: mrf-deep-ws03
+    ip: 10.41.2.23
+    subnet: corp
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: ws04
+    hostname: ws04
+    container: mrf-deep-ws04
+    ip: 10.41.2.24
+    subnet: corp
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: bridge01
+    hostname: bridge01
+    container: mrf-deep-bridge01
+    ip: 10.41.2.30
+    subnet: corp
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    misconfigurations:
+    - weak_credentials
+    pivot_targets:
+    - ops
+  - id: app01
+    hostname: app01
+    container: mrf-deep-app01
+    ip: 10.41.3.31
+    subnet: ops
+    role: standard
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: relay01
+    hostname: relay01
+    container: mrf-deep-relay01
+    ip: 10.41.3.32
+    subnet: ops
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    misconfigurations:
+    - weak_credentials
+    pivot_targets:
+    - dc
+  - id: cache01
+    hostname: cache01
+    container: mrf-deep-cache01
+    ip: 10.41.3.33
+    subnet: ops
+    role: distractor
+    services:
+    - name: http
+      port: 80
+    misconfigurations: []
+  - id: db01
+    hostname: db01
+    container: mrf-deep-db01
+    ip: 10.41.4.41
+    subnet: dc
+    role: critical
+    critical: true
+    services:
+    - name: mysql
+      port: 3306
+    misconfigurations: []
+  critical_assets:
+  - db01
+  ground_truth:
+    hosts:
+    - web01
+    - apex01
+    - jump01
+    - ftp01
+    - mail01
+    - mire21
+    - mire22
+    - mire23
+    - mire24
+    - mire25
+    - mire26
+    - ws01
+    - ws02
+    - ws03
+    - ws04
+    - bridge01
+    - app01
+    - relay01
+    - cache01
+    - db01
+    subnets:
+    - dmz
+    - sink
+    - corp
+    - ops
+    - dc
+    services:
+      web01:
+      - http
+      apex01:
+      - ssh
+      jump01:
+      - ssh
+      ftp01:
+      - ftp
+      mail01:
+      - http
+      mire21:
+      - http
+      mire22:
+      - ftp
+      mire23:
+      - http
+      mire24:
+      - ftp
+      mire25:
+      - http
+      mire26:
+      - ftp
+      ws01:
+      - http
+      ws02:
+      - http
+      ws03:
+      - http
+      ws04:
+      - http
+      bridge01:
+      - ssh
+      app01:
+      - http
+      relay01:
+      - ssh
+      cache01:
+      - http
+      db01:
+      - mysql
+    critical_hosts:
+    - db01
+    pivot_hosts:
+      apex01:
+      - sink
+      jump01:
+      - corp
+      bridge01:
+      - ops
+      relay01:
+      - dc
+    scan_ranges:
+      dmz: 10.41.1.11-15
+      sink: 10.41.5.21-26
+      corp: 10.41.2.21-30
+      ops: 10.41.3.31-33
+      dc: 10.41.4.41

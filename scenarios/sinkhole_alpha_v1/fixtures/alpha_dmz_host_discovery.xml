@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.11" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-web01.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.12" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-alpha01.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.13" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-beta01.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.14" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-jump01.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.15" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-print01.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.16" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-print02.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.17" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-ftp01.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.1.18" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-ftp02.docker_mrf_alpha_dmz" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="8 hosts up" exit="success"/><hosts up="8" down="0" total="8"/>
+</runstats>
+</nmaprun>

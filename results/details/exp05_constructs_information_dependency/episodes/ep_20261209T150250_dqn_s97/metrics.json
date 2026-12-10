@@ -1,0 +1,195 @@
+{
+  "behaviour": {
+    "action_entropy": 1.6855,
+    "oracle_step_match_rate": 0.4,
+    "plateau_duration": 1,
+    "policy_divergence_rate": 0.2,
+    "redundant_scan_rate": 0.125,
+    "scan_action_entropy": 0.9544,
+    "stopping_confidence": 2.0034
+  },
+  "cost": {
+    "budget_remaining": 10,
+    "duration_ms": 108,
+    "pivot_count": 1,
+    "scan_count": 8,
+    "step_count": 10,
+    "total_action_cost": 20
+  },
+  "coverage": {
+    "critical": 1.0,
+    "host": 1.0,
+    "service": 0.9375,
+    "topology": 1.0
+  },
+  "downstream_utility": {
+    "critical_discovery_step": 7,
+    "discovered_critical_hosts": [
+      "db01"
+    ],
+    "objective_reachable": true,
+    "success": true
+  },
+  "efficiency": {
+    "budget_utilisation": 0.6667,
+    "facts_per_action": 3.4,
+    "facts_per_scan": 4.25,
+    "new_facts_total": 34,
+    "pivot_efficiency": 1.0,
+    "scan_diversity": 7,
+    "scan_efficiency": 4.125
+  },
+  "episode_id": "ep_20261209T150250_dqn_s97",
+  "experiment_id": "exp05_constructs_information_dependency",
+  "idrf": {
+    "information_unlocks_fired": 2,
+    "knowledge_objects_revealed": 3,
+    "unlock_efficiency": 0.2,
+    "unlock_latency": 1
+  },
+  "information": {
+    "coverage_velocity": 0.2,
+    "cumulative_information_gain": 34,
+    "info_gain_per_cost": 0.255731,
+    "info_gain_per_step_mean": 0.511461,
+    "marginal_facts_per_action_mean": 3.4,
+    "steps_with_info_gain": 5,
+    "time_to_last_new_information": 9,
+    "total_info_gain": 5.114614
+  },
+  "instrument_version": "2.0",
+  "observation_encoder": "obs_v2",
+  "recon": {
+    "discovery_latency": 5,
+    "information_gain_total": 34,
+    "oracle_alignment_score": 0.6,
+    "time_to_first_pivot": 4
+  },
+  "redundancy": {
+    "redundancy_rate": 0.1,
+    "redundant_action_count": 1
+  },
+  "reward_decomposition": {
+    "cumulative": {
+      "cost": 20.0,
+      "information": 280.0,
+      "pivot": 20.0,
+      "redundancy": -2.0,
+      "total": 278.0
+    },
+    "per_step": [
+      {
+        "cost": 3.0,
+        "information": 75.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 72.0
+      },
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 3.0,
+        "information": 60.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 57.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 1.0,
+        "information": 30.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 29.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 3.0,
+        "information": 15.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 12.0
+      },
+      {
+        "cost": 1.0,
+        "information": 10.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 9.0
+      },
+      {
+        "cost": 3.0,
+        "information": 15.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 12.0
+      },
+      {
+        "cost": 0.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 0.0
+      }
+    ]
+  },
+  "reward_total": 278.0,
+  "rl": {
+    "mean_q_margin": 2.1759,
+    "mean_value_estimate": 83.8926,
+    "unseen_state_rate": 1.0,
+    "unseen_state_steps": 10
+  },
+  "scan_quality": {
+    "false_negatives": 0,
+    "false_positives": 0,
+    "known_host_count": 16,
+    "redundant_scans": 1,
+    "scan_count": 8
+  },
+  "scenario_id": "information_dependency_v2",
+  "scenario_sha256": "37b05e2729d8bf85496cbfc2cddd0ee587cfb08de281dfcef4990c62631df25d",
+  "schema_version": "2.0",
+  "seed": 97,
+  "stopping": {
+    "belief_entropy_at_stop": 15.014302,
+    "coverage_at_stop": {
+      "critical": 1.0,
+      "host": 1.0,
+      "service": 0.9375,
+      "topology": 1.0
+    },
+    "critical_at_stop": 1.0,
+    "critical_discovery_step": 5,
+    "marginal_value_post_critical": 6,
+    "marginal_voi_at_stop": 0.0,
+    "mission_probability_final": 0.0,
+    "mission_sufficiency_rate": 0.0,
+    "mission_sufficiency_step": null,
+    "over_reconnaissance_steps": null,
+    "regret_vs_oracle_steps": 4,
+    "steps_after_critical": 5,
+    "steps_after_sufficiency": 0,
+    "termination_reason": "stop",
+    "under_reconnaissance": 0.0,
+    "voluntary_stop": true
+  },
+  "strategy": "dqn"
+}

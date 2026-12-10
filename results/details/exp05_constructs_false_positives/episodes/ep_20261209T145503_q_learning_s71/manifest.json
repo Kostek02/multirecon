@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/false_positives_v1__q_learning__obs_v2.json",
+    "checkpoint_sha256": "428670d1b3119663b08159e2350425f7376c160847135c63b6836e60170eba2b",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "artefacts": {
+    "events": "events.jsonl",
+    "replay": "replay.json",
+    "scans": "scans/"
+  },
+  "backend_mode": "stochastic_fixture",
+  "benchmark_tier": "validation",
+  "benchmark_version": "2.0.0",
+  "checkpoint_path": "tests/fixtures/checkpoints/lec/false_positives_v1__q_learning__obs_v2.json",
+  "checkpoint_sha256": "428670d1b3119663b08159e2350425f7376c160847135c63b6836e60170eba2b",
+  "duration_ms": 73,
+  "episode_id": "ep_20261209T145503_q_learning_s71",
+  "experiment_id": "exp05_constructs_false_positives",
+  "finished_at": "2026-12-09T14:55:03.679129Z",
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6"
+  },
+  "run_context": "experiment",
+  "scenario_id": "false_positives_v1",
+  "scenario_path": "scenarios/false_positives_v1/scenario.yaml",
+  "scenario_sha256": "ccf8ec823e767b0915526d7cc96311e33c4f03caea03b41f697136f9565a5eb1",
+  "schema_version": "2.0",
+  "seed": 71,
+  "started_at": "2026-12-09T14:55:03.605198Z",
+  "status": "finished",
+  "strategy": "q_learning"
+}

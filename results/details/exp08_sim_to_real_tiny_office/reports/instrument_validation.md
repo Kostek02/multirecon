@@ -1,0 +1,35 @@
+# Instrument validation — exp08_sim_to_real_tiny_office
+
+Metric discriminability across strategies (Cliff's δ for pairs). Descriptive only.
+
+| Metric | dqn | heuristic | q_learning | max |δ| |
+| ------ | ---: | ---: | ---: | -----: |
+| critical_coverage | 1.0 | 1.0 | 1.0 | 0.0000 |
+| host_coverage | 1.0 | 1.0 | 1.0 | 0.0000 |
+| service_coverage | 0.75 | 1.0 | 0.75 | 1.0000 |
+| facts_per_action | 0.8889 | 1.5 | 0.1739 | 1.0000 |
+| step_count | 9.0 | 6.0 | 46.0 | 1.0000 |
+| steps_after_critical | 6.0 | 2.0 | 43.0 | 1.0000 |
+| exploitation_success | 0.0 | 1.0 | 0.0 | 1.0000 |
+| regret_vs_oracle_steps | 5.0 | 2.0 | 42.0 | 1.0000 |
+| policy_divergence_rate | 0.3333 | 0.5 | 0.0435 | 1.0000 |
+| marginal_value_post_critical | 3.0 | 1.0 | 0.0 | 1.0000 |
+| belief_entropy_at_stop | 0.0 | 0.0 | nan | 0.0000 |
+| marginal_voi_at_stop | 3.0 | 1.0 | nan | 1.0000 |
+| budget_utilisation | 0.3 | 0.2 | 1.0 | 1.0000 |
+| total_info_gain | 8.0 | 9.0 | 8.0 | 1.0000 |
+| info_gain_per_cost | 0.5333 | 0.9 | 0.16 | 1.0000 |
+| steps_after_sufficiency | nan | nan | nan | 0.0000 |
+| mission_sufficiency_rate | nan | nan | nan | 0.0000 |
+| knowledge_objects_revealed | nan | nan | nan | 0.0000 |
+| information_unlocks_fired | nan | nan | nan | 0.0000 |
+| unlock_latency | nan | nan | nan | 0.0000 |
+| unlock_efficiency | nan | nan | nan | 0.0000 |
+| policy_divergence_rate | 0.3333 | 0.5 | 0.0435 | 1.0000 |
+| marginal_value_post_critical | 3.0 | 1.0 | 0.0 | 1.0000 |
+| action_entropy | 2.0588 | 1.9183 | 0.4512 | 1.0000 |
+| budget_utilisation | 0.3 | 0.2 | 1.0 | 1.0000 |
+
+## Discrimination summary
+
+Strong discriminators (|δ|≥0.33): service_coverage, facts_per_action, step_count, steps_after_critical, exploitation_success

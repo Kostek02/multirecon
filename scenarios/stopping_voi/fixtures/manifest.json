@@ -1,0 +1,47 @@
+{
+  "captures": [
+    {
+      "file": "stopping_voi_dmz_host_discovery.xml",
+      "host_count": 2,
+      "sha256": "cca5c93c890c55d896a3fbd9f4958410959f0d6691f87b4e7bee92b708244db9"
+    },
+    {
+      "file": "stopping_voi_dmz_scan.xml",
+      "host_count": 0,
+      "sha256": "d8b710f5d5adec0470acd52beb9bc5808928581ca1d39a8b0b8bd518bd532cf3"
+    },
+    {
+      "file": "stopping_voi_internal_backup_scan.xml",
+      "host_count": 1,
+      "sha256": "2d13e44385fc93125061a2b0a6dc39f0b3e578314f5f4e8e109c7464fd87eee1"
+    },
+    {
+      "file": "stopping_voi_internal_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    },
+    {
+      "file": "stopping_voi_internal_scan.xml",
+      "host_count": 1,
+      "sha256": "e7f98549063effb96b4cecd45665beedbc700bc6c219566f6b976b302d43a879"
+    },
+    {
+      "file": "tiny_office_dmz_host_discovery.xml",
+      "host_count": 2,
+      "sha256": "cca5c93c890c55d896a3fbd9f4958410959f0d6691f87b4e7bee92b708244db9"
+    },
+    {
+      "file": "tiny_office_dmz_scan.xml",
+      "host_count": 0,
+      "sha256": "d8b710f5d5adec0470acd52beb9bc5808928581ca1d39a8b0b8bd518bd532cf3"
+    },
+    {
+      "file": "tiny_office_internal_scan.xml",
+      "host_count": 0,
+      "sha256": "6ac055c47fd9d95e67e5a4af621a801546697c29330af192c2c5790f57f7363a"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "stopping_voi",
+  "scenario_sha256": "fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969"
+}

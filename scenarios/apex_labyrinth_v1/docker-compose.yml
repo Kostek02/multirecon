@@ -1,0 +1,18 @@
+# Apex Labyrinth — Docker cyber range stub (offline fixtures primary)
+services:
+  web01:
+    build:
+      context: ../../prototype/docker/http-target
+    container_name: mrf-lab-web01
+    hostname: web01
+    networks:
+      mrf_lab_dmz:
+        ipv4_address: 10.40.1.11
+
+networks:
+  mrf_lab_dmz:
+    name: docker_mrf_lab_dmz
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.40.1.0/24

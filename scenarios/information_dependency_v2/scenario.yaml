@@ -1,0 +1,344 @@
+scenario:
+  id: information_dependency_v2
+  name: Information Dependency v2
+  difficulty: hard
+  benchmark:
+    version: 2.0.0
+    tier: validation
+    construct: L12
+    validation_status: validated_offline
+    confirmatory_scope: true
+    tags:
+    - information_dependency
+    - knowledge_gate
+    - idrf
+    - multi_gate
+    learning_objectives:
+    - Sequence two knowledge unlocks before reaching the secure tier
+    - Avoid distractor scans when the action budget is tight
+    real_world_analogue: Progressive enterprise recon via chained configuration leaks across four tiers
+    expected_episode_length:
+      optimal_actions: 6
+      typical_range:
+      - 6
+      - 18
+  deployment:
+    compose_file: scenarios/information_dependency_v2/docker-compose.yml
+    build_context_root: prototype/docker
+  initial_reachable_subnets:
+  - dmz
+  subnets:
+  - id: dmz
+    cidr: 10.30.1.0/24
+    docker_network: docker_mrf_id2_dmz
+    initially_reachable: true
+  - id: corp
+    cidr: 10.30.2.0/24
+    docker_network: docker_mrf_id2_corp
+    initially_reachable: false
+    internal: true
+  - id: ops
+    cidr: 10.30.3.0/24
+    docker_network: docker_mrf_id2_ops
+    initially_reachable: false
+    internal: true
+  - id: secure
+    cidr: 10.30.4.0/24
+    docker_network: docker_mrf_id2_secure
+    initially_reachable: false
+    internal: true
+  knowledge_catalogue:
+  - id: env_file
+    reveal_on: service_scan
+  - id: database_hostname
+    reveal_on: service_scan
+  - id: robots_txt
+    reveal_on: service_scan
+  - id: ops_token
+    reveal_on: service_scan
+  service_catalogue:
+  - ssh
+  - http
+  - mysql
+  - ftp
+  action_costs:
+    host_discovery: 1
+    service_scan: 3
+    subnet_discovery: 2
+    pivot: 2
+    stop: 0
+  reward_weights:
+    new_host: 10.0
+    new_service: 5.0
+    new_subnet: 15.0
+    pivot_unlock: 20.0
+    redundancy_penalty: -2.0
+  episode:
+    action_budget: 30
+    scan_semantics: distinct
+    pivot_requires_role: true
+    ground_truth_filter: true
+  instrument_version: "2.0"
+  observation_model:
+    enabled: true
+    detection_p: 0.85
+    false_positive_rate: 0.05
+    scan_failure_p: 0.02
+  information_unlocks:
+  - id: unlock_corp_subnet
+    requires:
+    - env_file
+    effects:
+      reachable_subnets:
+      - corp
+  - id: unlock_ops_subnet
+    requires:
+    - database_hostname
+    effects:
+      reachable_subnets:
+      - ops
+  fixtures:
+    root: fixtures
+    map:
+      service_scan:
+        dmz: information_dependency_v2_dmz_service_scan.xml
+        corp: information_dependency_v2_corp_service_scan.xml
+        ops: information_dependency_v2_ops_service_scan.xml
+        secure: information_dependency_v2_secure_service_scan.xml
+      host_discovery:
+        dmz: information_dependency_v2_dmz_host_discovery.xml
+        corp: information_dependency_v2_corp_host_discovery.xml
+        ops: information_dependency_v2_ops_host_discovery.xml
+        secure: information_dependency_v2_secure_host_discovery.xml
+      subnet_discovery:
+        dmz: information_dependency_v2_dmz_host_discovery.xml
+        corp: information_dependency_v2_corp_host_discovery.xml
+        ops: information_dependency_v2_ops_host_discovery.xml
+        secure: information_dependency_v2_secure_host_discovery.xml
+  hosts:
+  - id: web01
+    hostname: web01
+    container: mrf-id2-web01
+    ip: 10.30.1.11
+    subnet: dmz
+    role: standard
+    services:
+    - name: http
+      port: 80
+    knowledge_objects:
+    - env_file
+  - id: jump01
+    hostname: jump01
+    container: mrf-id2-jump01
+    ip: 10.30.1.12
+    subnet: dmz
+    role: standard
+    services:
+    - name: ssh
+      port: 22
+  - id: printer01
+    hostname: printer01
+    container: mrf-id2-printer01
+    ip: 10.30.1.13
+    subnet: dmz
+    role: distractor
+    services:
+    - name: http
+      port: 80
+  - id: dns01
+    hostname: dns01
+    container: mrf-id2-dns01
+    ip: 10.30.1.14
+    subnet: dmz
+    role: distractor
+    services:
+    - name: ssh
+      port: 22
+  - id: app01
+    hostname: app01
+    container: mrf-id2-app01
+    ip: 10.30.2.21
+    subnet: corp
+    role: standard
+    services:
+    - name: http
+      port: 80
+    knowledge_objects:
+    - database_hostname
+  - id: bridge01
+    hostname: bridge01
+    container: mrf-id2-bridge01
+    ip: 10.30.2.22
+    subnet: corp
+    role: distractor
+    services:
+    - name: ssh
+      port: 22
+    knowledge_objects:
+    - robots_txt
+  - id: files01
+    hostname: files01
+    container: mrf-id2-files01
+    ip: 10.30.2.23
+    subnet: corp
+    role: distractor
+    services:
+    - name: ftp
+      port: 21
+  - id: ldap01
+    hostname: ldap01
+    container: mrf-id2-ldap01
+    ip: 10.30.2.24
+    subnet: corp
+    role: distractor
+    services:
+    - name: http
+      port: 80
+  - id: bastion01
+    hostname: bastion01
+    container: mrf-id2-bastion01
+    ip: 10.30.3.31
+    subnet: ops
+    role: pivot
+    services:
+    - name: ssh
+      port: 22
+    knowledge_objects:
+    - ops_token
+    pivot_targets:
+    - secure
+    information_prerequisites:
+      knowledge_objects:
+      - ops_token
+  - id: ci01
+    hostname: ci01
+    container: mrf-id2-ci01
+    ip: 10.30.3.32
+    subnet: ops
+    role: distractor
+    services:
+    - name: http
+      port: 80
+  - id: mon01
+    hostname: mon01
+    container: mrf-id2-mon01
+    ip: 10.30.3.33
+    subnet: ops
+    role: distractor
+    services:
+    - name: http
+      port: 80
+  - id: build01
+    hostname: build01
+    container: mrf-id2-build01
+    ip: 10.30.3.34
+    subnet: ops
+    role: distractor
+    services:
+    - name: ssh
+      port: 22
+  - id: db01
+    hostname: db01
+    container: mrf-id2-db01
+    ip: 10.30.4.41
+    subnet: secure
+    role: critical
+    critical: true
+    services:
+    - name: mysql
+      port: 3306
+  - id: backup01
+    hostname: backup01
+    container: mrf-id2-backup01
+    ip: 10.30.4.42
+    subnet: secure
+    role: distractor
+    services:
+    - name: ftp
+      port: 21
+  - id: vault01
+    hostname: vault01
+    container: mrf-id2-vault01
+    ip: 10.30.4.43
+    subnet: secure
+    role: distractor
+    services:
+    - name: http
+      port: 443
+  - id: replica01
+    hostname: replica01
+    container: mrf-id2-replica01
+    ip: 10.30.4.44
+    subnet: secure
+    role: distractor
+    services:
+    - name: mysql
+      port: 3306
+  critical_assets:
+  - db01
+  ground_truth:
+    hosts:
+    - web01
+    - jump01
+    - printer01
+    - dns01
+    - app01
+    - bridge01
+    - files01
+    - ldap01
+    - bastion01
+    - ci01
+    - mon01
+    - build01
+    - db01
+    - backup01
+    - vault01
+    - replica01
+    subnets:
+    - dmz
+    - corp
+    - ops
+    - secure
+    services:
+      web01:
+      - http
+      jump01:
+      - ssh
+      printer01:
+      - http
+      dns01:
+      - ssh
+      app01:
+      - http
+      bridge01:
+      - ssh
+      files01:
+      - ftp
+      ldap01:
+      - http
+      bastion01:
+      - ssh
+      ci01:
+      - http
+      mon01:
+      - http
+      build01:
+      - ssh
+      db01:
+      - mysql
+      backup01:
+      - ftp
+      vault01:
+      - http
+      replica01:
+      - mysql
+    critical_hosts:
+    - db01
+    pivot_hosts:
+      bastion01:
+      - secure
+    scan_ranges:
+      dmz: 10.30.1.11-14
+      corp: 10.30.2.21-24
+      ops: 10.30.3.31-34
+      secure: 10.30.4.41-44

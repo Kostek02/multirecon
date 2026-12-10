@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" version="7.98" xmloutputversion="1.05">
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.42.3.40" addrtype="ipv4"/>
+<hostnames><hostname name="mrf-vault01.docker_mrf_alpha_lateral" type="PTR"/></hostnames>
+</host>
+<runstats><finished summary="1 hosts up" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

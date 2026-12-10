@@ -1,0 +1,107 @@
+schema_version: "1.0"
+description: Canonical v1.0.0 dissertation scenario catalogue (publication-facing IDs)
+updated_at: "2026-06-29"
+
+scenarios:
+  calibration_necessity:
+    display_name: Necessity Lab
+    legacy_id: tiny_office
+    scenario_path: scenarios/tiny_office/scenario.yaml
+    tier: L0_calibration
+    construct: recon_necessity
+    confirmatory: true
+
+  train_small_office:
+    display_name: Small Office
+    legacy_id: small_office
+    scenario_path: scenarios/small_office/scenario.yaml
+    tier: L1_training
+    construct: multi_pivot_anchor
+    confirmatory: true
+
+  construct_budget:
+    display_name: Budget Horizon
+    legacy_id: budget_pressure_v1
+    scenario_path: scenarios/budget_pressure_v1/scenario.yaml
+    tier: L2_construct
+    construct: budget_cliff
+    confirmatory: true
+  # future_redesign: 6-host distractor topology (see benchmark_catalogue.md)
+
+  construct_stopping:
+    display_name: Stopping Point
+    legacy_id: stopping_voi
+    scenario_path: scenarios/stopping_voi/scenario.yaml
+    tier: L2_construct
+    construct: voi_stopping
+    confirmatory: true
+
+  construct_partial_obs:
+    display_name: Fog of War
+    legacy_id: sparse_observation_v1
+    scenario_path: scenarios/sparse_observation_v1/scenario.yaml
+    tier: L2_construct
+    construct: partial_observability
+    confirmatory: true
+
+  construct_deception:
+    display_name: Decoy Field
+    legacy_id: false_positives_v1
+    scenario_path: scenarios/false_positives_v1/scenario.yaml
+    tier: L2_construct
+    construct: deception
+    confirmatory: true
+
+  construct_idrf:
+    display_name: Information Dependency Lab
+    legacy_id: information_dependency_v1
+    scenario_path: scenarios/information_dependency_v1/scenario.yaml
+    tier: L12_construct
+    construct: information_dependency
+    confirmatory: true
+
+  holdout_deep_chain:
+    display_name: Deep Chain
+    legacy_id: deep_chain_v1
+    scenario_path: scenarios/deep_chain_v1/scenario.yaml
+    tier: L3_holdout
+    construct: generalisation
+    holdout: true
+
+  holdout_labyrinth:
+    display_name: Labyrinth
+    legacy_id: apex_labyrinth_v1
+    scenario_path: scenarios/apex_labyrinth_v1/scenario.yaml
+    tier: L3_holdout
+    construct: generalisation
+    holdout: true
+
+  holdout_sinkhole:
+    display_name: Sinkhole
+    legacy_id: sinkhole_alpha_v1
+    scenario_path: scenarios/sinkhole_alpha_v1/scenario.yaml
+    tier: L3_holdout
+    construct: generalisation
+    holdout: true
+
+  adjunct_enterprise:
+    display_name: Enterprise Scale
+    legacy_id: apex_enterprise_v1
+    scenario_path: scenarios/apex_enterprise_v1/scenario.yaml
+    tier: L4_adjunct
+    construct: scale_stress
+    descriptive_only: true
+
+  adjunct_live:
+    display_name: Live Range
+    legacy_ids: [tiny_office, small_office]
+    tier: L4_adjunct
+    construct: sim_to_real
+    descriptive_only: true
+
+removed_from_primary:
+  - scan_tradeoff
+  - multi_objective_v1
+  - pivot_ambiguity
+  - detection_pressure_v1
+  - multipath_enterprise_v1

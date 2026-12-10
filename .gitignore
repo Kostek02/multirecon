@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# MRF runtime / local noise
+logs/
+checkpoints/
+*.log
+results/.last_campaign.json
+results/campaign_manifest*.json
+**/.campaign_state.json
+**/* 2.*
+**/* 3.*
+
+# Keep sibling draft trees out of this git root
+Documentation/
+
+# ---------------------------------------------------------------------------
+# results/ publish allowlist
+# Default: ignore everything under results/
+# Publish: results/report/** + freeze results/details/** (incl. episodes)
+# Local staging trees results/exp*/ stay ignored.
+# ---------------------------------------------------------------------------
+results/**
+!results/README.md
+!results/.gitkeep
+!results/report/
+!results/report/**
+
+!results/details/
+!results/details/exp01_reconnaissance_foundations/
+!results/details/exp01_reconnaissance_foundations/**
+!results/details/exp05_constructs_budget_pressure/
+!results/details/exp05_constructs_budget_pressure/**
+!results/details/exp05_constructs_false_positives/
+!results/details/exp05_constructs_false_positives/**
+!results/details/exp05_constructs_sparse_observation/
+!results/details/exp05_constructs_sparse_observation/**
+!results/details/exp05_constructs_stopping_voi/
+!results/details/exp05_constructs_stopping_voi/**
+!results/details/exp05_constructs_information_dependency/
+!results/details/exp05_constructs_information_dependency/**
+!results/details/exp04_deep_encoder_iv_obs_v1/
+!results/details/exp04_deep_encoder_iv_obs_v1/**
+!results/details/exp04_deep_encoder_iv_obs_v2/
+!results/details/exp04_deep_encoder_iv_obs_v2/**
+!results/details/exp08_sim_baseline_tiny_office/
+!results/details/exp08_sim_baseline_tiny_office/**
+!results/details/exp08_sim_baseline_small_office/
+!results/details/exp08_sim_baseline_small_office/**
+!results/details/exp08_sim_to_real_tiny_office/
+!results/details/exp08_sim_to_real_tiny_office/**
+!results/details/exp08_sim_to_real_small_office/
+!results/details/exp08_sim_to_real_small_office/**
+!results/details/exp07_enterprise_scale/
+!results/details/exp07_enterprise_scale/**
+
+# Derived dumps still ignored (canonical tables live beside them / in report)
+results/details/**/scans/
+results/details/**/metrics/
+results/details/**/figures/
+
+!tests/fixtures/checkpoints/
+
+# Scratch
+info.txt
+/thesis*
+*.docx
+config.docx
+config.txt
+
+# Nmap artefacts (keep committed fixtures only)
+*.xml
+!prototype/fixtures/*.xml
+!scenarios/*/fixtures/*.xml
+!scenarios/*/fixtures/manifest.json
+!scenarios/**/fixtures/*.xml
+!scenarios/**/fixtures/manifest.json

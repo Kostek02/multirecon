@@ -1,0 +1,8 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,1,service_scan,dmz,,0.0,0.5,0.5,0.3333,57.0,37,4,4,0,False,,69.2725,
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,2,pivot,,jump01,0.0,0.5,0.5,0.6667,33.0,35,0,0,1,False,,84.8416,
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,3,service_scan,user_lan,,0.0,0.875,0.875,0.6667,42.0,32,3,3,0,False,,48.4684,
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,4,pivot,,files01,0.0,0.875,0.875,1.0,33.0,30,0,0,1,False,,38.668,
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,5,host_discovery,server_lan,,1.0,0.875,1.0,1.0,9.0,29,1,0,0,False,,7.1966,
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,6,service_scan,server_lan,,1.0,1.0,1.0,1.0,2.0,26,0,1,0,False,,1.5916,
+small_office,q_learning,ep_20261209T215209_q_learning_s14,14,7,stop,,,1.0,1.0,1.0,1.0,0.0,26,0,0,0,False,,0.0,

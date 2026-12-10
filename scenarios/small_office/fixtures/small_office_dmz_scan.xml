@@ -1,0 +1,13 @@
+<?xml version="1.0"?><nmaprun><host><status state="up"/>
+<address addr="10.20.1.11" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="nginx"/></port></ports></host><host><status state="up"/>
+<address addr="10.20.1.12" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="22"><state state="open"/>
+<service name="ssh" product="OpenSSH"/></port></ports></host><host><status state="up"/>
+<address addr="10.20.1.13" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="21"><state state="open"/>
+<service name="ftp" product="vsftpd"/></port></ports></host><host><status state="up"/>
+<address addr="10.20.1.14" addrtype="ipv4"/>
+<ports><port protocol="tcp" portid="80"><state state="open"/>
+<service name="http" product="nginx"/></port></ports></host></nmaprun>

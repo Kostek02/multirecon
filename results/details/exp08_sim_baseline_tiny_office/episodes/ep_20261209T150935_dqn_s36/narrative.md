@@ -1,0 +1,53 @@
+# Episode narrative: ep_20261209T150935_dqn_s36
+
+- **Strategy:** dqn
+- **Scenario:** tiny_office
+- **Seed:** 36
+- **Backend:** stochastic_fixture
+
+## Step trace
+
+| Step | Action | Facts | Critical | Rule / policy | Notes |
+| ---- | ------ | ----- | -------- | ------------- | ----- |
+| 1 | host_discovery(dmz) | 0 | 0.00 | Q margin=0.3625 | redundant |
+| 2 | host_discovery(dmz) | 1 | 0.00 | Q margin=0.3694 | — |
+| 3 | service_scan(dmz) | 5 | 0.00 | Q margin=1.1901 | — |
+| 4 | pivot(jump01) | 1 | 0.00 | Q margin=5.7943 | — |
+| 5 | host_discovery(internal) | 2 | 1.00 | Q margin=0.3772 | — |
+| 6 | stop | 0 | 1.00 | Q margin=1.5308 | — |
+
+## ASCII summary
+
+```
+Episode: ep_20261209T150935_dqn_s36  strategy=dqn  seed=36  backend=stochastic_fixture
+Scenario: tiny_office  sha256=b5b3e653a035…
+
+Step  Action                     ΔKnow  Hosts    Svc   Crit   Reward  Budget
+----------------------------------------------------------------------------------
+   1  host_discovery(dmz)            —   0.00   0.00   0.00     -3.0      49
+      valid_actions=4
+      step_outcome: Δcrit=0.00 facts=0
+      scan_duration_ms=0
+   2  host_discovery(dmz)          +1h   0.25   0.00   0.00      9.0      48
+      valid_actions=4
+      step_outcome: Δcrit=0.00 facts=1
+      scan_duration_ms=0
+   3  service_scan(dmz)         +2h,+3s   0.75   0.75   0.00     32.0      45
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=5
+      scan_duration_ms=0
+   4  pivot(jump01)              +1net   0.75   0.75   0.00     33.0      43
+      valid_actions=5
+      step_outcome: Δcrit=0.00 facts=1
+   5  host_discovery(internal)  +1h,+1s   1.00   1.00   1.00     14.0      42 *crit*
+      valid_actions=7
+      step_outcome: Δcrit=1.00 facts=2
+      scan_duration_ms=0
+   6  stop                           —   1.00   1.00   1.00      0.0      42
+      valid_actions=7
+      step_outcome: Δcrit=0.00 facts=0
+      stopping: crit=1.00 steps_after_critical=1
+
+Finished: 6 steps, critical=1.00, service=1.00, reason=stop
+Critical discovered at step 5
+```

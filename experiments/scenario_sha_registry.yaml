@@ -1,0 +1,74 @@
+schema_version: '1.0'
+description: Frozen scenario SHA256s for dissertation confirmatory protocol binding
+updated_at: '2026-06-29'
+scenarios:
+  apex_enterprise_v1:
+    scenario_path: scenarios/apex_enterprise_v1/scenario.yaml
+    sha256: 8408e4620260dfe8ed593546c6b73b393b32adc9e4bac57e8d983f7b5b3f92e1
+    benchmark_version: 2.0.0
+    frozen_at: '2026-06-29'
+  apex_labyrinth_v1:
+    scenario_path: scenarios/apex_labyrinth_v1/scenario.yaml
+    sha256: 8c2e79dfaf1adba085694c88c3e84449e11e487614450f6e12fbc354fec91e0e
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  budget_pressure_v1:
+    scenario_path: scenarios/budget_pressure_v1/scenario.yaml
+    sha256: 67f98e66b51a59221440c64b1ade3e236cca9c27e43faab4a134f1e9d7f8dd5d
+    benchmark_version: 2.0.0
+    frozen_at: '2026-06-29'
+  deep_chain_v1:
+    scenario_path: scenarios/deep_chain_v1/scenario.yaml
+    sha256: 3d3a0b096da808a932e10b4a70e062d407cc1798e597677f272fe3f58ee1c27e
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  false_positives_v1:
+    scenario_path: scenarios/false_positives_v1/scenario.yaml
+    sha256: ccf8ec823e767b0915526d7cc96311e33c4f03caea03b41f697136f9565a5eb1
+    benchmark_version: 2.0.0
+    frozen_at: '2026-06-29'
+  information_dependency_v1:
+    scenario_path: scenarios/information_dependency_v1/scenario.yaml
+    sha256: 16d268ac12ad100c065c2613a5ce11151457807829cf6be840c85afabc8553d0
+    benchmark_version: 2.0.0
+    frozen_at: '2026-06-29'
+  multi_objective_v1:
+    scenario_path: scenarios/multi_objective_v1/scenario.yaml
+    sha256: efac7a7e7cd4689f2e41a0fa8ab05add2204399c12f923676ce4ced0b42ed70e
+    benchmark_version: 2.0.0
+    frozen_at: '2026-06-29'
+  pivot_ambiguity:
+    scenario_path: scenarios/pivot_ambiguity/scenario.yaml
+    sha256: ad5d876abd00033e833c99979257aed11f5a9c67ef30d8861ca6430fba410665
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  scan_tradeoff:
+    scenario_path: scenarios/scan_tradeoff/scenario.yaml
+    sha256: a78e79e85801ffa96c3cd42b59627369f614e40cd3b424e65abce323688057b7
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  sinkhole_alpha_v1:
+    scenario_path: scenarios/sinkhole_alpha_v1/scenario.yaml
+    sha256: b6632df9eecca87084b75aee363f97b519389dce739def055d40c81b5231ddbd
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  small_office:
+    scenario_path: scenarios/small_office/scenario.yaml
+    sha256: b5e94535f3bec1fb6e680e3a2143449093766d9de6a8c2f99e56d8e4ca1e9164
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  sparse_observation_v1:
+    scenario_path: scenarios/sparse_observation_v1/scenario.yaml
+    sha256: cc3cd48d26b9ab87e2f6d7105c5f52aff6a6b688ad307c988f0c7fe81d71ae9c
+    benchmark_version: 2.0.0
+    frozen_at: '2026-06-29'
+  stopping_voi:
+    scenario_path: scenarios/stopping_voi/scenario.yaml
+    sha256: fa9828cc3a275f16ae80f864ea3f5a0edf9221ae0719690b6e2653d93f056969
+    benchmark_version: 1.0.0
+    frozen_at: '2026-06-29'
+  tiny_office:
+    scenario_path: scenarios/tiny_office/scenario.yaml
+    sha256: b5b3e653a035219f80eef2ef49b4da5aba636133968aaa16bdbd79a40189ef99
+    benchmark_version: 1.1.0
+    frozen_at: '2026-06-29'

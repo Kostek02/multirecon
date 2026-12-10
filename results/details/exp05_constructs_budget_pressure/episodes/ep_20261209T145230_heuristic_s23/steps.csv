@@ -1,0 +1,11 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,1,host_discovery,dmz,,0.0,0.0,0.0,0.5,-3.0,12,0,0,0,True,R4,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,2,host_discovery,dmz,,0.0,0.0,0.25,0.5,9.0,11,1,0,0,False,R4,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,3,service_scan,dmz,,0.0,0.75,0.75,0.5,32.0,8,2,3,0,False,R3,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,4,pivot,,jump01,0.0,0.75,0.75,1.0,33.0,6,0,0,1,False,R2,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,5,host_discovery,internal,,1.0,0.75,1.0,1.0,9.0,5,1,0,0,False,R4,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,6,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,4,0,0,0,True,R6,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,7,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,3,0,0,0,True,R6,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,8,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,2,0,0,0,True,R6,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,9,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,1,0,0,0,True,R6,,
+budget_pressure_v1,heuristic,ep_20261209T145230_heuristic_s23,23,10,host_discovery,internal,,1.0,0.75,1.0,1.0,-3.0,0,0,0,0,True,R6,,

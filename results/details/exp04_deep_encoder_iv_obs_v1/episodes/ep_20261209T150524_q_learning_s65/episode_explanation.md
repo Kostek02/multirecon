@@ -1,0 +1,40 @@
+# Episode explanation: ep_20261209T150524_q_learning_s65
+
+- **Strategy:** q_learning
+- **Scenario:** deep_chain_v1
+- **Backend:** stochastic_fixture
+
+## Summary
+
+Episode ended after 10 steps (critical=0.00, service=0.55, reason=budget_exhausted).
+Critical asset was **not** discovered.
+
+## Stopping
+
+Budget exhausted (no voluntary stop). See regret_vs_oracle_steps in metrics.json for over-reconnaissance.
+
+Information plateau steps (zero new facts on scan): [5, 6, 7, 8]
+
+## Decision highlights
+
+- Step 1: service_scan(dmz) — Q margin=83.2845 runner_up=147.644
+- Step 2: pivot(apex01) — Q margin=90.0449 runner_up=93.8751
+- Step 3: service_scan(sink) — Q margin=111.8594 runner_up=51.6963
+- Step 4: pivot(jump01) — Q margin=102.9919 runner_up=12.479
+- Step 5: service_scan(sink) — Q margin=84.4991 runner_up=9.9825
+- Step 6: service_scan(sink) — Q margin=84.4991 runner_up=9.9825
+- Step 7: service_scan(sink) — Q margin=84.4991 runner_up=9.9825
+- Step 8: service_scan(sink) — Q margin=84.4991 runner_up=9.9825
+- Step 9: service_scan(sink) — Q margin=84.4991 runner_up=9.9825
+- Step 10: host_discovery(corp) — Q margin=15.3891 runner_up=8.7123
+
+## Oracle divergence
+
+First divergence from validator oracle at step 2.
+Oracle expected: jump01 unlocks corp; reject apex01→sink.
+
+## Metrics
+
+- Regret vs oracle: **2** steps
+- Exploitation success: **False**
+- Oracle alignment score: **0.8**

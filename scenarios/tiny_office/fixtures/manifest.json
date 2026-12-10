@@ -1,0 +1,22 @@
+{
+  "captures": [
+    {
+      "file": "tiny_office_dmz_host_discovery.xml",
+      "host_count": 2,
+      "sha256": "cca5c93c890c55d896a3fbd9f4958410959f0d6691f87b4e7bee92b708244db9"
+    },
+    {
+      "file": "tiny_office_dmz_scan.xml",
+      "host_count": 0,
+      "sha256": "d8b710f5d5adec0470acd52beb9bc5808928581ca1d39a8b0b8bd518bd532cf3"
+    },
+    {
+      "file": "tiny_office_internal_scan.xml",
+      "host_count": 0,
+      "sha256": "6ac055c47fd9d95e67e5a4af621a801546697c29330af192c2c5790f57f7363a"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "tiny_office",
+  "scenario_sha256": "b5b3e653a035219f80eef2ef49b4da5aba636133968aaa16bdbd79a40189ef99"
+}

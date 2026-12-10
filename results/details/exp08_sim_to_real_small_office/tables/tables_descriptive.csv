@@ -1,0 +1,4 @@
+strategy,run_count,critical_coverage_mean,critical_coverage_ci_low,critical_coverage_ci_high,host_coverage_mean,service_coverage_mean,facts_per_action_mean,step_count_mean,steps_after_critical_mean,exploitation_success_rate
+dqn,30,1.0,1.0,1.0,1.0,1.0,3.0,6.0,1.0,1.0
+heuristic,30,1.0,1.0,1.0,1.0,1.0,2.0,9.0,2.0,1.0
+q_learning,30,1.0,1.0,1.0,1.0,1.0,2.5714,7.0,2.0,1.0

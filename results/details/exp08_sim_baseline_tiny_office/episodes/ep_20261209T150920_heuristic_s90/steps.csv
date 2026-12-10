@@ -1,0 +1,6 @@
+scenario_id,strategy,episode_id,seed,step,action_type,target_subnet,target_host,critical_coverage,service_coverage,host_coverage,topology_coverage,reward_total,budget_remaining,facts_new_hosts,facts_new_services,facts_subnets_unlocked,redundant,heuristic_rule,q_margin,q_chosen
+tiny_office,heuristic,ep_20261209T150920_heuristic_s90,90,1,host_discovery,dmz,,0.0,0.0,0.5,0.5,19.0,49,2,0,0,False,R4,,
+tiny_office,heuristic,ep_20261209T150920_heuristic_s90,90,2,pivot,,jump01,0.0,0.0,0.5,1.0,33.0,47,0,0,1,False,R2,,
+tiny_office,heuristic,ep_20261209T150920_heuristic_s90,90,3,service_scan,dmz,,0.0,0.5,0.5,1.0,7.0,44,0,2,0,False,R3,,
+tiny_office,heuristic,ep_20261209T150920_heuristic_s90,90,4,host_discovery,internal,,1.0,0.75,0.75,1.0,14.0,43,1,1,0,False,R4,,
+tiny_office,heuristic,ep_20261209T150920_heuristic_s90,90,5,stop,,,1.0,0.75,0.75,1.0,0.0,43,0,0,0,False,R1,,

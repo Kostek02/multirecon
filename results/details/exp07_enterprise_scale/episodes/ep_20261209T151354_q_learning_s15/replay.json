@@ -1,0 +1,405 @@
+{
+  "annotations": {
+    "checkpoint_path": "tests/fixtures/checkpoints/lec/apex_enterprise_v1__q_learning__obs_v2.json",
+    "checkpoint_sha256": "6f6d54e95e10d85ffbb46cff97540aabdec859f0332cdd0e31cd370d52b16f05",
+    "evaluation_slice": "train",
+    "explainability": "full",
+    "observation_encoder": "obs_v2",
+    "rca_observations": true
+  },
+  "backend_mode": "stochastic_fixture",
+  "episode_id": "ep_20261209T151354_q_learning_s15",
+  "run_context": "experiment",
+  "scenario_id": "apex_enterprise_v1",
+  "scenario_sha256": "8408e4620260dfe8ed593546c6b73b393b32adc9e4bac57e8d983f7b5b3f92e1",
+  "schema_version": "2.0",
+  "steps": [
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "service_scan"
+      },
+      "scan_xml": "scans/step_0001.xml",
+      "step": 1
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0002.xml",
+      "step": 2
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0003.xml",
+      "step": 3
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0004.xml",
+      "step": 4
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0005.xml",
+      "step": 5
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0006.xml",
+      "step": 6
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0007.xml",
+      "step": 7
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0008.xml",
+      "step": 8
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0009.xml",
+      "step": 9
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0010.xml",
+      "step": 10
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0011.xml",
+      "step": 11
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0012.xml",
+      "step": 12
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0013.xml",
+      "step": 13
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0014.xml",
+      "step": 14
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0015.xml",
+      "step": 15
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0016.xml",
+      "step": 16
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0017.xml",
+      "step": 17
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0018.xml",
+      "step": 18
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0019.xml",
+      "step": 19
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0020.xml",
+      "step": 20
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0021.xml",
+      "step": 21
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0022.xml",
+      "step": 22
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0023.xml",
+      "step": 23
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0024.xml",
+      "step": 24
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0025.xml",
+      "step": 25
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0026.xml",
+      "step": 26
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0027.xml",
+      "step": 27
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0028.xml",
+      "step": 28
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0029.xml",
+      "step": 29
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0030.xml",
+      "step": 30
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0031.xml",
+      "step": 31
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0032.xml",
+      "step": 32
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0033.xml",
+      "step": 33
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0034.xml",
+      "step": 34
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0035.xml",
+      "step": 35
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0036.xml",
+      "step": 36
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0037.xml",
+      "step": 37
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0038.xml",
+      "step": 38
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0039.xml",
+      "step": 39
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0040.xml",
+      "step": 40
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0041.xml",
+      "step": 41
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0042.xml",
+      "step": 42
+    },
+    {
+      "action": {
+        "target_host": null,
+        "target_subnet": "dmz",
+        "type": "host_discovery"
+      },
+      "scan_xml": "scans/step_0043.xml",
+      "step": 43
+    }
+  ]
+}

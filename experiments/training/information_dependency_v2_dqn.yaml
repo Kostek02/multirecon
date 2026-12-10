@@ -1,0 +1,19 @@
+training:
+  id: information_dependency_v2_dqn_001
+  scenario_id: information_dependency_v2
+  backend_mode: offline_fixture
+  learner: dqn
+  observation_encoder: obs_v2
+  episodes: 800
+  seed: 42
+  checkpoint_out: tests/fixtures/checkpoints/information_dependency_v2_dqn.json
+  hyperparameters:
+    gamma: 0.95
+    lr: 0.0005
+    batch_size: 64
+    buffer_size: 20000
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_episodes: 600
+    target_update: 20
+    hidden_dim: 128

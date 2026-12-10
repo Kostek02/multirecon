@@ -1,0 +1,189 @@
+{
+  "behaviour": {
+    "action_entropy": 1.0409,
+    "oracle_step_match_rate": 0.0,
+    "plateau_duration": 6,
+    "policy_divergence_rate": 0.3333,
+    "redundant_scan_rate": 0.6,
+    "scan_action_entropy": 0.469,
+    "stopping_confidence": null
+  },
+  "cost": {
+    "budget_remaining": 0,
+    "duration_ms": 64,
+    "pivot_count": 2,
+    "scan_count": 10,
+    "step_count": 12,
+    "total_action_cost": 16
+  },
+  "coverage": {
+    "critical": 1.0,
+    "host": 1.0,
+    "service": 0.4,
+    "topology": 1.0
+  },
+  "downstream_utility": {
+    "critical_discovery_step": null,
+    "discovered_critical_hosts": [
+      "db01"
+    ],
+    "objective_reachable": true,
+    "success": false
+  },
+  "efficiency": {
+    "budget_utilisation": 1.0,
+    "facts_per_action": 0.75,
+    "facts_per_scan": 0.9,
+    "new_facts_total": 9,
+    "pivot_efficiency": 1.0,
+    "scan_diversity": 4,
+    "scan_efficiency": 0.7
+  },
+  "episode_id": "ep_20261209T145456_heuristic_s97",
+  "experiment_id": "exp05_constructs_false_positives",
+  "information": {
+    "coverage_velocity": 0.1667,
+    "cumulative_information_gain": 9,
+    "info_gain_per_cost": 0.5625,
+    "marginal_facts_per_action_mean": 0.75,
+    "time_to_last_new_information": 6
+  },
+  "observation_encoder": "obs_v2",
+  "recon": {
+    "discovery_latency": 6,
+    "information_gain_total": 9,
+    "oracle_alignment_score": 0.3333,
+    "time_to_first_pivot": 2
+  },
+  "redundancy": {
+    "redundancy_rate": 0.5,
+    "redundant_action_count": 6
+  },
+  "reward_decomposition": {
+    "cumulative": {
+      "cost": 16.0,
+      "information": 120.0,
+      "pivot": 40.0,
+      "redundancy": -10.0,
+      "total": 134.0
+    },
+    "per_step": [
+      {
+        "cost": 1.0,
+        "information": 30.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 29.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 2.0,
+        "information": 15.0,
+        "pivot": 20.0,
+        "redundancy": 0.0,
+        "total": 33.0
+      },
+      {
+        "cost": 3.0,
+        "information": 25.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 22.0
+      },
+      {
+        "cost": 1.0,
+        "information": 10.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 9.0
+      },
+      {
+        "cost": 1.0,
+        "information": 10.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 9.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 15.0,
+        "pivot": 0.0,
+        "redundancy": 0.0,
+        "total": 14.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      },
+      {
+        "cost": 1.0,
+        "information": 0.0,
+        "pivot": 0.0,
+        "redundancy": -2.0,
+        "total": -3.0
+      }
+    ]
+  },
+  "reward_total": 134.0,
+  "scan_quality": {
+    "false_negatives": 0,
+    "false_positives": 0,
+    "known_host_count": 5,
+    "redundant_scans": 6,
+    "scan_count": 10
+  },
+  "scenario_id": "false_positives_v1",
+  "scenario_sha256": "ccf8ec823e767b0915526d7cc96311e33c4f03caea03b41f697136f9565a5eb1",
+  "schema_version": "1.3",
+  "seed": 97,
+  "stopping": {
+    "belief_entropy_at_stop": null,
+    "coverage_at_stop": {
+      "critical": 1.0,
+      "host": 1.0,
+      "service": 0.4,
+      "topology": 1.0
+    },
+    "critical_at_stop": 1.0,
+    "critical_discovery_step": 6,
+    "marginal_value_post_critical": 0,
+    "marginal_voi_at_stop": null,
+    "over_reconnaissance_steps": null,
+    "regret_vs_oracle_steps": 8,
+    "steps_after_critical": 6,
+    "termination_reason": "budget_exhausted",
+    "under_reconnaissance": 0.0,
+    "voluntary_stop": false
+  },
+  "strategy": "heuristic"
+}

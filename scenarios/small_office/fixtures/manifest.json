@@ -1,0 +1,67 @@
+{
+  "captures": [
+    {
+      "file": "small_office_dmz_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "0a4a9136855d83975617c12ce683f4432d3b465638a46a2257f2b2dc6c158ade"
+    },
+    {
+      "file": "small_office_dmz_scan.xml",
+      "host_count": 4,
+      "sha256": "fdcbbe7f30d13391294693dc52f618b3ea0685c51142bd62dd5e4be65d166bb0"
+    },
+    {
+      "file": "small_office_dmz_service_scan.xml",
+      "host_count": 0,
+      "sha256": "b75410607ecc28a0dce9fa86b22c2d1e8e0e7ad8c07e578ed69d8bd65a17fd56"
+    },
+    {
+      "file": "small_office_dmz_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "90c88a579adcd8c0784ccbf2c117dcb3524c7c05e3c08b2b7ffcddbef0160126"
+    },
+    {
+      "file": "small_office_server_lan_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "1df385f1eaf02054cc9557b0fdd8c547ef3f9eb2ed11d6f089fb119d4b5abb7e"
+    },
+    {
+      "file": "small_office_server_lan_scan.xml",
+      "host_count": 1,
+      "sha256": "cd87e97fb66238d38596e89773ed42ad4b7c71ebf38274feb29ea63c6c6b83a5"
+    },
+    {
+      "file": "small_office_server_lan_service_scan.xml",
+      "host_count": 0,
+      "sha256": "142e5bc006908035bda35540345ff409386cd9440e12488b81eff53502105a52"
+    },
+    {
+      "file": "small_office_server_lan_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "33bcfa26b49fa98ff9818e836a9c7933e03195c9e6148e7481ec593d50506829"
+    },
+    {
+      "file": "small_office_user_lan_host_discovery.xml",
+      "host_count": 10,
+      "sha256": "876dd096d11e91e18285ac4c3618bf19b00ae80734aa24de1ab34f91e7fc3e71"
+    },
+    {
+      "file": "small_office_user_lan_scan.xml",
+      "host_count": 3,
+      "sha256": "2f92dc711da44ef47a6282355501f8bf4dd5eb792270b02c3e2aac3b894759a5"
+    },
+    {
+      "file": "small_office_user_lan_service_scan.xml",
+      "host_count": 0,
+      "sha256": "4bbeb91411aec062cc07dc32228e1be3c45c6bfe392a9d2f5a72f5040c964dcd"
+    },
+    {
+      "file": "small_office_user_lan_subnet_discovery.xml",
+      "host_count": 10,
+      "sha256": "25ab16a499a4b724b0fea42d2b0609dbd2cc8cc843d5162533aa7cbfd9ff7b0f"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "small_office",
+  "scenario_sha256": "b5e94535f3bec1fb6e680e3a2143449093766d9de6a8c2f99e56d8e4ca1e9164"
+}

@@ -1,0 +1,32 @@
+{
+  "captures": [
+    {
+      "file": "pivot_ambiguity_dmz_host_discovery.xml",
+      "host_count": 3,
+      "sha256": "bb29b3b13fbc1293ae97abfa5e959ebf3f9939ecc03072720b86fa1f7b97aaf3"
+    },
+    {
+      "file": "pivot_ambiguity_dmz_scan.xml",
+      "host_count": 4,
+      "sha256": "450288c52192198d8d43db9e5ee894e1fc9376f2508074a83729ce7b7407d7a2"
+    },
+    {
+      "file": "pivot_ambiguity_honeypot_scan.xml",
+      "host_count": 0,
+      "sha256": "54781133583ac56cafab8856fac199e8af11217f039a2234ff821699846c44df"
+    },
+    {
+      "file": "pivot_ambiguity_internal_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "f9ca85f246a04ea3be76400c144bd9a2e16f02635c1650a60b65a4b320904b24"
+    },
+    {
+      "file": "pivot_ambiguity_internal_scan.xml",
+      "host_count": 0,
+      "sha256": "6ac055c47fd9d95e67e5a4af621a801546697c29330af192c2c5790f57f7363a"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "pivot_ambiguity",
+  "scenario_sha256": "ad5d876abd00033e833c99979257aed11f5a9c67ef30d8861ca6430fba410665"
+}

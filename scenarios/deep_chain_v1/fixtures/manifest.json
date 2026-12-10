@@ -1,0 +1,82 @@
+{
+  "captures": [
+    {
+      "file": "deep_corp_host_discovery.xml",
+      "host_count": 5,
+      "sha256": "6f3904f80f33bb3644eb9685014534ca88e060d7265f86fee831a3b0059749a2"
+    },
+    {
+      "file": "deep_corp_service_scan.xml",
+      "host_count": 5,
+      "sha256": "0957a0b366819177fe16f022bbff9a13e1ab275c0373c962cc72503753cfb0d6"
+    },
+    {
+      "file": "deep_corp_subnet_discovery.xml",
+      "host_count": 5,
+      "sha256": "6f3904f80f33bb3644eb9685014534ca88e060d7265f86fee831a3b0059749a2"
+    },
+    {
+      "file": "deep_dc_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "3838b41f62bd51e527f0ee81775f07ac33928a0f3417534b0a5cfbbefd7da6a7"
+    },
+    {
+      "file": "deep_dc_service_scan.xml",
+      "host_count": 1,
+      "sha256": "b33d14dd381bb513419279c99417fa11c1a476054e3cd206064d285ba64207f6"
+    },
+    {
+      "file": "deep_dc_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "3838b41f62bd51e527f0ee81775f07ac33928a0f3417534b0a5cfbbefd7da6a7"
+    },
+    {
+      "file": "deep_dmz_host_discovery.xml",
+      "host_count": 5,
+      "sha256": "db74190b3583f6e732f5709e1ff71090b00cb2311af4ad627da455b0a3f0af9e"
+    },
+    {
+      "file": "deep_dmz_service_scan.xml",
+      "host_count": 5,
+      "sha256": "c3c9249ed230672f9291bafe15ba555bad93192fbff1ca87bce1b533e72044ba"
+    },
+    {
+      "file": "deep_dmz_subnet_discovery.xml",
+      "host_count": 5,
+      "sha256": "db74190b3583f6e732f5709e1ff71090b00cb2311af4ad627da455b0a3f0af9e"
+    },
+    {
+      "file": "deep_ops_host_discovery.xml",
+      "host_count": 3,
+      "sha256": "b9aa4ae50474f04f5689fa7cb3fe3e140f909faafcb6d8a31753ad3945cb271a"
+    },
+    {
+      "file": "deep_ops_service_scan.xml",
+      "host_count": 3,
+      "sha256": "fd5d39e1d32d160b7076ef076b9af394ede03a50832467778cbb04bd8507b95c"
+    },
+    {
+      "file": "deep_ops_subnet_discovery.xml",
+      "host_count": 3,
+      "sha256": "b9aa4ae50474f04f5689fa7cb3fe3e140f909faafcb6d8a31753ad3945cb271a"
+    },
+    {
+      "file": "deep_sink_host_discovery.xml",
+      "host_count": 6,
+      "sha256": "4ee36fd7f6cbc120285a23ca944a35cf5bd615ee06963cbc4d64b65a17426e2a"
+    },
+    {
+      "file": "deep_sink_service_scan.xml",
+      "host_count": 6,
+      "sha256": "de0f5d771bd8d8cae7fd662a2f0dd4b4b6c56203310729e707413964f4fb095c"
+    },
+    {
+      "file": "deep_sink_subnet_discovery.xml",
+      "host_count": 6,
+      "sha256": "4ee36fd7f6cbc120285a23ca944a35cf5bd615ee06963cbc4d64b65a17426e2a"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "deep_chain_v1",
+  "scenario_sha256": "3d3a0b096da808a932e10b4a70e062d407cc1798e597677f272fe3f58ee1c27e"
+}

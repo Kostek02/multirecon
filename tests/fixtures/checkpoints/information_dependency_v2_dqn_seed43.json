@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-09T14:35:30.735702Z",
+  "hyperparameters": {
+    "batch_size": 64,
+    "buffer_size": 20000,
+    "epsilon_decay_episodes": 600,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 0.95,
+    "hidden_dim": 128,
+    "lr": 0.0005,
+    "target_update": 20
+  },
+  "network": {
+    "action_feat_dim": 25,
+    "hidden_dim": 128,
+    "obs_dim": 106
+  },
+  "observation_encoder": "obs_v2",
+  "provenance": {
+    "git_branch": "main",
+    "git_commit": "02cc159",
+    "git_dirty_tree": true,
+    "mrf_version": "1.0.0",
+    "platform": "darwin",
+    "python_version": "3.14.6",
+    "seed": 43,
+    "training_config_path": "experiments/training/information_dependency_v2_dqn.yaml",
+    "training_config_sha256": "57fb6a4e6e602d0d715d9742bcd0aad6f2643e0105f3b0f318c788b20ac44108"
+  },
+  "scenario_id": "information_dependency_v2",
+  "schema_version": "2.0",
+  "strategy": "dqn",
+  "training_episodes": 800,
+  "weights_file": "information_dependency_v2_dqn_seed43.pt",
+  "weights_sha256": "8a0de504027ef7206dafacfa3ddbc94b4491c64c4fc4bdf6aa9dcda7300b1784"
+}

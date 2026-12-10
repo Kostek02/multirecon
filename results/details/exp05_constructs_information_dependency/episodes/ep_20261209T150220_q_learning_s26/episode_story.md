@@ -1,0 +1,65 @@
+# Episode story — ep_20261209T150220_q_learning_s26
+
+**Strategy:** q_learning | **Scenario:** information_dependency_v2 | **Seed:** 26
+
+> Single-page episode narrative. Source of truth: `events.jsonl`. Drill-down: `heuristic_reasoning.md`, `q_learning_postmortem.md`.
+
+## Episode summary
+
+- Critical coverage: **1.0** | Service: **0.75** | Steps: **16**
+- Regret vs oracle: **10** steps
+- Oracle alignment: **0.375**
+- Exploitation success: **False** | Facts/action: **1.9375**
+- Termination: **budget_exhausted** (not voluntary)
+
+## Timeline
+
+| Step | Action | Δfacts | Critical | Reward | Note |
+| ---: | ------ | -----: | -------- | -----: | ---- |
+| 1 | `service_scan(dmz)` | 9 | 0.0 | 72.0 | — |
+| 2 | `service_scan(corp)` | 9 | 0.0 | 72.0 | — |
+| 3 | `subnet_discovery(ops)` | 3 | 0.0 | 28.0 | — |
+| 4 | `host_discovery(ops)` | 0 | 0.0 | -3.0 | redundant, plateau |
+| 5 | `host_discovery(ops)` | 1 | 0.0 | 9.0 | — |
+| 6 | `service_scan(corp)` | 0 | 0.0 | -5.0 | redundant, plateau |
+| 7 | `service_scan(dmz)` | 0 | 0.0 | -5.0 | redundant, plateau |
+| 8 | `service_scan(ops)` | 4 | 0.0 | 17.0 | — |
+| 9 | `pivot(bastion01)` | 1 | 0.0 | 33.0 | — |
+| 10 | `host_discovery(corp)` | 0 | 0.0 | -3.0 | redundant, plateau |
+| 11 | `host_discovery(corp)` | 0 | 0.0 | -3.0 | redundant, plateau |
+| 12 | `host_discovery(secure)` | 4 | 1.0 | 39.0 | — |
+| 13 | `host_discovery(ops)` | 0 | 1.0 | -3.0 | redundant, plateau |
+| 14 | `host_discovery(secure)` | 0 | 1.0 | -3.0 | redundant, plateau |
+| 15 | `service_scan(corp)` | 0 | 1.0 | -5.0 | redundant, plateau |
+| 16 | `host_discovery(secure)` | 0 | 1.0 | -3.0 | redundant, plateau |
+
+## Knowledge growth
+
+Total new facts discovered: **31**
+First critical asset at step: **12**
+First pivot at step: **9**
+
+## Stopping rationale
+
+Budget exhausted before voluntary stop. See steps-after-critical and regret metrics for over-reconnaissance. | Steps after critical: 4
+
+## Action justification
+
+See [q_learning_postmortem.md](q_learning_postmortem.md) for Q-values per step.
+
+## Oracle comparison
+
+Regret vs validator oracle: **10** extra steps.
+See [episode_explanation.md](episode_explanation.md) for divergence detail.
+
+## Redundancy
+
+Redundancy rate: **0.5625**
+Information plateau at steps: [4, 6, 7, 10, 11, 13, 14, 15, 16]
+
+## Related artefacts
+
+- [decision_timeline.md](decision_timeline.md) — per-step rationale
+- [episode_explanation.md](episode_explanation.md) — causal synthesis
+- [narrative.md](narrative.md) — ASCII step dump
+- [metrics.json](metrics.json) — recomputed metrics (authoritative aggregates)

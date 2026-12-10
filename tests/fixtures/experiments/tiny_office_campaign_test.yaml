@@ -1,0 +1,18 @@
+# Campaign schema test fixture
+campaign_schema: "1.0"
+
+campaign:
+  id: tiny_office_campaign_test
+  scenario_id: tiny_office
+  phase: exploratory
+  backends: [offline_fixture]
+  strategies:
+    - strategy: no_recon
+      seeds: [1]
+    - strategy: heuristic
+      seeds: [1]
+  outputs:
+    narratives: false
+    figures: false
+  benchmark:
+    validate: true

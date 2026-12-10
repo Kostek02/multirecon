@@ -1,0 +1,58 @@
+# Episode story — ep_20261209T183016_dqn_s25
+
+**Strategy:** dqn | **Scenario:** tiny_office | **Seed:** 25
+
+> Single-page episode narrative. Source of truth: `events.jsonl`. Drill-down: `heuristic_reasoning.md`, `q_learning_postmortem.md`.
+
+## Episode summary
+
+- Critical coverage: **1.0** | Service: **0.75** | Steps: **9**
+- Regret vs oracle: **5** steps
+- Oracle alignment: **0.4444**
+- Exploitation success: **False** | Facts/action: **0.8889**
+- Termination: **stop** (voluntary stop)
+
+## Timeline
+
+| Step | Action | Δfacts | Critical | Reward | Note |
+| ---: | ------ | -----: | -------- | -----: | ---- |
+| 1 | `host_discovery(dmz)` | 3 | 0.0 | 29.0 | — |
+| 2 | `pivot(jump01)` | 1 | 0.0 | 33.0 | — |
+| 3 | `host_discovery(internal)` | 1 | 1.0 | 39.0 | — |
+| 4 | `service_scan(dmz)` | 3 | 1.0 | 12.0 | — |
+| 5 | `subnet_discovery(internal)` | 0 | 1.0 | -4.0 | redundant, plateau |
+| 6 | `subnet_discovery(internal)` | 0 | 1.0 | -4.0 | redundant, plateau |
+| 7 | `subnet_discovery(internal)` | 0 | 1.0 | -4.0 | redundant, plateau |
+| 8 | `subnet_discovery(internal)` | 0 | 1.0 | -4.0 | redundant, plateau |
+| 9 | `stop` | 0 | 1.0 | 0.0 | — |
+
+## Knowledge growth
+
+Total new facts discovered: **8**
+First critical asset at step: **3**
+First pivot at step: **2**
+
+## Stopping rationale
+
+voluntary stop | Steps after critical: 6
+
+## Action justification
+
+Baseline strategy — minimal reconnaissance.
+
+## Oracle comparison
+
+Regret vs validator oracle: **5** extra steps.
+See [episode_explanation.md](episode_explanation.md) for divergence detail.
+
+## Redundancy
+
+Redundancy rate: **0.4444**
+Information plateau at steps: [5, 6, 7, 8]
+
+## Related artefacts
+
+- [decision_timeline.md](decision_timeline.md) — per-step rationale
+- [episode_explanation.md](episode_explanation.md) — causal synthesis
+- [narrative.md](narrative.md) — ASCII step dump
+- [metrics.json](metrics.json) — recomputed metrics (authoritative aggregates)

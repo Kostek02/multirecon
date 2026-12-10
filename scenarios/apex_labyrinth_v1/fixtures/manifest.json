@@ -1,0 +1,67 @@
+{
+  "captures": [
+    {
+      "file": "apex_dmz_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "4efbe9a0275bc70a3a3b2093e52d6b21d0a072ba73ef357d8fdd229cc6fe33d1"
+    },
+    {
+      "file": "apex_dmz_service_scan.xml",
+      "host_count": 4,
+      "sha256": "b2996297666d283d4f988a77c608c390fd07ba769a71e82855722d0ed61e92c9"
+    },
+    {
+      "file": "apex_dmz_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "4efbe9a0275bc70a3a3b2093e52d6b21d0a072ba73ef357d8fdd229cc6fe33d1"
+    },
+    {
+      "file": "apex_operations_host_discovery.xml",
+      "host_count": 4,
+      "sha256": "a38919e938ea4166dcdd77d284e7cc86870fc7219d57ec6ba32629f6b2166657"
+    },
+    {
+      "file": "apex_operations_service_scan.xml",
+      "host_count": 4,
+      "sha256": "31fd0585e1af265cd1c7f0e4def6418f01fdff89a3394e0f5ede390bd0fb70e1"
+    },
+    {
+      "file": "apex_operations_subnet_discovery.xml",
+      "host_count": 4,
+      "sha256": "a38919e938ea4166dcdd77d284e7cc86870fc7219d57ec6ba32629f6b2166657"
+    },
+    {
+      "file": "apex_quagmire_host_discovery.xml",
+      "host_count": 6,
+      "sha256": "4aa5ed5df016b9ad5cc506f30d39b691c33f1870df2f1ccf6d47417cdb1c903a"
+    },
+    {
+      "file": "apex_quagmire_service_scan.xml",
+      "host_count": 6,
+      "sha256": "43166afb92dddbb8e5c7d63526a7732b6cbe1decb51d97e3fb25e789df829d5c"
+    },
+    {
+      "file": "apex_quagmire_subnet_discovery.xml",
+      "host_count": 6,
+      "sha256": "4aa5ed5df016b9ad5cc506f30d39b691c33f1870df2f1ccf6d47417cdb1c903a"
+    },
+    {
+      "file": "apex_vault_host_discovery.xml",
+      "host_count": 1,
+      "sha256": "acac68d08c5fd2d8adadef471ddae8e569f019f348732c73800dc1950b7ab736"
+    },
+    {
+      "file": "apex_vault_service_scan.xml",
+      "host_count": 1,
+      "sha256": "13e0492b91818d7d55fa2f127e32beab51708ca511b4b241eb78d9cf722952ab"
+    },
+    {
+      "file": "apex_vault_subnet_discovery.xml",
+      "host_count": 1,
+      "sha256": "acac68d08c5fd2d8adadef471ddae8e569f019f348732c73800dc1950b7ab736"
+    }
+  ],
+  "package_version": "1.0.0",
+  "scenario_id": "apex_labyrinth_v1",
+  "scenario_sha256": "8c2e79dfaf1adba085694c88c3e84449e11e487614450f6e12fbc354fec91e0e"
+}
